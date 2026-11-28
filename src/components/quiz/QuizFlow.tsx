@@ -14,6 +14,7 @@ import { QuizResult } from "./QuizResult";
 
 type QuizFlowProps = {
   quiz: Quiz;
+  showCompatibilityCharacters?: boolean;
 };
 
 /**
@@ -43,7 +44,7 @@ function toSelections(quiz: Quiz, answers: AnswerMap): QuizSelection[] {
     }));
 }
 
-export function QuizFlow({ quiz }: QuizFlowProps) {
+export function QuizFlow({ quiz, showCompatibilityCharacters }: QuizFlowProps) {
   const [answers, setAnswers] = useState<AnswerMap>({});
   const [questionIndex, setQuestionIndex] = useState(0);
   const [pendingChoiceId, setPendingChoiceId] = useState<string | null>(null);
@@ -113,6 +114,10 @@ export function QuizFlow({ quiz }: QuizFlowProps) {
       return (
         <QuizResult
           result={result}
+          compatibilityVisuals={showCompatibilityCharacters ? {
+            good: resultContent[result.good.typeId]?.visualKey,
+            bad: resultContent[result.bad.typeId]?.visualKey,
+          } : undefined}
           quizTitle={quiz.title}
           onRetry={handleRetry}
           attemptId={attemptId}

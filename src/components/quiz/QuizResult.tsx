@@ -22,6 +22,7 @@ import { ResultActions } from "./ResultActions";
 
 type QuizResultProps = {
   result: ResolvedQuizResult;
+  compatibilityVisuals?: { good?: string; bad?: string };
   quizTitle: string;
   onRetry: () => void;
   attemptId: number;
@@ -87,17 +88,26 @@ function CompatibilityBlock({
   typeName,
   reasonLabel,
   reason,
+  visualKey,
+  expression,
 }: {
   heading: string;
   typeName: string;
   reasonLabel: string;
   reason: string;
+  visualKey?: string;
+  expression: FaceExpression;
 }) {
   return (
     <article className="flex flex-col rounded-2xl border border-pink-100 bg-white px-4 py-5 shadow-[0_1px_3px_rgba(255,71,133,0.06)] sm:px-5 sm:py-5">
       <p className="text-[12px] font-extrabold tracking-[0.14em] text-[#FF4785]/75 sm:text-[11px]">
         {heading}
       </p>
+      {visualKey && (
+        <div className="mt-2 w-24 self-center">
+          <CharacterVisual visualKey={visualKey} expression={expression} />
+        </div>
+      )}
       <p className="mt-2.5 text-[21px] font-extrabold leading-snug text-slate-800 sm:text-xl">
         {typeName}
       </p>
@@ -114,6 +124,7 @@ function CompatibilityBlock({
 
 function QuizResultView({
   result,
+  compatibilityVisuals,
   quizTitle,
   onRetry,
   attemptId,
@@ -192,6 +203,8 @@ function QuizResultView({
         </h3>
         <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
           <CompatibilityBlock
+            visualKey={compatibilityVisuals?.good}
+            expression="smile"
             heading={labels.compatibilityGood}
             typeName={compatibilityTypeLabel(
               result.locale,
@@ -202,6 +215,8 @@ function QuizResultView({
           />
 
           <CompatibilityBlock
+            visualKey={compatibilityVisuals?.bad}
+            expression="sweat-smile"
             heading={labels.compatibilityBad}
             typeName={compatibilityTypeLabel(
               result.locale,
@@ -244,6 +259,7 @@ function QuizResultView({
 /** Remounts when the resolved result changes so face / motto randomise once. */
 export function QuizResult({
   result,
+  compatibilityVisuals,
   quizTitle,
   onRetry,
   attemptId,
@@ -252,6 +268,7 @@ export function QuizResult({
     <QuizResultView
       key={`${resultPresentationKey(result)}:${attemptId}`}
       result={result}
+      compatibilityVisuals={compatibilityVisuals}
       quizTitle={quizTitle}
       onRetry={onRetry}
       attemptId={attemptId}

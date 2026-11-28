@@ -1,0 +1,58 @@
+{
+  "stationery-binder-clip": {
+    "path": "/characters/stationery-binder-clip.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "9f1e2aa20ca2d8476470baf12f19e1ae672a348a7e09a675d45b5edb18e7f6fd"
+  },
+  "stationery-eraser": {
+    "path": "/characters/stationery-eraser.png",
+    "format": "PNG",
+    "width": 1388,
+    "height": 1133,
+    "sha256": "0184e9434ba848b42d1d5f77475c8637ba0fd6f6f11cd8933120596754183eda"
+  },
+  "stationery-highlighter": {
+    "path": "/characters/stationery-highlighter.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "6f1e9932622903d2649ffa3a3116d1b943cdf15dba5c65c531b1a1317e32bb6e"
+  },
+  "stationery-notebook": {
+    "path": "/characters/stationery-notebook.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "37c7a53265c0cb1c30f59786413f349d1a69c4e8a8f440d83f8fc05fb4512156"
+  },
+  "stationery-pencil": {
+    "path": "/characters/stationery-pencil.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "065648e479d1a76bf944a04f8be6795be691a9d92a4c076d686f34aed5f6a12e"
+  },
+  "stationery-ruler": {
+    "path": "/characters/stationery-ruler.png",
+    "format": "PNG",
+    "width": 1388,
+    "height": 1133,
+    "sha256": "fbce12779e3ade96ab786ae3c2d4ef721ea06c64986aa7ab8a3abe472e2508c8"
+  },
+  "stationery-scissors": {
+    "path": "/characters/stationery-scissors.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "84bd5660d1730476d3551f4a8c8ecf0c089f574551bd961af0b59be6f6282451"
+  },
+  "stationery-sticky-note": {
+    "path": "/characters/stationery-sticky-note.png",
+    "format": "PNG",
+    "width": 1254,
+    "height": 1254,
+    "sha256": "31835aa65f62263ee656e5102a67afeb1ef526801a15c47d8a8156854e664539"
+  }
+}

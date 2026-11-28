@@ -172,6 +172,13 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
       "en": "Start the Pizza Type quiz"
     }
   },
+  {
+    id: "stationery",
+    icon: { emoji: "✏️", label: { ja: "文房具", en: "Stationery" } },
+    cardTitle: { ja: { line1: "文房具", line2: "タイプ診断" }, en: { line1: "Stationery", line2: "Type" } },
+    description: { ja: "もしあなたが文房具だったら？", en: "Which piece of stationery would you be?" },
+    accessibleLabel: { ja: "文房具タイプ診断を始める", en: "Start the Stationery Type quiz" },
+  },
 ];
 
 /** Primary quiz linked from the hero main CTA. */

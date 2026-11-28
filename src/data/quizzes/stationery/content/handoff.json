@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "stationery",
+    "title": {
+      "ja": "文房具タイプ診断",
+      "en": "Stationery Type"
+    },
+    "resultTypeIds": [
+      "ruler",
+      "scissors",
+      "notebook",
+      "stickyNote",
+      "binderClip",
+      "pencil",
+      "eraser",
+      "highlighter"
+    ],
+    "traitIds": [
+      "precision",
+      "decisiveness",
+      "reflection",
+      "attentiveness",
+      "connection",
+      "experimentation",
+      "reassurance",
+      "emphasis"
+    ],
+    "typeTraitMap": {
+      "ruler": "precision",
+      "scissors": "decisiveness",
+      "notebook": "reflection",
+      "stickyNote": "attentiveness",
+      "binderClip": "connection",
+      "pencil": "experimentation",
+      "eraser": "reassurance",
+      "highlighter": "emphasis"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "b": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "c": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "d": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          }
+        },
+        "ja": {
+          "text": "待ち合わせ場所が「大きい時計の下」。時計が三つある。どうする？",
+          "choices": {
+            "a": "改札から一番近い時計に決めて、迷った人を迎えに行く",
+            "b": "いちばん変な時計を選んで、その場で写真を送る",
+            "c": "前に集まったときの写真を開いて、背景を見比べる",
+            "d": "「パン屋の向かいのやつ？」と、覚えている目印を送る"
+          }
+        },
+        "en": {
+          "text": "The plan says “under the big clock.” There are three. What now?",
+          "choices": {
+            "a": "Pick the one nearest the gates and meet anyone who gets lost",
+            "b": "Pick the weirdest clock and send a photo from underneath it",
+            "c": "Find last time’s photo and compare the backgrounds",
+            "d": "Text “The one opposite the bakery?” That detail stuck"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "b": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "c": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "d": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          }
+        },
+        "ja": {
+          "text": "持ち寄り会。なぜか全員、パンを持ってきた。",
+          "choices": {
+            "a": "甘い組としょっぱい組を作り、味見会を始める",
+            "b": "四切れ重ねて、本日の変わり種サンドを考える",
+            "c": "気まずそうな人の隣で「私もパン」と袋を開ける",
+            "d": "一番いい香りの一切れを割って、隣の人に渡す"
+          }
+        },
+        "en": {
+          "text": "It’s a potluck. Somehow everyone brought bread.",
+          "choices": {
+            "a": "Pair up the sweet and savory loaves and start a tasting",
+            "b": "Stack four slices and invent a sandwich special",
+            "c": "Open my bag next to the embarrassed guest. “Bread here, too”",
+            "d": "Break off a piece of the best-smelling loaf and pass it along"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "b": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "c": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "d": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          }
+        },
+        "ja": {
+          "text": "みんなで座る予定のベンチ、ちょうど一席足りない。",
+          "choices": {
+            "a": "芝生に敷物を広げて、ピクニックに変更する",
+            "b": "前に座った広いベンチまでの道を思い出す",
+            "c": "さっき近くで見かけた折り畳み椅子を借りに行く",
+            "d": "何人座れるか見て、全員が無理なく入る場所を探す"
+          }
+        },
+        "en": {
+          "text": "Your group is exactly one seat short on the bench.",
+          "choices": {
+            "a": "Unroll the blanket on the grass. It’s a picnic now",
+            "b": "Retrace the route to that roomy bench from last time",
+            "c": "Ask to borrow the folding chair I spotted a minute ago",
+            "d": "Count seats and find a spot where nobody has to squeeze"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "b": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "c": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "d": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          }
+        },
+        "ja": {
+          "text": "初対面の人もいる集まり。テーブルにみかんが一つ。",
+          "choices": {
+            "a": "「皮を一本につなげられるかな」と実験を始める",
+            "b": "最初の一房を取りづらそうな人と半分こする",
+            "c": "部屋に広がった香りに気づいて、ひと言声に出す",
+            "d": "一房ずつ配って、自然に自己紹介の順番を作る"
+          }
+        },
+        "en": {
+          "text": "One tangerine sits on a table full of people who just met.",
+          "choices": {
+            "a": "See if I can peel it in one continuous spiral",
+            "b": "Split the first segment with whoever hesitates to take it",
+            "c": "Mention the burst of citrus. Everyone’s noticed it now",
+            "d": "Pass the segments around as people introduce themselves"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "b": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "c": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "d": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          }
+        },
+        "ja": {
+          "text": "初めてのレシピ。途中で計量スプーンが消えた。",
+          "choices": {
+            "a": "生地をひとさじ焼いて、味を見て決める",
+            "b": "前回の料理メモを開いて、使った量を確かめる",
+            "c": "さっき誰がどこで洗い物をしたか思い返す",
+            "d": "代わりになる同じ容量のものを探して続きを量る"
+          }
+        },
+        "en": {
+          "text": "Your measuring spoon has vanished halfway through a new recipe.",
+          "choices": {
+            "a": "Cook a spoonful of batter and let the taste decide",
+            "b": "Check my cooking notes for the amount I used last time",
+            "c": "Think back to who washed up and where things went",
+            "d": "Find something the same size so the recipe stays on track"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "b": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "c": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "d": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          }
+        },
+        "ja": {
+          "text": "冷蔵庫に、正体の違う半端な野菜が四つ。",
+          "choices": {
+            "a": "一番意外な組み合わせをひと口分だけ焼く",
+            "b": "苦手な野菜がある人の分は、混ぜる前に取り分ける",
+            "c": "いちばん香りのいい野菜を主役に決める",
+            "d": "それぞれ切る係を決めて、一鍋のスープにする"
+          }
+        },
+        "en": {
+          "text": "Four odd ends of vegetables are rolling around the fridge.",
+          "choices": {
+            "a": "Fry one bite of the most unlikely combination",
+            "b": "Set some aside before mixing in anyone’s least favorite",
+            "c": "Build dinner around whichever one smells the best",
+            "d": "Hand everyone a vegetable and get one pot of soup going"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "b": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "c": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "d": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          }
+        },
+        "ja": {
+          "text": "お菓子を焼いたら、三個だけ妙な形に。",
+          "choices": {
+            "a": "写真と焼き時間を残して、次の回と比べる",
+            "b": "一個が友だちの犬にそっくり。本人に取っておく",
+            "c": "箱の中で割れない並べ方を考える",
+            "d": "三個を並べて、新種の生き物に見立てる"
+          }
+        },
+        "en": {
+          "text": "Three cookies came out looking decidedly odd.",
+          "choices": {
+            "a": "Save a photo and the baking time for the next batch",
+            "b": "One looks exactly like a friend’s dog. Save it for them",
+            "c": "Work out how to pack them so even the wonky ones travel well",
+            "d": "Arrange the three into a brand-new species"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "b": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "c": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "d": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          }
+        },
+        "ja": {
+          "text": "お弁当を開けると、ご飯にぽっかり空白がある。",
+          "choices": {
+            "a": "味の濃いおかずのあとに食べる白いところを残す",
+            "b": "梅干しを一個、真ん中へ。そこが本日の見どころ",
+            "c": "隣の人とおかずを一口交換して埋める",
+            "d": "ごまを点々と置いて、小さな星座を作る"
+          }
+        },
+        "en": {
+          "text": "There’s a very blank patch of rice in your lunchbox.",
+          "choices": {
+            "a": "Keep the plain bit for a breather after the salty stuff",
+            "b": "Put one bright plum dead center. Lunch has a focal point",
+            "c": "Trade a bite of my side dish for one of my neighbor’s",
+            "d": "Make a tiny constellation out of sesame seeds"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "b": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "c": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "d": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          }
+        },
+        "ja": {
+          "text": "集合写真、一人だけ目をつぶっていた。",
+          "choices": {
+            "a": "連写の前後までめくって、いい瞬間を探す",
+            "b": "その人にだけ先に見せて、どれが好きか聞く",
+            "c": "同じ位置で撮り直し、全員が選べるよう二枚残す",
+            "d": "「次は全員目をつぶろう」で、もう一枚撮る"
+          }
+        },
+        "en": {
+          "text": "One person blinked in the group photo.",
+          "choices": {
+            "a": "Look through the whole burst for the right frame",
+            "b": "Show them first and find out which shot they like",
+            "c": "Retake it from the same spot and keep both for everyone",
+            "d": "Call “Everybody blink!” and take one more"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "b": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "c": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "d": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          }
+        },
+        "ja": {
+          "text": "グループチャットに送り先違いのおやすみスタンプ。",
+          "choices": {
+            "a": "自分の送り間違いを一つ話して、そっと話題を戻す",
+            "b": "妙に味のある寝顔にひと言。「この顔、好き」",
+            "c": "みんなでおやすみ返しをして、一件落着",
+            "d": "架空の昼寝部の第一回会合を宣言する"
+          }
+        },
+        "en": {
+          "text": "A very sleepy good-night sticker lands in the wrong group chat.",
+          "choices": {
+            "a": "Share my own wrong-chat story and ease back into the conversation",
+            "b": "Point out the sticker’s little sleepy face. “This one’s a keeper”",
+            "c": "Rally the group for a chorus of good nights",
+            "d": "Declare the first meeting of the imaginary nap club"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "b": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "c": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "d": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          }
+        },
+        "ja": {
+          "text": "借りた本に、見覚えのない切符が挟まっている。",
+          "choices": {
+            "a": "角が折れそうなので、メモを添えて封筒に入れる",
+            "b": "元のページにはさんで、なくさず返す段取りを決める",
+            "c": "本を閉じる前に持ち主に電話。謎は今日解きたい",
+            "d": "日付とページの組み合わせから旅の話を想像する"
+          }
+        },
+        "en": {
+          "text": "A mysterious ticket falls out of a borrowed book.",
+          "choices": {
+            "a": "Notice the bent corner and tuck the ticket in an envelope with a note",
+            "b": "Put it back on the exact page and plan a safe return",
+            "c": "Call the owner before I close the book. Let’s solve this today",
+            "d": "Read the date and the page together and imagine the trip"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "b": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "c": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "d": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          }
+        },
+        "ja": {
+          "text": "完成したジグソーパズルに、まさかの穴が一つ。",
+          "choices": {
+            "a": "穴の向こうからのぞく机の色に、題名をつける",
+            "b": "探す場所を分けて、みんなで一斉捜索",
+            "c": "穴に合う紙に、別の結末を小さく描く",
+            "d": "作った人とお茶にして、あとで一緒に探す"
+          }
+        },
+        "en": {
+          "text": "The jigsaw is finished, apart from one very conspicuous hole.",
+          "choices": {
+            "a": "Give the little patch of tabletop showing through a title",
+            "b": "Split the room into search areas and get the team moving",
+            "c": "Draw an alternate ending on a scrap that fits",
+            "d": "Have tea with the person who built it, then look together"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "b": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "c": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "d": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          }
+        },
+        "ja": {
+          "text": "地図にはない路地で、いい匂いがする。",
+          "choices": {
+            "a": "「あの人これ好きそう」と店先を一枚撮る",
+            "b": "待ち合わせに戻れる時間を決めてから寄り道する",
+            "c": "角まで行って、何が焼けているか見てくる",
+            "d": "大通りの名前を控え、帰りにたどれるようにする"
+          }
+        },
+        "en": {
+          "text": "Something smells wonderful down a lane that’s missing from the map.",
+          "choices": {
+            "a": "Snap the storefront for the friend who’d love it",
+            "b": "Set a turnaround time so nobody’s left waiting",
+            "c": "Head for the corner to see what’s baking",
+            "d": "Note the main street so I can retrace the detour later"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "b": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "c": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "d": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          }
+        },
+        "ja": {
+          "text": "旅先で自由時間が二十分。",
+          "choices": {
+            "a": "帰ったら話したい景色を一つだけ見に行く",
+            "b": "行きたい店が近い人を集め、一緒に回る",
+            "c": "見たことのない自販機で一番気になるボタンを押す",
+            "d": "歩き疲れた人と、空いている喫茶店に入る"
+          }
+        },
+        "en": {
+          "text": "You have twenty minutes to yourself on a trip.",
+          "choices": {
+            "a": "Pick the one sight I’ll want to tell people about back home",
+            "b": "Round up anyone headed the same way and go together",
+            "c": "Find an unfamiliar vending machine and try its oddest button",
+            "d": "Join a tired traveler at a café with a free table"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "b": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "c": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "d": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          }
+        },
+        "ja": {
+          "text": "散歩コースの途中に「本日通行止め」。",
+          "choices": {
+            "a": "距離を見て、足に無理のない迂回路を選ぶ",
+            "b": "コインを投げて次の角へ。今日は探検の日",
+            "c": "以前通った裏道の順番をゆっくり思い出す",
+            "d": "後から来る友だちに、看板の写真を送る"
+          }
+        },
+        "en": {
+          "text": "Halfway through your walk, the path is closed today.",
+          "choices": {
+            "a": "Check distances and choose a detour that’s easy on everyone",
+            "b": "Flip a coin for the next turn. Today’s an expedition",
+            "c": "Piece together the back route I took once before",
+            "d": "Send a photo of the sign to the friend following behind"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "b": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "c": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "d": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          }
+        },
+        "ja": {
+          "text": "お土産を選ぶ時間は、あと五分。",
+          "choices": {
+            "a": "みんなで分けられる箱を選んで、会計へ",
+            "b": "見た目から味が想像できない一品を手に取る",
+            "c": "好みが違う人にも選べる詰め合わせにする",
+            "d": "旅の一番いい瞬間を思い出す色で選ぶ"
+          }
+        },
+        "en": {
+          "text": "Five minutes left to buy a souvenir.",
+          "choices": {
+            "a": "Grab a box we can split and head for the till",
+            "b": "Pick the thing whose flavor I absolutely cannot guess",
+            "c": "Get a mix so nobody gets stuck with a flavor they dislike",
+            "d": "Choose the color that takes me right back to the best moment"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "b": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "c": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "d": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          }
+        },
+        "ja": {
+          "text": "映画を見終えた直後、友だちが「どうだった？」",
+          "choices": {
+            "a": "好きな場面と苦手な場面を一つずつ挙げる",
+            "b": "ラストだけ別案を即興で演じてみせる",
+            "c": "冒頭の何げないせりふが最後につながった話をする",
+            "d": "友だちが笑った、あの小さな場面から話す"
+          }
+        },
+        "en": {
+          "text": "The credits roll. A friend asks what you thought.",
+          "choices": {
+            "a": "Name one scene that worked for me and one that didn’t",
+            "b": "Act out my alternate ending on the spot",
+            "c": "Trace the ending back to that throwaway line in the opening",
+            "d": "Start with the tiny moment that made my friend laugh"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "b": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "c": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "d": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          }
+        },
+        "ja": {
+          "text": "友だち同士でプレイリストを作ることに。",
+          "choices": {
+            "a": "一人一曲ずつ募り、曲順をつないでいく",
+            "b": "意外な二曲を続けて、つなぎ目を聴いてみる",
+            "c": "出しそびれた人の一曲が入る余白を作る",
+            "d": "サビの一秒で空気が変わる曲を選ぶ"
+          }
+        },
+        "en": {
+          "text": "Your friends are making a shared playlist.",
+          "choices": {
+            "a": "Collect a song from each person and build the running order",
+            "b": "Put two unlikely tracks together and try the transition",
+            "c": "Leave a slot for the friend who hasn’t picked anything yet",
+            "d": "Choose the track whose chorus changes the room in one second"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "b": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "c": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "d": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          }
+        },
+        "ja": {
+          "text": "昔の写真に写る、見覚えのない帽子。",
+          "choices": {
+            "a": "タオルで形を再現して、似合う人にかぶせる",
+            "b": "同じ日の写真を開いて、帽子の足取りを追う",
+            "c": "持ち主を覚えていそうな人に、そっと写真を送る",
+            "d": "時期と場所を整理して、候補を少しずつ絞る"
+          }
+        },
+        "en": {
+          "text": "There’s a hat nobody recognizes in an old photo.",
+          "choices": {
+            "a": "Recreate it with a towel and see who can pull it off",
+            "b": "Open the rest of that day’s pictures and follow the hat",
+            "c": "Send it to the one person who remembers things like this",
+            "d": "Line up the dates and places to narrow down its owner"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "b": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "c": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "d": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          }
+        },
+        "ja": {
+          "text": "読み聞かせ中、次のページに絵しかない。",
+          "choices": {
+            "a": "絵のすみにいるカエルを、急きょ主人公にする",
+            "b": "言葉を急がず、小さい子が指をさすのを待つ",
+            "c": "絵の中で一番目を引く赤い靴の話をする",
+            "d": "みんなに一言ずつもらって、続きを一緒に作る"
+          }
+        },
+        "en": {
+          "text": "You turn the page while reading aloud. Just a picture.",
+          "choices": {
+            "a": "Promote the frog in the corner to leading role",
+            "b": "Give the youngest listener time to point something out",
+            "c": "Tell the story of the bright red shoe that caught my eye",
+            "d": "Invite one line from each listener and build the next scene"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "b": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "c": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "d": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          }
+        },
+        "ja": {
+          "text": "友だちの誕生日カード、表紙が真っ白。",
+          "choices": {
+            "a": "手形を一つ押して、そこから絵にする",
+            "b": "二人にしか分からない昔の出来事を四コマにする",
+            "c": "昨日その人が笑ったひと言を、小さく書き添える",
+            "d": "寄せ書きの人数に合わせて余白を割り振る"
+          }
+        },
+        "en": {
+          "text": "Your friend’s birthday card has a completely blank cover.",
+          "choices": {
+            "a": "Start with a handprint and turn it into a picture",
+            "b": "Draw a four-panel memory only the two of us will recognize",
+            "c": "Add the little line that made them laugh yesterday",
+            "d": "Divide up the space so every message gets a home"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "b": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "c": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "d": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          }
+        },
+        "ja": {
+          "text": "模様替え中。空っぽの棚が一段できた。",
+          "choices": {
+            "a": "へんてこな小物だけの一日博物館にする",
+            "b": "誰かが荷物を一度下ろせるよう空けておく",
+            "c": "好きな器を一つだけ、よく見える高さに置く",
+            "d": "みんなが探しがちなものを集めた共有棚にする"
+          }
+        },
+        "en": {
+          "text": "Rearranging the room leaves one whole shelf empty.",
+          "choices": {
+            "a": "Open a one-day museum of peculiar little objects",
+            "b": "Leave it clear so someone can put their things down",
+            "c": "Give one favorite bowl a shelf all to itself",
+            "d": "Give the things everyone asks for a shelf together"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "b": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "c": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "d": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          }
+        },
+        "ja": {
+          "text": "紙飛行機大会、最初の一機をどう折る？",
+          "choices": {
+            "a": "昔いちばん飛んだ折り方を手の感覚でたどる",
+            "b": "前の人の着地点を覚えておき、投げ方を少し伝える",
+            "c": "左右をきっちりそろえ、誰でも試せる見本にする",
+            "d": "翼を片方だけ曲げて、まず飛ばす"
+          }
+        },
+        "en": {
+          "text": "First plane of the paper-plane contest. How do you fold it?",
+          "choices": {
+            "a": "Let my fingers retrace the design that flew best years ago",
+            "b": "Remember where the last one landed and pass on a small tip",
+            "c": "Line up both sides and make a model anyone can copy",
+            "d": "Bend one wing and launch it to find out what happens"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "b": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "c": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "d": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          }
+        },
+        "ja": {
+          "text": "イベント用の看板に、あと一色だけ足せる。",
+          "choices": {
+            "a": "遠くから読みにくい部分を、誰かと見ながら直す",
+            "b": "日付の数字だけに色を入れて、ぱっと見せる",
+            "c": "ブースの担当同士で相談して、案内の色をそろえる",
+            "d": "余った紙で意外な配色を試してから選ぶ"
+          }
+        },
+        "en": {
+          "text": "There’s room for one more color on the event sign.",
+          "choices": {
+            "a": "Step back with someone and fix the hard-to-read bit",
+            "b": "Make just the date pop so you can catch it walking past",
+            "c": "Get the stall leads together and agree on a wayfinding color",
+            "d": "Test an unexpected color pairing on a scrap first"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "b": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "c": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "d": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          }
+        },
+        "ja": {
+          "text": "休日の午前、ぽっかり一時間。",
+          "choices": {
+            "a": "読みかけの本を、折り目のあるページから開く",
+            "b": "ふと思い出した友だちに、好きそうな曲を送る",
+            "c": "次の予定までに気持ちよく戻れる距離を歩く",
+            "d": "降りたことのない停留所まで乗り、散歩して帰る"
+          }
+        },
+        "en": {
+          "text": "A whole hour opens up on your day off.",
+          "choices": {
+            "a": "Open my half-finished book where the page is creased",
+            "b": "Send a song to the friend it suddenly reminded me of",
+            "c": "Take a walk that gets me back with time to breathe",
+            "d": "Ride to a stop I’ve never tried and walk back"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "b": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "c": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "d": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          }
+        },
+        "ja": {
+          "text": "ソファから立ち上がりたくない雨の午後。",
+          "choices": {
+            "a": "隣の人にも毛布を半分渡し、そのまま過ごす",
+            "b": "雨粒の音がいちばんきれいな瞬間に耳を澄ます",
+            "c": "同じ気分の人を誘い、通話で一緒に映画を流す",
+            "d": "雨音に合わせて、その場で曲名をでっち上げる"
+          }
+        },
+        "en": {
+          "text": "It’s raining. Getting off the couch seems ambitious.",
+          "choices": {
+            "a": "Share half my blanket and settle back in",
+            "b": "Listen for that one perfect run of drops on the window",
+            "c": "Find another couch dweller and sync up a film over a call",
+            "d": "Make up song titles for whatever rhythm the rain is playing"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "b": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "c": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "d": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          }
+        },
+        "ja": {
+          "text": "眠る前に、明日の用事を一つ思い出した。",
+          "choices": {
+            "a": "明日の自分に伝わる三文字だけ、目につく所へ",
+            "b": "支度にかかる時間を逆算して、アラームを合わせる",
+            "c": "必要な袋を今、玄関に置いて終了",
+            "d": "予定帳を開いて、前後の用事と一緒に書く"
+          }
+        },
+        "en": {
+          "text": "Just before sleep, tomorrow’s errand pops into your head.",
+          "choices": {
+            "a": "Leave the tiniest reminder where morning-me will spot it",
+            "b": "Work backward from the errand and set a sensible alarm",
+            "c": "Put the bag by the door now. Done",
+            "d": "Open my planner and put it between the other things tomorrow"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "b": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "c": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "d": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          }
+        },
+        "ja": {
+          "text": "お茶を入れたら、予定より早く全員帰宅。",
+          "choices": {
+            "a": "いちばんいい香りのうちに、まずみんなにかいでもらう",
+            "b": "カップを集めて、急きょお茶の時間にする",
+            "c": "冷たい牛乳で割ったら何杯作れるか試す",
+            "d": "ひと息つきたそうな人に、最初の一杯を渡す"
+          }
+        },
+        "en": {
+          "text": "You’ve made tea for one and everyone comes home early.",
+          "choices": {
+            "a": "Pass the pot around while the aroma is at its best",
+            "b": "Round up the cups and call an impromptu tea break",
+            "c": "Try a splash of cold milk and see how far the pot stretches",
+            "d": "Give the first cup to whoever looks like they need a minute"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          },
+          "b": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "c": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "d": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          }
+        },
+        "ja": {
+          "text": "借りた傘を返すとき、どうする？",
+          "choices": {
+            "a": "「あの日ほんとに助かった」と小さなメモをつける",
+            "b": "乾かしてから、相手が寄りやすい時間を決める",
+            "c": "雨が上がった今のうちに、散歩がてら届ける",
+            "d": "借りた日の面白かった話を、返すときの小話にする"
+          }
+        },
+        "en": {
+          "text": "Time to return a borrowed umbrella.",
+          "choices": {
+            "a": "Attach a small note about just how much it helped that day",
+            "b": "Dry it and arrange a time that’s easy for its owner",
+            "c": "Walk it over while the sky is clear",
+            "d": "Retell the funny part of the day I borrowed it"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          },
+          "b": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "c": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "d": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          }
+        },
+        "ja": {
+          "text": "旅行の写真をみんなに渡すなら？",
+          "choices": {
+            "a": "旅の空気が一枚に詰まった写真を表紙にする",
+            "b": "みんなの写真を一か所に集めて、まとめて渡す",
+            "c": "写真を三枚選び、架空の映画の予告編にする",
+            "d": "写り方が気になる人には、先に選んでもらう"
+          }
+        },
+        "en": {
+          "text": "How do you share the photos from a group trip?",
+          "choices": {
+            "a": "Put the one shot that feels like the trip on the cover",
+            "b": "Gather everyone’s shots into one album and send it around",
+            "c": "Turn three pictures into a trailer for a movie that doesn’t exist",
+            "d": "Let camera-shy friends pick their favorites first"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "ruler",
+            "secondaryType": "eraser"
+          },
+          "b": {
+            "mainType": "scissors",
+            "secondaryType": "pencil"
+          },
+          "c": {
+            "mainType": "notebook",
+            "secondaryType": "ruler"
+          },
+          "d": {
+            "mainType": "stickyNote",
+            "secondaryType": "notebook"
+          }
+        },
+        "ja": {
+          "text": "手作り市で、最後の値札が一枚余った。",
+          "choices": {
+            "a": "同じ品の値段が離れても分かるように置く",
+            "b": "裏に矢印を描いて、会場の案内札にする",
+            "c": "裏に今日の人気商品を控えて、次回の箱へ",
+            "d": "迷っていたお客さん用に、お取り置き札にする"
+          }
+        },
+        "en": {
+          "text": "There’s one blank price tag left at the craft fair.",
+          "choices": {
+            "a": "Mark the matching items at the far end so nobody has to ask",
+            "b": "Flip it, draw an arrow, and make a sign on the spot",
+            "c": "Note today’s bestseller on the back and file it for next time",
+            "d": "Make a hold tag for the shopper who wanted a little time"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "binderClip",
+            "secondaryType": "scissors"
+          },
+          "b": {
+            "mainType": "pencil",
+            "secondaryType": "highlighter"
+          },
+          "c": {
+            "mainType": "eraser",
+            "secondaryType": "binderClip"
+          },
+          "d": {
+            "mainType": "highlighter",
+            "secondaryType": "stickyNote"
+          }
+        },
+        "ja": {
+          "text": "友だちが「今日のいいこと、一個教えて」。",
+          "choices": {
+            "a": "別々の友だち二人が意気投合した話",
+            "b": "いつものトーストに意外と合った新しい具",
+            "c": "気まずかった相手と普通にお茶が飲めたこと",
+            "d": "帰り道で三秒だけ見えた、すごい色の空"
+          }
+        },
+        "en": {
+          "text": "A friend asks for one good thing from your day.",
+          "choices": {
+            "a": "Two friends from different circles really hit it off",
+            "b": "The unlikely topping that turned out to belong on toast",
+            "c": "Tea felt easy again with someone I’d had an awkward moment with",
+            "d": "The outrageous color of the sky for three seconds on the way home"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "ruler": {
+        "displayName": "定規",
+        "visualKey": "stationery-ruler",
+        "variations": {
+          "a": {
+            "body": "旅行の計画を立てると、乗り換え時間にちゃんと余白がある。しかもその余白、誰かがソフトクリームを落としたときにも使えます。\n\nあなたが引くまっすぐな線は、人が安心して寄り道するためのものです。"
+          },
+          "b": {
+            "body": "みんなでケーキを分けるとき、あなたの視線がそっと真剣になります。主役が大きいのを欲しがれば、その分もちゃんと計算に入る。\n\nあなたの「公平」は、きっちり等分するより少し手が込んでいます。"
+          },
+          "c": {
+            "body": "棚が少し傾いているのに、誰も気づかずお茶を飲んでいる。あなただけがカップの行く末を案じています。\n\nすっと下に紙を一枚。直した話より、お茶の続きのほうが大事な定規です。"
+          }
+        },
+        "mottos": [
+          "余白込みで、ぴったり。",
+          "曲がり角も予定のうち。",
+          "一目盛り、ひと息。"
+        ],
+        "good": {
+          "typeId": "notebook",
+          "reason": "定規が棚に収まる幅を測って、ノートが本の並びを覚える。引っ越し後も、好きな一冊に手が届きます。"
+        },
+        "bad": {
+          "typeId": "pencil",
+          "reason": "定規は端を合わせたい。鉛筆は紙の外まで描きたい。二人で使うと、机にだけ妙にいい絵が残ります。"
+        }
+      },
+      "scissors": {
+        "displayName": "はさみ",
+        "visualKey": "stationery-scissors",
+        "variations": {
+          "a": {
+            "body": "ラッピングのリボンを前に、みんなが「どうしよう」と言っている。あなたの手にはもう、ちょうどいい長さが二本。\n\n気持ちよく決められる人です。余った端っこで何を作るかは、切ってからのお楽しみ。"
+          },
+          "b": {
+            "body": "メニューの前で迷うのは平気。迷い続けてお昼が終わるのは、ちょっと困る。\n\nあなたが「今日はこれ！」と決めると、次の人も指をさせます。よく切れるのは紙より、長くなった沈黙かもしれません。"
+          },
+          "c": {
+            "body": "予定が一つなくなっても、空いた午後を妙な形のまま使えます。「じゃあ海でも見る？」が本当に海になるタイプ。\n\n同行者はたまにサンダルを取りに戻ります。そこだけ、お待ちください。"
+          }
+        },
+        "mottos": [
+          "切り口から始めよう。",
+          "決まった。お昼にしよう。",
+          "端切れにも出番あり。"
+        ],
+        "good": {
+          "typeId": "pencil",
+          "reason": "鉛筆が描いた不思議な輪郭を、はさみが切り出す。「何これ？」と言いながら、二人とももう二個目を作っています。"
+        },
+        "bad": {
+          "typeId": "notebook",
+          "reason": "はさみは今すぐ切りたい。ノートは切る前の形も残したい。「写真一枚だけ！」が、毎回ぎりぎり間に合います。"
+        }
+      },
+      "notebook": {
+        "displayName": "ノート",
+        "visualKey": "stationery-notebook",
+        "variations": {
+          "a": {
+            "body": "「いつだったっけ」と誰かが言うと、場所と天気と、その日に食べた妙に酸っぱいぶどうまで思い出す。\n\nあなたにとって記憶は、あとで開けるページです。索引に「ぶどう」があっても不思議じゃありません。"
+          },
+          "b": {
+            "body": "その場では静かに聞いているのに、帰り道で話の最初と最後がきれいにつながる。\n\n考えが紙になじむまで少し待てる人です。翌日の「そういえば」が、たいてい本編。"
+          },
+          "c": {
+            "body": "同じ店の同じ窓辺でも、前は花、今日は猫。あなたには別々のページです。\n\n誰かが「前にも来たよね」と言う横で、心の中にはもう猫の項目が一行増えています。"
+          }
+        },
+        "mottos": [
+          "つづきは余白で。",
+          "覚えてるよ、あのぶどう。",
+          "あとから味が出る。"
+        ],
+        "good": {
+          "typeId": "stickyNote",
+          "reason": "ノートは一日ぶんを残して、ふせんはまた読みたいところに印をつける。楽しかった話に、すぐ戻れる二人です。"
+        },
+        "bad": {
+          "typeId": "highlighter",
+          "reason": "ノートは前後三ページがお気に入り。蛍光ペンは一行で胸がいっぱい。同じ本の感想会で、終了予定時刻だけが少し違います。"
+        }
+      },
+      "stickyNote": {
+        "displayName": "ふせん",
+        "visualKey": "stationery-sticky-note",
+        "variations": {
+          "a": {
+            "body": "「これ好きって言ってたな」が、あなたの頭には何枚も貼ってあります。帰り道に見たパン屋の新作ひとつで、渡したい顔が浮かぶ。\n\n思いやりのサイズは小さめ。貼る場所の狙いは、かなり正確です。"
+          },
+          "b": {
+            "body": "出発する人に長い心得を渡すより、ドアに「鍵！」と一枚。相手が必要とする瞬間をよく見ています。\n\nその一枚の下に、自分用の「私も鍵！」が貼ってある日もあります。"
+          },
+          "c": {
+            "body": "気になることがあるとすぐ小さく残す人。映画の名前、猫がいた角、友だちの次の休み。\n\nそのうち机が黄色い花畑になります。本人にだけは、どれが何の花か分かります。"
+          }
+        },
+        "mottos": [
+          "ここ、あとで見て。",
+          "小さいうちに、ひとこと。",
+          "鍵。私も。"
+        ],
+        "good": {
+          "typeId": "notebook",
+          "reason": "ふせんが拾った一言を、ノートが日付と一緒に残す。何年も前の冗談が、ちゃんと同じところで笑えます。"
+        },
+        "bad": {
+          "typeId": "eraser",
+          "reason": "ふせんは「忘れないように」一枚貼る。消しゴムは「もう気にしなくていいよ」。謝ったあとの冷蔵庫に、何を残すか会議です。"
+        }
+      },
+      "binderClip": {
+        "displayName": "ダブルクリップ",
+        "visualKey": "stationery-binder-clip",
+        "variations": {
+          "a": {
+            "body": "別々に盛り上がっている二人の話を聞いて、「それ、一緒にやったら？」が自然に出る人。\n\nぎゅっとまとめても、紙に穴は開けません。みんながあとで一枚ずつ抜けられる集まり方が得意です。"
+          },
+          "b": {
+            "body": "旅行写真を集めたら、風景、昼ご飯、誰かの靴ばかり。あなたは全部ひとまとめにして「うちらの旅」と呼べます。\n\n表紙候補が靴でも、まあ、それはそれで。"
+          },
+          "c": {
+            "body": "「誰と誰が詳しかったっけ」をよく覚えています。困っている人と詳しい人を同じテーブルに座らせたら、もう仕事の半分は終了。\n\n残り半分は、自分も座る椅子の確保です。"
+          }
+        },
+        "mottos": [
+          "穴を開けずに、ひとまとめ。",
+          "あと一枚、入るよ。",
+          "私の椅子も一つ。"
+        ],
+        "good": {
+          "typeId": "eraser",
+          "reason": "ダブルクリップが席を寄せ、消しゴムが初参加の人の緊張をほぐす。名札を配る前に、小さなおしゃべりが始まります。"
+        },
+        "bad": {
+          "typeId": "scissors",
+          "reason": "ダブルクリップが資料を束ねた瞬間、はさみが「半分にしよう」。一束のまま進むか、二班で出るか、机の上で分岐します。"
+        }
+      },
+      "pencil": {
+        "displayName": "鉛筆",
+        "visualKey": "stationery-pencil",
+        "variations": {
+          "a": {
+            "body": "白い紙を見ると、何を描くか決まる前に線が一本。あとから魚にも飛行船にもできます。\n\nあなたの案は、最初から立派な顔をしていません。そのぶん、みんなも横から描き足せます。"
+          },
+          "b": {
+            "body": "「試すだけなら」があなたの得意な誘い文句。冷蔵庫の残りもので作った変わったトーストに、今日も小さな発見がのります。\n\n試作品を半分食べてからレシピを考える派です。"
+          },
+          "c": {
+            "body": "途中で向きが変わっても、前の線は下描きとして生きています。回り道の先で妙に面白いものを見つける人。\n\n完成のサインより先に、紙の端に次回予告が出ます。"
+          }
+        },
+        "mottos": [
+          "下描きから、どうぞ。",
+          "線一本ぶん、冒険。",
+          "魚か飛行船かは、あとで。"
+        ],
+        "good": {
+          "typeId": "scissors",
+          "reason": "鉛筆が「こんなのは？」と描いたそばから、はさみが形にする。試作品の山に、机の面積が追いつきません。"
+        },
+        "bad": {
+          "typeId": "ruler",
+          "reason": "鉛筆が曲線を増やすたび、定規が測れる場所を探します。完成した地図に、直線の道は一本だけです。"
+        }
+      },
+      "eraser": {
+        "displayName": "消しゴム",
+        "visualKey": "stationery-eraser",
+        "variations": {
+          "a": {
+            "body": "誰かが言い間違えた瞬間、さりげなく話の続きを拾える人。間違いを目立たせず、その人がもう一度書き始められる場所を作ります。\n\n消しカスは出ても、気まずさは残りにくい。"
+          },
+          "b": {
+            "body": "予定に大きなバツがついても、「じゃあ次はいつ空いてる？」がすぐに出る。あなたといると、失敗が一ページ全部を占領しません。\n\n紙までこすらない、ちょうどいい力加減を知っています。"
+          },
+          "c": {
+            "body": "ゲームで同じところに三回失敗した友だちにも、普通の声で「もう一回？」。それがありがたい夜があります。\n\nあなた自身のやり直し券も、引き出しにちゃんと一枚あります。"
+          }
+        },
+        "mottos": [
+          "もう一回ぶんの余白。",
+          "紙はまだ使える。",
+          "ひと息で、下書きに。"
+        ],
+        "good": {
+          "typeId": "binderClip",
+          "reason": "消しゴムが「入り直していいよ」と場所を空け、ダブルクリップが輪をつなぐ。途中参加でも席が見つかります。"
+        },
+        "bad": {
+          "typeId": "stickyNote",
+          "reason": "消しゴムは「ここの失敗は消しとくね」。ふせんは「ここ、次のために貼っとくね」。同じページに親切が二種類並びます。"
+        }
+      },
+      "highlighter": {
+        "displayName": "蛍光ペン",
+        "visualKey": "stationery-highlighter",
+        "variations": {
+          "a": {
+            "body": "長い話を聞いていて、帰り道まで光っている一言がある。あなたはそれを見つけて、話した本人にも返せる人です。\n\n全部塗ると普通の黄色い紙。だからこそ、一行を大事にします。"
+          },
+          "b": {
+            "body": "旅行から帰って「どうだった？」と聞かれると、観光地の数より、夕方の空の色が先に出る。\n\nその描写で、聞いた人まで少しだけ行った気分になります。旅程表には載らない名所を見つける人です。"
+          },
+          "c": {
+            "body": "友だちが何気なく作ったおにぎりの、海苔の巻き方がすごくいい。あなたはそういうところに本気で拍手できます。\n\n表彰式はなくても、今日の一等賞にはもう線が引いてあります。"
+          }
+        },
+        "mottos": [
+          "一行だけ、光らせる。",
+          "そこ、好きです。",
+          "空の色が本日の見出し。"
+        ],
+        "good": {
+          "typeId": "stickyNote",
+          "reason": "蛍光ペンが今日の名場面を選び、ふせんが見せたい相手を思い出す。いい一行が、ぴったりの人に届きます。"
+        },
+        "bad": {
+          "typeId": "notebook",
+          "reason": "蛍光ペンは「ここ！」と一行を差し、ノートは「その二ページ前から聞いて」。いい話ほど、待ち合わせの時計が進みます。"
+        }
+      }
+    },
+    "en": {
+      "ruler": {
+        "displayName": "Ruler",
+        "visualKey": "stationery-ruler",
+        "variations": {
+          "a": {
+            "body": "Your travel plans leave time between trains. Enough for somebody to drop an ice cream, even.\n\nYou draw a straight line so the people walking it can afford a detour."
+          },
+          "b": {
+            "body": "Watch your eyes when someone cuts a birthday cake. You’re doing the math, including the birthday kid’s wish for the biggest slice.\n\nFair, in your book, is a little more interesting than equal."
+          },
+          "c": {
+            "body": "The shelf tilts just a little. Everyone’s drinking tea. You’re the only one thinking about the future of those cups.\n\nOne folded scrap under the corner, then back to the conversation. A rescue with very little ceremony."
+          }
+        },
+        "mottos": [
+          "A perfect fit includes wiggle room.",
+          "The bend is in the plan.",
+          "One mark at a time."
+        ],
+        "good": {
+          "typeId": "notebook",
+          "reason": "Ruler measures the shelf and Notebook remembers the order. They can find the favorite book even after moving house."
+        },
+        "bad": {
+          "typeId": "pencil",
+          "reason": "Ruler lines up the edges. Pencil draws right past them. Their best picture ends up on the table."
+        }
+      },
+      "scissors": {
+        "displayName": "Scissors",
+        "visualKey": "stationery-scissors",
+        "variations": {
+          "a": {
+            "body": "While everyone is still discussing the ribbon, you’re already holding two just-right lengths.\n\nYou like a clean decision. What the offcuts might become is a surprise you get to keep."
+          },
+          "b": {
+            "body": "You don’t mind a little menu debate. You would like it to end before lunch does.\n\nOnce you pick something, the next person points too. Paper isn’t the only thing you can cut through. An awkward silence works nicely."
+          },
+          "c": {
+            "body": "A canceled plan leaves a funny-shaped afternoon. You know exactly what to do with it. When you say “Beach?” you actually mean the beach.\n\nYour friends may need a moment to go back for sandals."
+          }
+        },
+        "mottos": [
+          "Start at the cut edge.",
+          "Decision made. Lunch?",
+          "Save the offcuts."
+        ],
+        "good": {
+          "typeId": "pencil",
+          "reason": "Pencil sketches a strange outline and Scissors cuts it out. They’re still asking what it is as they make another."
+        },
+        "bad": {
+          "typeId": "notebook",
+          "reason": "Scissors is ready to snip. Notebook wants the original shape on record. “One quick photo!” is forever just in time."
+        }
+      },
+      "notebook": {
+        "displayName": "Notebook",
+        "visualKey": "stationery-notebook",
+        "variations": {
+          "a": {
+            "body": "Someone asks when it happened. You remember the place, the weather, and those outrageously sour grapes.\n\nYour memories have pages you can reopen. “Grapes” might genuinely deserve an index entry."
+          },
+          "b": {
+            "body": "You listen quietly. On the way home, the beginning of the conversation clicks into its ending.\n\nYou give a thought time to settle into the page. Tomorrow’s “Oh, one more thing” is often the main event."
+          },
+          "c": {
+            "body": "Same café, same window. Last time there were flowers. Today there’s a cat. Those are two different pages to you.\n\nWhile someone says “We’ve been here before,” you’re already adding a line under Cat."
+          }
+        },
+        "mottos": [
+          "There’s room in the margin.",
+          "I remember the grapes.",
+          "Let the ink settle."
+        ],
+        "good": {
+          "typeId": "stickyNote",
+          "reason": "Notebook saves the whole day. Sticky Note marks the bit worth revisiting. They can find the good part in seconds."
+        },
+        "bad": {
+          "typeId": "highlighter",
+          "reason": "Notebook loves the surrounding three pages. Highlighter fell for one line. Their book club has two different ideas of closing time."
+        }
+      },
+      "stickyNote": {
+        "displayName": "Sticky Note",
+        "visualKey": "stationery-sticky-note",
+        "variations": {
+          "a": {
+            "body": "Your mind is covered in little “they’d like that” notes. A new pastry in a shop window calls up exactly one face.\n\nYour gestures are small. Your aim is remarkably good."
+          },
+          "b": {
+            "body": "You’d rather stick “KEYS!” on the door than give a farewell speech. You have a feel for when information becomes useful.\n\nSome mornings there’s a second note below it. “ME TOO.”"
+          },
+          "c": {
+            "body": "A movie title, a corner with a cat, a friend’s next day off. You save little things before they slip by.\n\nEventually the desk looks like a field of yellow flowers. You somehow know which one is which."
+          }
+        },
+        "mottos": [
+          "Come back to this bit.",
+          "A little note goes a long way.",
+          "Keys. Me too."
+        ],
+        "good": {
+          "typeId": "notebook",
+          "reason": "Sticky Note catches the punchline and Notebook saves the date. Years later, they can still laugh in exactly the right place."
+        },
+        "bad": {
+          "typeId": "eraser",
+          "reason": "Sticky Note leaves a reminder. Eraser reckons it’s all forgiven. After an apology, the fridge door becomes a delicate editorial decision."
+        }
+      },
+      "binderClip": {
+        "displayName": "Binder Clip",
+        "visualKey": "stationery-binder-clip",
+        "variations": {
+          "a": {
+            "body": "You hear two separate conversations and spot the thing they could become together.\n\nYou hold people in one place without punching holes in the paper. Anyone can slip out when they need to."
+          },
+          "b": {
+            "body": "The trip photos are scenery, lunches, and a surprising number of shoes. You gather the lot and call it “our trip.”\n\nIf a sneaker makes the cover, so be it."
+          },
+          "c": {
+            "body": "You remember who knows what. Seat the person with the question beside the person with the answer and half your job is done.\n\nThe other half is finding yourself a chair."
+          }
+        },
+        "mottos": [
+          "Hold together. Skip the holes.",
+          "Room for one more sheet.",
+          "Save me a chair, too."
+        ],
+        "good": {
+          "typeId": "eraser",
+          "reason": "Binder Clip pulls the chairs together. Eraser helps the newcomer settle in. The chat gets going before the name tags come out."
+        },
+        "bad": {
+          "typeId": "scissors",
+          "reason": "Just as Binder Clip gathers the stack, Scissors suggests cutting it in half. One team or two? The paperwork has opinions."
+        }
+      },
+      "pencil": {
+        "displayName": "Pencil",
+        "visualKey": "stationery-pencil",
+        "variations": {
+          "a": {
+            "body": "You put down a line before you know what it’s going to be. Fish or airship? There’s time.\n\nYour ideas arrive as sketches, which is exactly why people feel free to add to them."
+          },
+          "b": {
+            "body": "“Just to see what happens” is how you recruit people. Even the leftovers on toast become a little discovery.\n\nYou generally start writing the recipe halfway through eating the prototype."
+          },
+          "c": {
+            "body": "Change direction halfway and the old line becomes an underdrawing. Your detours tend to turn up something worth keeping.\n\nBefore the signature goes on, there’s already a sequel scribbled in the margin."
+          }
+        },
+        "mottos": [
+          "Start with a sketch.",
+          "A one-line adventure.",
+          "Fish or airship? Later."
+        ],
+        "good": {
+          "typeId": "scissors",
+          "reason": "Pencil sketches a what-if and Scissors makes it real. The prototypes are multiplying faster than the table space."
+        },
+        "bad": {
+          "typeId": "ruler",
+          "reason": "Every curl Pencil adds sends Ruler looking for a measurable stretch. The finished map has exactly one straight road."
+        }
+      },
+      "eraser": {
+        "displayName": "Eraser",
+        "visualKey": "stationery-eraser",
+        "variations": {
+          "a": {
+            "body": "When someone trips over a word, you pick up the thread. You make room for a fresh start without putting a spotlight on the slip.\n\nThere may be eraser crumbs. The awkwardness rarely sticks."
+          },
+          "b": {
+            "body": "A big X lands on the calendar and you’re already asking what day works next. With you around, one mistake doesn’t take up the whole page.\n\nYou know how much pressure it takes without rubbing through the paper."
+          },
+          "c": {
+            "body": "A friend misses the same jump three times. Your “Another go?” sounds just as ordinary the third time. Some nights that’s everything.\n\nThere’s a spare do-over in your drawer with your own name on it, too."
+          }
+        },
+        "mottos": [
+          "Room for one more go.",
+          "Still a good page.",
+          "Breathe. It’s a draft again."
+        ],
+        "good": {
+          "typeId": "binderClip",
+          "reason": "Eraser makes space for a fresh start and Binder Clip draws the circle together. Even late arrivals get a seat."
+        },
+        "bad": {
+          "typeId": "stickyNote",
+          "reason": "Eraser clears the mistake. Sticky Note marks the spot for next time. Two entirely sincere kinds of help end up on the same page."
+        }
+      },
+      "highlighter": {
+        "displayName": "Highlighter",
+        "visualKey": "stationery-highlighter",
+        "variations": {
+          "a": {
+            "body": "One sentence from a long conversation is still glowing on the way home. You can find it and give it back to the speaker.\n\nColor everything and you just have yellow paper. You save the good ink for one line."
+          },
+          "b": {
+            "body": "Ask you about a trip and the first thing back is the color of the evening sky. The sightseeing tally can wait.\n\nSomehow your listener gets to stand there for a second. The itinerary missed the best landmark."
+          },
+          "c": {
+            "body": "Your friend makes a rice ball. The way they wrap the seaweed is genuinely elegant, and you’re the person who says so.\n\nThere’s no awards ceremony. First prize is already underlined."
+          }
+        },
+        "mottos": [
+          "Give one line the glow.",
+          "That bit. I love that bit.",
+          "Today’s headline is the sky."
+        ],
+        "good": {
+          "typeId": "stickyNote",
+          "reason": "Highlighter finds the day’s best line. Sticky Note knows who’d love it. A small delight reaches exactly the right person."
+        },
+        "bad": {
+          "typeId": "notebook",
+          "reason": "Highlighter points to one line. Notebook starts two pages earlier. The better the story, the later they are for lunch."
+        }
+      }
+    }
+  },
+  "home": {
+    "id": "stationery",
+    "icon": {
+      "emoji": "✏️",
+      "label": {
+        "ja": "文房具",
+        "en": "Stationery"
+      }
+    },
+    "cardTitle": {
+      "ja": {
+        "line1": "文房具",
+        "line2": "タイプ診断"
+      },
+      "en": {
+        "line1": "Stationery",
+        "line2": "Type"
+      }
+    },
+    "description": {
+      "ja": "もしあなたが文房具だったら？",
+      "en": "Which piece of stationery would you be?"
+    },
+    "accessibleLabel": {
+      "ja": "文房具タイプ診断を始める",
+      "en": "Start the Stationery Type quiz"
+    }
+  }
+}

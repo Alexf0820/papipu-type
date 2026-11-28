@@ -1,4 +1,5 @@
 import {
+  stationeryBody,
   PizzaMargheritaBody, PizzaPepperoniBody, PizzaQuattroFormaggiBody, PizzaMushroomBody, PizzaSeafoodBody, PizzaHawaiianBody, PizzaVeggieBody, PizzaMarinaraBody,
   ChairBody,
   FirePitBody,
@@ -71,6 +72,14 @@ const VISUALS: Record<VisualKey, VisualDefinition> = {
   "pizza-hawaiian": { Body: PizzaHawaiianBody },
   "pizza-veggie": { Body: PizzaVeggieBody },
   "pizza-marinara": { Body: PizzaMarinaraBody },
+  "stationery-ruler": { Body: stationeryBody("/characters/stationery-ruler.png", "translate(254 259) scale(0.78)") },
+  "stationery-scissors": { Body: stationeryBody("/characters/stationery-scissors.png", "translate(255 262) scale(0.68)") },
+  "stationery-notebook": { Body: stationeryBody("/characters/stationery-notebook.png", "translate(263 251) scale(0.95)") },
+  "stationery-sticky-note": { Body: stationeryBody("/characters/stationery-sticky-note.png", "translate(252 252) scale(0.95)") },
+  "stationery-binder-clip": { Body: stationeryBody("/characters/stationery-binder-clip.png", "translate(251 349) scale(0.9)") },
+  "stationery-pencil": { Body: stationeryBody("/characters/stationery-pencil.png", "translate(255 246) scale(0.78)") },
+  "stationery-eraser": { Body: stationeryBody("/characters/stationery-eraser.png", "translate(318 253) scale(0.89)") },
+  "stationery-highlighter": { Body: stationeryBody("/characters/stationery-highlighter.png", "translate(255 249) scale(0.85)") },
 };
 
 export function getVisual(key: string): VisualDefinition | undefined {

@@ -45,7 +45,15 @@ export type VisualKey =
   | "pizza-seafood"
   | "pizza-hawaiian"
   | "pizza-veggie"
-  | "pizza-marinara";
+  | "pizza-marinara"
+  | "stationery-ruler"
+  | "stationery-scissors"
+  | "stationery-notebook"
+  | "stationery-sticky-note"
+  | "stationery-binder-clip"
+  | "stationery-pencil"
+  | "stationery-eraser"
+  | "stationery-highlighter";
 
 export type VisualDefinition = {
   /** SVG body today; WebP or animated SVG can replace this later. */

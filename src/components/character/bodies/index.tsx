@@ -382,3 +382,14 @@ export function PizzaMarinaraBody({ face }: CharacterBodyProps) {
     </BodySvg>
   );
 }
+
+/** Unmodified stationery artwork sits beneath the standard expression layer. */
+export function stationeryBody(asset: string, faceTransform: string) {
+  return function StationeryBody({ face }: CharacterBodyProps) {
+    return (
+      <BodySvg face={face} faceTransform={faceTransform}>
+        <image href={asset} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
+      </BodySvg>
+    );
+  };
+}
