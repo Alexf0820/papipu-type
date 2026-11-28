@@ -2,8 +2,7 @@ export type AdPlacement = "home" | "result";
 
 export type AdPlaceholderSize = "leaderboard" | "rectangle" | "mobile";
 
-function readEnvFlag(name: string): boolean | undefined {
-  const value = process.env[name];
+function readEnvFlag(value: string | undefined): boolean | undefined {
   if (value === undefined || value === "") {
     return undefined;
   }
@@ -16,17 +15,17 @@ export function getAdsenseClientId(): string | undefined {
 }
 
 export function getAdsenseSlotId(placement: AdPlacement): string | undefined {
-  const envKey =
+  const slot =
     placement === "home"
-      ? "NEXT_PUBLIC_ADSENSE_SLOT_HOME"
-      : "NEXT_PUBLIC_ADSENSE_SLOT_RESULT";
-  const id = process.env[envKey]?.trim();
+      ? process.env.NEXT_PUBLIC_ADSENSE_SLOT_HOME
+      : process.env.NEXT_PUBLIC_ADSENSE_SLOT_RESULT;
+  const id = slot?.trim();
   return id || undefined;
 }
 
 /** Whether a placement is configured for live AdSense rendering. */
 export function isAdsConfigured(placement: AdPlacement): boolean {
-  if (readEnvFlag("NEXT_PUBLIC_ADS_ENABLED") !== true) {
+  if (readEnvFlag(process.env.NEXT_PUBLIC_ADS_ENABLED) !== true) {
     return false;
   }
 
@@ -38,7 +37,7 @@ export function isAdsConfigured(placement: AdPlacement): boolean {
  * Default: on in development, off in production when unset.
  */
 export function shouldShowAdPlaceholders(): boolean {
-  const placeholders = readEnvFlag("NEXT_PUBLIC_AD_PLACEHOLDERS_ENABLED");
+  const placeholders = readEnvFlag(process.env.NEXT_PUBLIC_AD_PLACEHOLDERS_ENABLED);
   if (placeholders === false) {
     return false;
   }

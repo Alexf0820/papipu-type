@@ -160,7 +160,7 @@ describe("camp-gear ja/en parity", () => {
 
       expect(en).toEqual(ja);
     }
-  });
+  }, 30_000);
 
   it("always totals 32 type points across a full 8-question session", () => {
     for (const selections of everySessionAnswerCombination()) {

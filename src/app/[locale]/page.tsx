@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 import { AdSlot } from "@/components/AdSlot";
@@ -7,6 +8,14 @@ import { QuizListing } from "@/components/home/QuizListing";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { isValidLocale } from "@/lib/locale";
+
+export async function generateMetadata({ params }: PageProps<"/[locale]">) {
+  const { locale } = await params;
+  if (!isValidLocale(locale)) notFound();
+  return locale === "ja"
+    ? pageMetadata(locale, "", "パピプタイプ｜身近なモノで遊ぶ性格診断", "キャンプ道具、お寿司、ピザ。8つの質問に答えると、身近なモノにたとえたあなたのタイプが見つかります。")
+    : pageMetadata(locale, "", "Papipu Type | Playful personality quizzes", "Are you a lantern, a scoop of ice cream, or a slice of pizza? Pick a quiz and answer eight questions to find your everyday alter ego.");
+}
 
 export default async function LocaleHomePage({
   params,

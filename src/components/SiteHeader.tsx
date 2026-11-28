@@ -11,11 +11,11 @@ type SiteHeaderProps = {
 
 export function SiteHeader({ locale, path }: SiteHeaderProps) {
   return (
-    <header className="relative z-10 mb-10 flex items-center justify-between gap-3">
+    <header className="relative z-10 mb-10 flex items-center flex-wrap justify-between gap-2 sm:gap-3">
       <div className="flex min-w-0 flex-col gap-0.5">
         <Link
           href={`/${locale}`}
-          className="flex items-center gap-2 text-lg font-extrabold"
+          className="flex items-center gap-1 whitespace-nowrap text-base sm:gap-2 sm:text-lg font-extrabold"
         >
           <span className="text-2xl" aria-hidden="true">
             🍿
