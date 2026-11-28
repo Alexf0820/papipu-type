@@ -1,3 +1,4 @@
+import { quizMetadata } from "@/lib/quizMetadata";
 import { notFound } from "next/navigation";
 
 import { SiteHeader } from "@/components/SiteHeader";
@@ -7,6 +8,8 @@ import { isValidLocale } from "@/lib/locale";
 import { getQuiz, getQuizLocales } from "@/lib/type-engine/registry";
 
 const DONUT_PATH = `/${DONUT_QUIZ_ID}`;
+
+export const generateMetadata = quizMetadata(DONUT_QUIZ_ID);
 
 export function generateStaticParams() {
   return getQuizLocales(DONUT_QUIZ_ID).map((locale) => ({ locale }));

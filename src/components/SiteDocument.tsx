@@ -1,19 +1,13 @@
-import type { Metadata } from "next";
-import { Suspense } from "react";
+import { Suspense, type ReactNode } from "react";
 
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { PageViewTracker } from "@/components/analytics/PageViewTracker";
+import type { Locale } from "@/lib/locale";
+import "@/app/globals.css";
 
-import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "Papipu Type",
-  description: "What type are you? Coming soon.",
-};
-
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export function SiteDocument({ locale, children }: { locale: Locale; children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang={locale}>
       <body>
         <GoogleAnalytics />
         <Suspense fallback={null}>

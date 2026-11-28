@@ -1,3 +1,4 @@
+import { quizMetadata } from "@/lib/quizMetadata";
 import { notFound } from "next/navigation";
 
 import { SiteHeader } from "@/components/SiteHeader";
@@ -7,6 +8,8 @@ import { isValidLocale } from "@/lib/locale";
 import { getQuiz, getQuizLocales } from "@/lib/type-engine/registry";
 
 const ICE_CREAM_PATH = `/${ICE_CREAM_QUIZ_ID}`;
+
+export const generateMetadata = quizMetadata(ICE_CREAM_QUIZ_ID);
 
 export function generateStaticParams() {
   return getQuizLocales(ICE_CREAM_QUIZ_ID).map((locale) => ({ locale }));

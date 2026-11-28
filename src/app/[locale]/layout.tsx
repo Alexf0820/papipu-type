@@ -1,3 +1,4 @@
+import { SiteDocument } from "@/components/SiteDocument";
 import { notFound } from "next/navigation";
 
 import { isValidLocale } from "@/lib/locale";
@@ -12,5 +13,5 @@ export default async function LocaleLayout({
     notFound();
   }
 
-  return <>{children}</>;
+  return <SiteDocument locale={locale}>{children}</SiteDocument>;
 }

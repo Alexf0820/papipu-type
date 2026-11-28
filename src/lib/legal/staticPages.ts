@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 
 import { PARENT_PROJECT_NAME } from "@/lib/brand/labels";
@@ -192,8 +193,9 @@ export function createStaticPageMetadata(
 ): Metadata {
   const copy = getStaticPageCopy(locale, pageId);
 
-  return {
-    title: copy.title,
-    description: copy.sections[0]?.paragraphs[0],
-  };
+  const title = locale === "ja" && pageId === "about" ? "パピプタイプについて" : copy.title;
+  const description = pageId === "contact"
+    ? (locale === "ja" ? "Papipu Typeについてのご意見やお問い合わせを受け付けています。" : "Send a question or share feedback with the Papipu Type team.")
+    : copy.sections[0].paragraphs[0];
+  return pageMetadata(locale, getStaticPagePath(pageId), `${title} | Papipu Type`, description);
 }
