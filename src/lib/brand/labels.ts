@@ -32,6 +32,8 @@ export const UI_LABELS: Record<
     tryAgain: string;
     /** Clipboard fallback after share. */
     shareCopied: string;
+    artworkLoading: string;
+    artworkUnavailable: string;
     supportLink: string;
   }
 > = {
@@ -44,6 +46,8 @@ export const UI_LABELS: Record<
     shareResult: "結果をシェア",
     tryAgain: "もう一度診断する",
     shareCopied: "リンクをコピーしました！",
+    artworkLoading: "準備中",
+    artworkUnavailable: "画像を表示できません",
     supportLink: "☕ 応援する",
   },
   en: {
@@ -55,6 +59,8 @@ export const UI_LABELS: Record<
     shareResult: "Share My Result",
     tryAgain: "Try Again",
     shareCopied: "Link copied!",
+    artworkLoading: "Loading",
+    artworkUnavailable: "Image unavailable",
     supportLink: "☕ Support us",
   },
 };

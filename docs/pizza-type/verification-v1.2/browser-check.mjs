@@ -39,7 +39,7 @@ const norm=x=>x.replace(/\s+/g,' ').trim();
    const r=h.results[l][t], text=norm(await page.locator('main').innerText());
    for(const paragraph of r.variations[v].body.split('\n\n'))assert(text.includes(norm(paragraph)),`${l}/${t}:${v} paragraph`);
    for(const s of [r.good.reason,r.bad.reason,r.mottos[vi]])assert(text.includes(norm(s)),`${l}/${t}:${v} result text`);
-   const body=page.locator('main img[src^="/characters/"]');await body.waitFor({state:'visible'});assert.equal(new URL(await body.getAttribute('src'),page.url()).pathname,'/characters/'+r.visualKey+'.png');
+   const body=page.locator('main img[src*="/characters/"]');await body.waitFor({state:'visible'});assert.equal(new URL(await body.getAttribute('src'),page.url()).pathname,'/characters/'+r.visualKey+'.png');
    const svg=body.locator('..').locator('svg').first();
    const face=await svg.evaluate(svg=>{const g=svg.querySelector(':scope > g'); const b=g.getBoundingClientRect(),s=svg.getBoundingClientRect();return {expression:g.querySelector('[fill="#8ED2F4"]')?'sweat-smile':g.querySelector('circle')?'smile':'noon',transform:g.getAttribute('transform'),bounds:{left:b.left-s.left,top:b.top-s.top,width:b.width,height:b.height},svg:{width:s.width,height:s.height}}});
    assert.equal(face.expression,['smile','sweat-smile','noon'][vi]);assert(face.bounds.left>=0&&face.bounds.top>=0&&face.bounds.left+face.bounds.width<=face.svg.width&&face.bounds.top+face.bounds.height<=face.svg.height);
