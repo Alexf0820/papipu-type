@@ -30,7 +30,7 @@ export default async function StationeryPage({
       <SiteHeader locale={locale} path={STATIONERY_PATH} />
       <main className="space-y-6">
         <h1 className="text-2xl font-extrabold text-slate-800 sm:text-3xl">{quiz.title}</h1>
-        <QuizFlow quiz={quiz} showCompatibilityCharacters />
+        <QuizFlow quiz={quiz} />
       </main>
     </div>
   );
