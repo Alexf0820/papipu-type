@@ -1,49 +1,16 @@
-import type { ReactNode } from "react";
-
 import type { CharacterBodyProps } from "../types";
-
-const OUTLINE = "#202124";
-const STROKE = 10;
-
-function BodySvg({
-  face,
-  faceTransform,
-  children,
-}: CharacterBodyProps & {
-  faceTransform: string;
-  children: ReactNode;
-}) {
-  return (
-    <svg
-      viewBox="0 0 512 512"
-      xmlns="http://www.w3.org/2000/svg"
-      className="h-full w-full"
-      aria-hidden="true"
-    >
-      {children}
-      <g transform={faceTransform}>{face}</g>
-    </svg>
-  );
-}
+import { CharacterArtwork } from "./CharacterArtwork";
 
 /** Tent peg — forged peg image asset (no SVG redraw). */
 const PEG_BODY_SRC = "/characters/peg-body.jpg";
 
 export function PegBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg
+    <CharacterArtwork
+      src={PEG_BODY_SRC}
       face={face}
       faceTransform="translate(258 188) rotate(22) scale(0.43)"
-    >
-      <image
-        href={PEG_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    />
   );
 }
 
@@ -52,16 +19,11 @@ const TENT_BODY_SRC = "/characters/tent-body.jpg";
 
 export function TentBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(335 248) rotate(3) scale(0.48)">
-      <image
-        href={TENT_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    <CharacterArtwork
+      src={TENT_BODY_SRC}
+      face={face}
+      faceTransform="translate(335 248) rotate(3) scale(0.48)"
+    />
   );
 }
 
@@ -70,16 +32,11 @@ const LANTERN_BODY_SRC = "/characters/lantern-body.jpg";
 
 export function LanternBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 232) scale(0.62)">
-      <image
-        href={LANTERN_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    <CharacterArtwork
+      src={LANTERN_BODY_SRC}
+      face={face}
+      faceTransform="translate(256 232) scale(0.62)"
+    />
   );
 }
 
@@ -88,19 +45,11 @@ const CHAIR_BODY_SRC = "/characters/chair-body.jpg";
 
 export function ChairBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg
+    <CharacterArtwork
+      src={CHAIR_BODY_SRC}
       face={face}
       faceTransform="translate(282 148) rotate(7) scale(0.46)"
-    >
-      <image
-        href={CHAIR_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    />
   );
 }
 
@@ -109,16 +58,11 @@ const FIRE_PIT_BODY_SRC = "/characters/fire-pit-body.jpg";
 
 export function FirePitBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 270) scale(0.44)">
-      <image
-        href={FIRE_PIT_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    <CharacterArtwork
+      src={FIRE_PIT_BODY_SRC}
+      face={face}
+      faceTransform="translate(256 270) scale(0.44)"
+    />
   );
 }
 
@@ -127,19 +71,11 @@ const SLEEPING_BAG_BODY_SRC = "/characters/sleeping-bag-body.jpg";
 
 export function SleepingBagBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg
+    <CharacterArtwork
+      src={SLEEPING_BAG_BODY_SRC}
       face={face}
       faceTransform="translate(283 128) rotate(22) scale(0.44)"
-    >
-      <image
-        href={SLEEPING_BAG_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    />
   );
 }
 
@@ -148,19 +84,11 @@ const KNIFE_BODY_SRC = "/characters/knife-body.jpg";
 
 export function KnifeBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg
+    <CharacterArtwork
+      src={KNIFE_BODY_SRC}
       face={face}
       faceTransform="translate(294 298) rotate(29) scale(0.42)"
-    >
-      <image
-        href={KNIFE_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    />
   );
 }
 
@@ -216,16 +144,7 @@ function SpaghettiBody({
   faceTransform,
 }: CharacterBodyProps & { src: string; faceTransform: string }) {
   return (
-    <BodySvg face={face} faceTransform={faceTransform}>
-      <image
-        href={src}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    <CharacterArtwork src={src} face={face} faceTransform={faceTransform} />
   );
 }
 
@@ -262,7 +181,7 @@ export function SpaghettiSquidInkBody({ face }: CharacterBodyProps) {
 }
 
 function SushiBody({ face, src, faceTransform }: CharacterBodyProps & { src: string; faceTransform: string }) {
-  return <BodySvg face={face} faceTransform={faceTransform}><image href={src} x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" /></BodySvg>;
+  return <CharacterArtwork src={src} face={face} faceTransform={faceTransform} />;
 }
 
 export function SushiTunaBody({ face }: CharacterBodyProps) { return <SushiBody face={face} src={SUSHI_BODY_SRCS.tuna} faceTransform="translate(260 263) rotate(5) scale(0.42)" />; }
@@ -275,7 +194,7 @@ export function SushiSushiRollBody({ face }: CharacterBodyProps) { return <Sushi
 export function SushiSquidBody({ face }: CharacterBodyProps) { return <SushiBody face={face} src={SUSHI_BODY_SRCS.squid} faceTransform="translate(260 264) rotate(5) scale(0.42)" />; }
 
 function IceCreamBody({ face, src }: CharacterBodyProps & { src: string }) {
-  return <BodySvg face={face} faceTransform="translate(256 365) scale(0.42)"><image href={src} x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" /></BodySvg>;
+  return <CharacterArtwork src={src} face={face} faceTransform="translate(256 365) scale(0.42)" />;
 }
 
 export function IceCreamVanillaBody({ face }: CharacterBodyProps) { return <IceCreamBody face={face} src={ICE_CREAM_BODY_SRCS.vanilla} />; }
@@ -288,7 +207,7 @@ export function IceCreamRainbowBody({ face }: CharacterBodyProps) { return <IceC
 export function IceCreamSorbetBody({ face }: CharacterBodyProps) { return <IceCreamBody face={face} src={ICE_CREAM_BODY_SRCS.sorbet} />; }
 
 function DonutBody({ face, src, faceTransform = "translate(256 315) scale(0.42)" }: CharacterBodyProps & { src: string; faceTransform?: string }) {
-  return <BodySvg face={face} faceTransform={faceTransform}><image href={src} x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" /></BodySvg>;
+  return <CharacterArtwork src={src} face={face} faceTransform={faceTransform} />;
 }
 
 export function DonutGlazedBody({ face }: CharacterBodyProps) { return <DonutBody face={face} src={DONUT_BODY_SRCS.glazed} />; }
@@ -302,84 +221,92 @@ export function DonutMochiBody({ face }: CharacterBodyProps) { return <DonutBody
 
 export function HammerBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg
+    <CharacterArtwork
+      src={HAMMER_BODY_SRC}
       face={face}
       faceTransform="translate(290 279) rotate(30) scale(0.44)"
-    >
-      <image
-        href={HAMMER_BODY_SRC}
-        x={0}
-        y={0}
-        width={512}
-        height={512}
-        preserveAspectRatio="xMidYMid meet"
-      />
-    </BodySvg>
+    />
   );
 }
 
 // Pizza originals are preserved byte-for-byte; faces use the shared overlay.
 export function PizzaMargheritaBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 392) scale(0.58)">
-      <image href="/characters/pizza-margherita.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-margherita.png"
+      face={face}
+      faceTransform="translate(256 392) scale(0.58)"
+    />
   );
 }
 
 export function PizzaPepperoniBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 394) scale(0.58)">
-      <image href="/characters/pizza-pepperoni.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-pepperoni.png"
+      face={face}
+      faceTransform="translate(256 394) scale(0.58)"
+    />
   );
 }
 
 export function PizzaQuattroFormaggiBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(255 391) scale(0.58)">
-      <image href="/characters/pizza-quattro-formaggi.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-quattro-formaggi.png"
+      face={face}
+      faceTransform="translate(255 391) scale(0.58)"
+    />
   );
 }
 
 export function PizzaMushroomBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 393) scale(0.58)">
-      <image href="/characters/pizza-mushroom.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-mushroom.png"
+      face={face}
+      faceTransform="translate(256 393) scale(0.58)"
+    />
   );
 }
 
 export function PizzaSeafoodBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 394) scale(0.58)">
-      <image href="/characters/pizza-seafood.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-seafood.png"
+      face={face}
+      faceTransform="translate(256 394) scale(0.58)"
+    />
   );
 }
 
 export function PizzaHawaiianBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 392) scale(0.58)">
-      <image href="/characters/pizza-hawaiian.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-hawaiian.png"
+      face={face}
+      faceTransform="translate(256 392) scale(0.58)"
+    />
   );
 }
 
 export function PizzaVeggieBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 393) scale(0.58)">
-      <image href="/characters/pizza-veggie.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-veggie.png"
+      face={face}
+      faceTransform="translate(256 393) scale(0.58)"
+    />
   );
 }
 
 export function PizzaMarinaraBody({ face }: CharacterBodyProps) {
   return (
-    <BodySvg face={face} faceTransform="translate(256 392) scale(0.58)">
-      <image href="/characters/pizza-marinara.png" x={0} y={0} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-    </BodySvg>
+    <CharacterArtwork
+      src="/characters/pizza-marinara.png"
+      face={face}
+      faceTransform="translate(256 392) scale(0.58)"
+    />
   );
 }
 
@@ -387,9 +314,7 @@ export function PizzaMarinaraBody({ face }: CharacterBodyProps) {
 export function stationeryBody(asset: string, faceTransform: string) {
   return function StationeryBody({ face }: CharacterBodyProps) {
     return (
-      <BodySvg face={face} faceTransform={faceTransform}>
-        <image href={asset} width={512} height={512} preserveAspectRatio="xMidYMid meet" />
-      </BodySvg>
+      <CharacterArtwork src={asset} face={face} faceTransform={faceTransform} />
     );
   };
 }
