@@ -53,7 +53,15 @@ export type VisualKey =
   | "stationery-binder-clip"
   | "stationery-pencil"
   | "stationery-eraser"
-  | "stationery-highlighter";
+  | "stationery-highlighter"
+  | "house-cat-keyboard"
+  | "house-cat-greeter"
+  | "house-cat-box"
+  | "house-cat-lookout"
+  | "house-cat-sunbeam"
+  | "house-cat-sprinter"
+  | "house-cat-kneader"
+  | "house-cat-courier";
 
 export type VisualDefinition = {
   /** SVG body today; WebP or animated SVG can replace this later. */

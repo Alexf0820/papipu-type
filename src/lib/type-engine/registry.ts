@@ -1,3 +1,7 @@
+import { HOUSE_CAT_QUIZ_ID } from "@/data/quizzes/house-cat/definition";
+import { houseCatQuizJa } from "@/data/quizzes/house-cat/ja";
+import { houseCatQuizEn } from "@/data/quizzes/house-cat/en";
+import { getHouseCatResultContent } from "@/data/quizzes/house-cat/results";
 import { STATIONERY_QUIZ_ID } from "@/data/quizzes/stationery/definition";
 import { stationeryQuizJa } from "@/data/quizzes/stationery/ja";
 import { stationeryQuizEn } from "@/data/quizzes/stationery/en";
@@ -49,6 +53,7 @@ const QUIZZES: Record<string, Partial<Record<Locale, Quiz>>> = {
   [DONUT_QUIZ_ID]: { ja: donutQuizJa, en: donutQuizEn },
   [PIZZA_QUIZ_ID]: { ja: pizzaQuizJa, en: pizzaQuizEn },
   [STATIONERY_QUIZ_ID]: { ja: stationeryQuizJa, en: stationeryQuizEn },
+  [HOUSE_CAT_QUIZ_ID]: { ja: houseCatQuizJa, en: houseCatQuizEn },
 };
 
 const RESULT_CONTENT: Record<
@@ -68,6 +73,7 @@ const RESULT_CONTENT: Record<
   [DONUT_QUIZ_ID]: { ja: getDonutResultContent("ja"), en: getDonutResultContent("en") },
   [PIZZA_QUIZ_ID]: { ja: getPizzaResultContent("ja"), en: getPizzaResultContent("en") },
   [STATIONERY_QUIZ_ID]: { ja: getStationeryResultContent("ja"), en: getStationeryResultContent("en") },
+  [HOUSE_CAT_QUIZ_ID]: { ja: getHouseCatResultContent("ja"), en: getHouseCatResultContent("en") },
 };
 
 export function getQuiz(quizId: string, locale: Locale): Quiz | undefined {
