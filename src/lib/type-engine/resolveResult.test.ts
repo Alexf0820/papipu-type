@@ -16,18 +16,20 @@ const sessionQuiz = buildSessionQuiz(
   CAMP_GEAR_CATEGORIES.map((category) => category[0]!),
 );
 
-function answerAll(choiceId: string): QuizSelection[] {
-  return sessionQuiz.questions.map((question) => ({
-    questionId: question.id,
-    choiceId,
-  }));
-}
+const pegAnswers: QuizSelection[] = [
+  { questionId: "q01", choiceId: "a" },
+  { questionId: "q05", choiceId: "a" },
+  { questionId: "q09", choiceId: "d" },
+  { questionId: "q13", choiceId: "c" },
+  { questionId: "q17", choiceId: "b" },
+  { questionId: "q21", choiceId: "a" },
+  { questionId: "q25", choiceId: "b" },
+  { questionId: "q29", choiceId: "d" },
+];
 
 describe("resolveCampGearResult", () => {
-  const allA = answerAll("a");
-
   it("resolves the top type from scoring", () => {
-    const result = resolveCampGearResult(sessionQuiz, allA);
+    const result = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(result.typeId).toBe("peg");
     expect(result.typeScore).toBeGreaterThan(0);
@@ -38,8 +40,8 @@ describe("resolveCampGearResult", () => {
       campGearQuizEn,
       CAMP_GEAR_CATEGORIES.map((category) => category[0]!),
     );
-    const ja = resolveCampGearResult(sessionQuiz, allA);
-    const en = resolveCampGearResult(enSession, allA);
+    const ja = resolveCampGearResult(sessionQuiz, pegAnswers);
+    const en = resolveCampGearResult(enSession, pegAnswers);
 
     expect(ja.locale).toBe("ja");
     expect(ja.displayName).toBe("ペグ");
@@ -52,15 +54,15 @@ describe("resolveCampGearResult", () => {
       campGearQuizEn,
       CAMP_GEAR_CATEGORIES.map((category) => category[0]!),
     );
-    const ja = resolveCampGearResult(sessionQuiz, allA);
-    const en = resolveCampGearResult(enSession, allA);
+    const ja = resolveCampGearResult(sessionQuiz, pegAnswers);
+    const en = resolveCampGearResult(enSession, pegAnswers);
 
     expect(ja.typeId).toBe(en.typeId);
     expect(ja.variationId).toBe(en.variationId);
   });
 
   it("does not mix locales in body text", () => {
-    const result = resolveCampGearResult(sessionQuiz, allA);
+    const result = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(result.body).toBe(
       getCampGearResultContent("ja")[result.typeId as keyof ReturnType<typeof getCampGearResultContent>].variations[result.variationId].body,
@@ -75,20 +77,20 @@ describe("resolveCampGearResult", () => {
   });
 
   it("includes good and bad compatibility from the same locale", () => {
-    const result = resolveCampGearResult(sessionQuiz, allA);
+    const result = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(result.good.displayName.length).toBeGreaterThan(0);
     expect(result.bad.displayName.length).toBeGreaterThan(0);
   });
 
   it("exposes three motto candidates", () => {
-    const result = resolveCampGearResult(sessionQuiz, allA);
+    const result = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(result.mottos).toHaveLength(3);
   });
 
   it("retains debug data without exposing it in display fields", () => {
-    const result = resolveCampGearResult(sessionQuiz, allA);
+    const result = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(result.debug.selections).toHaveLength(8);
     expect(result.debug.scores.mainCounts).toBeDefined();
@@ -96,12 +98,12 @@ describe("resolveCampGearResult", () => {
   });
 
   it("updates debug scores when an answer is replaced without double counting", () => {
-    const q1B = allA.map((selection) =>
+    const q1B = pegAnswers.map((selection) =>
       selection.questionId === "q01"
         ? { ...selection, choiceId: "b" as const }
         : selection,
     );
-    const before = resolveCampGearResult(sessionQuiz, allA);
+    const before = resolveCampGearResult(sessionQuiz, pegAnswers);
     const after = resolveCampGearResult(sessionQuiz, q1B);
 
     expect(after.debug.selections[0]!.choiceId).toBe("b");
@@ -111,8 +113,8 @@ describe("resolveCampGearResult", () => {
   });
 
   it("picks the same variation for the same answers every time", () => {
-    const first = resolveCampGearResult(sessionQuiz, allA);
-    const second = resolveCampGearResult(sessionQuiz, allA);
+    const first = resolveCampGearResult(sessionQuiz, pegAnswers);
+    const second = resolveCampGearResult(sessionQuiz, pegAnswers);
 
     expect(first.variationId).toBe(second.variationId);
   });

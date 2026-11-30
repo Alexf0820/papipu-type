@@ -17,7 +17,7 @@ const SUSHI_TEXT_EN: SushiText = {
       text: "Your friend brings along someone you've never met.",
       choices: {
         a: "I'm curious what they're like.",
-        b: "Welcome them normally. They'll probably fit right in.",
+        b: "Make room and ask, “What are you drinking?” Just like that, they’re part of the table.",
         c: "Bring up something everyone can talk about.",
         d: "No need to force a friendship. We'll get there eventually.",
       },
@@ -25,8 +25,8 @@ const SUSHI_TEXT_EN: SushiText = {
     q03: {
       text: "Your group chat suddenly explodes with messages.",
       choices: {
-        a: "I'm reading it. I'm definitely reading it.",
-        b: "I'm usually part of the conversation.",
+        a: "I’m reading along. The second there’s a meeting time, that bit sticks.",
+        b: "If the chat splits into two conversations, I’ll happily join both.",
         c: "If the conversation starts going nowhere, I want to summarize what's happening.",
         d: "If it looks interesting, I'll jump in halfway through.",
       },
@@ -34,10 +34,10 @@ const SUSHI_TEXT_EN: SushiText = {
     q04: {
       text: "Which sounds most like your friendships?",
       choices: {
-        a: "I like people who are fun to be around.",
+        a: "A few people I can know for years matter more to me.",
         b: "I want people I can relax around without trying too hard.",
-        c: "A few people I can know for years matter more to me.",
-        d: "People who see things differently from me can be interesting.",
+        c: "I like introducing friends I think would click. “Wait, you’d both love that little place.”",
+        d: "I love it when one person says something and the whole table cracks up.",
       },
     },
     q05: {
@@ -52,43 +52,43 @@ const SUSHI_TEXT_EN: SushiText = {
     q06: {
       text: "You're traveling and spot an interesting place that wasn't in the plan.",
       choices: {
-        a: "Something about it is weirdly calling to me.",
+        a: "If everyone wants to go, let's go.",
         b: "Go in. This is part of traveling.",
-        c: "Check the schedule. If there's time, sure.",
-        d: "If everyone wants to go, let's go.",
+        c: "Something about it is weirdly calling to me.",
+        d: "Check the schedule. If there's time, sure.",
       },
     },
     q07: {
       text: "You had plans to go out, but it's raining all morning.",
       choices: {
-        a: "Rearrange the plan.",
+        a: "Think of something that's actually more fun because it's raining.",
         b: "Find something else fun to do.",
-        c: "Think of something that's actually more fun because it's raining.",
+        c: "Pick somewhere indoors and send everyone the new meeting spot.",
         d: "Stay in instead. That's not bad either.",
       },
     },
     q08: {
       text: "You suddenly find out tomorrow is a day off.",
       choices: {
-        a: "Go somewhere I've been wanting to visit.",
+        a: "Yes! I don't have to do anything.",
         b: "Wonder if anyone's free.",
-        c: "Yes! I don't have to do anything.",
-        d: "I'll decide after I wake up.",
+        c: "Decide when I wake up. Something interesting might be happening right outside.",
+        d: "Go somewhere I've been wanting to visit.",
       },
     },
     q09: {
       text: "You come up with an interesting idea.",
       choices: {
-        a: "I want to tell someone about it.",
+        a: "Try a tiny experiment on the spot, my own way.",
         b: "First, figure out whether it's actually possible.",
         c: "I want to add my own twist instead of doing it the usual way.",
-        d: "Try a little bit and see what happens.",
+        d: "I want to tell someone about it.",
       },
     },
     q10: {
       text: "You're making a big purchase. What's the final deciding factor?",
       choices: {
-        a: "Whether I genuinely love it.",
+        a: "Sleep on it. If I still want it in the morning, I’m going back for it.",
         b: "Whether I'll be able to use it for a long time.",
         c: "Whether I can look at it and think, \"Yep. This is the one.\"",
         d: "Whether buying it makes me excited.",
@@ -117,7 +117,7 @@ const SUSHI_TEXT_EN: SushiText = {
       choices: {
         a: "Tell everyone what's happening and adjust the plan.",
         b: "Eh, being a little late probably won't ruin everything.",
-        c: "Reorganize what's left and rebuild the schedule.",
+        c: "Figure out what took longer than expected, then rebuild the rest of the schedule.",
         d: "Hurry. A lot.",
       },
     },
@@ -133,7 +133,7 @@ const SUSHI_TEXT_EN: SushiText = {
     q15: {
       text: "It's the meeting time, but the other person hasn't arrived.",
       choices: {
-        a: "Look around and find something to do while I wait.",
+        a: "If a nearby shop catches my eye, I’ll pop in while I wait.",
         b: "Contact them first.",
         c: "Find somewhere to sit and relax.",
         d: "Start wondering if something happened to them.",
@@ -142,7 +142,7 @@ const SUSHI_TEXT_EN: SushiText = {
     q16: {
       text: "You messed something up. What do you do?",
       choices: {
-        a: "Figure out why so I can do better next time.",
+        a: "Find out where we got stuck, then sort out who’ll take each part on the next try.",
         b: "That's frustrating. I'm doing it again.",
         c: "Talking to someone about it usually helps a little.",
         d: "Honestly, even the failed method is kind of interesting.",
@@ -169,25 +169,25 @@ const SUSHI_TEXT_EN: SushiText = {
     q20: {
       text: "There's one job left that nobody wants to do.",
       choices: {
-        a: "Split it up. It'll be over quickly.", b: "Maybe it'll actually be interesting once I try it.", c: "First question: does this really need to be done?", d: "If it needs doing, I'll do it.",
+        a: "If it needs doing, I'll do it.", b: "Maybe it'll actually be interesting once I try it.", c: "First question: does this really need to be done?", d: "Split it up. It'll be over quickly.",
       },
     },
     q21: {
       text: "At your favorite restaurant, what do you order?",
       choices: {
-        a: "I notice what the person I'm with ordered too.", b: "That mysterious item hiding on the edge of the menu.", c: "Usually the same thing I always get.", d: "A new menu item definitely gets my attention.",
+        a: "Order different things so we can share a bite of each.", b: "That mysterious item hiding on the edge of the menu.", c: "Usually the same thing I always get.", d: "A new menu item definitely gets my attention.",
       },
     },
     q22: {
       text: "When choosing something, what matters a little more than you'd admit?",
       choices: {
-        a: "Whether it feels like me.", b: "Whether using it makes me feel good.", c: "Whether it's interesting.", d: "Quality.",
+        a: "Whether it feels like me.", b: "Something that makes me smile and relax when I pick it up. I’d give one to a friend, too.", c: "Whether it's interesting.", d: "Quality.",
       },
     },
     q23: {
       text: "You have an old favorite you've been using for years.",
       choices: {
-        a: "I want to keep using it until it finally gives up.", b: "It's hard to replace because nothing else feels quite right.", c: "New stuff still catches my attention.", d: "It has memories attached to it, so it's hard to let go.",
+        a: "The new version catches my eye too. If there’s a sample, I’m trying it.", b: "It's hard to replace because nothing else feels quite right.", c: "I want to keep using it until it finally gives up.", d: "It has memories attached to it, so it's hard to let go.",
       },
     },
     q24: {
@@ -199,7 +199,7 @@ const SUSHI_TEXT_EN: SushiText = {
     q25: {
       text: "Something great happens to you.",
       choices: {
-        a: "Enjoy the feeling quietly by myself.", b: "Now I feel like I can do the next thing too.", c: "I want to tell someone.", d: "My excitement level goes way up.",
+        a: "I want to tell someone.", b: "Now I feel like I can do the next thing too.", c: "Enjoy it quietly for a while. I know just who I’ll tell later.", d: "I wonder what made that go so well. Might’ve just found my own little good-luck ritual.",
       },
     },
     q26: {
@@ -211,13 +211,13 @@ const SUSHI_TEXT_EN: SushiText = {
     q27: {
       text: "A friend compliments you.",
       choices: {
-        a: "\"That's what you noticed?\" That's kind of interesting.", b: "\"I know, right?\" I might get slightly carried away.", c: "I'm just genuinely happy.", d: "I say, \"No, no...\" while being extremely pleased inside.",
+        a: "\"That's what you noticed?\" That's kind of interesting.", b: "\"I know, right?\" I might get slightly carried away.", c: "A warm “Thanks! I’m glad we did that together” comes right out.", d: "I say, \"No, no...\" while being extremely pleased inside.",
       },
     },
     q28: {
       text: "Someone disagrees with you.",
       choices: {
-        a: "I'm actually curious to hear an opinion that's different from mine.", b: "Ask why they think that.", c: "Say what I think too.", d: "We can disagree and still get along.",
+        a: "Lean in. “I’ve never heard it put that way. Tell me more.”", b: "Ask why they think that.", c: "Say what I think too.", d: "We can disagree and still get along.",
       },
     },
     q29: {
@@ -229,13 +229,13 @@ const SUSHI_TEXT_EN: SushiText = {
     q30: {
       text: "Which sounds most like one of your strengths?",
       choices: {
-        a: "I'm a little different from other people.", b: "I'm pretty responsible.", c: "I usually get along with people.", d: "I can step up when it really matters.",
+        a: "If an idea feels right to me, I’ll go through with it, even if it’s an unusual one.", b: "I'm pretty responsible.", c: "I usually get along with people.", d: "I can step up when it really matters.",
       },
     },
     q31: {
       text: "What helps you stick with something?",
       choices: {
-        a: "Having a goal.", b: "Finding my own way to make it interesting.", c: "Having someone to enjoy it with.", d: "Being able to keep going without exhausting myself.",
+        a: "Having a goal.", b: "Finding my own way to make it interesting.", c: "Having someone to enjoy it with.", d: "Finding a rhythm with the people around me that all of us can comfortably keep up.",
       },
     },
     q32: {

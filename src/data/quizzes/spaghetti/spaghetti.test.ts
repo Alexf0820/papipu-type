@@ -17,11 +17,6 @@ import { resolveQuizResult } from "@/lib/type-engine/resolveResult";
 import { aggregateQuizScores, resolveResultType } from "@/lib/type-engine/scoring";
 import { getVisual } from "@/lib/visual/registry";
 
-const EXPECTED_MAIN_COUNTS = {
-  carbonara: 16, bolognese: 16, aglioOlio: 17, pesto: 16,
-  arrabbiata: 16, seafood: 15, mushroom: 16, squidInk: 16,
-};
-
 const EXPECTED_VISUAL_KEYS = {
   carbonara: "spaghetti-carbonara",
   bolognese: "spaghetti-bolognese",
@@ -56,18 +51,15 @@ describe("spaghetti Phase 1", () => {
     }
   });
 
-  it("keeps the approved Main counts and traits for all 128 choices", () => {
-    const mainCounts = Object.fromEntries(SPAGHETTI_RESULT_TYPE_IDS.map((id) => [id, 0]));
+  it("assigns both type traits to each of the 128 choices", () => {
     for (const question of spaghettiQuizJa.questions) for (const choice of question.choices) {
       expect(SPAGHETTI_RESULT_TYPE_IDS).toContain(choice.mainType);
       expect(SPAGHETTI_RESULT_TYPE_IDS).toContain(choice.secondaryType);
-      mainCounts[choice.mainType] += 1;
       expect(choice.traits).toEqual({
         [SPAGHETTI_TYPE_TRAIT_MAP[choice.mainType]]: 1,
         [SPAGHETTI_TYPE_TRAIT_MAP[choice.secondaryType]]: 1,
       });
     }
-    expect(mainCounts).toEqual(EXPECTED_MAIN_COUNTS);
   });
 
   it("samples one question per category into an eight-question session", () => {

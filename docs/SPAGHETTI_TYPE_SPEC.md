@@ -40,6 +40,8 @@ Ver.0.2
 
 ## Pre-Production Statistics
 
+These figures record the original Ver.0.2 decision. The subsequent scoring review includes paired simulations and answer-position sensitivity. [Scoring QA, 2026-11-30](quiz-balance-2026-11-30.md).
+
 Monte Carlo: 1,000,000 runs
 
 | Result Type | Final Distribution |
