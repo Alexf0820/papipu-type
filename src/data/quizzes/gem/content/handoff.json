@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "gem",
+    "title": {
+      "ja": "もしもあなたが宝石だったら？",
+      "en": "If You Were a Gem, Which Would You Be?"
+    },
+    "resultTypeIds": [
+      "diamond",
+      "ruby",
+      "sapphire",
+      "emerald",
+      "opal",
+      "amethyst",
+      "pearl",
+      "citrine"
+    ],
+    "traitIds": [
+      "conviction",
+      "enthusiasm",
+      "observation",
+      "patience",
+      "imagination",
+      "focus",
+      "tact",
+      "humor"
+    ],
+    "typeTraitMap": {
+      "diamond": "conviction",
+      "ruby": "enthusiasm",
+      "sapphire": "observation",
+      "emerald": "patience",
+      "opal": "imagination",
+      "amethyst": "focus",
+      "pearl": "tact",
+      "citrine": "humor"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "b": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "c": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "d": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          }
+        },
+        "ja": {
+          "text": "初めての喫茶店。席を選んでいいと言われたら？",
+          "choices": {
+            "a": "メニューは何でもいい。席だけは窓際",
+            "b": "奥で始まったラテアートの実演を一番前で見る",
+            "c": "他の人が通りやすいよう、通路の幅を見て決める",
+            "d": "元気のなさそうな友だちに、日なたの席をすすめる"
+          }
+        },
+        "en": {
+          "text": "The café is new to you, and you can sit anywhere. Where do you go?",
+          "choices": {
+            "a": "I'll order anything. The window seat, though, is essential",
+            "b": "Right up front for the latte art demo that just started",
+            "c": "Check which chair leaves room for people to get past",
+            "d": "Give my tired friend the sunny spot"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "b": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "c": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "d": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          }
+        },
+        "ja": {
+          "text": "白いノートを一冊もらった。最初のページには？",
+          "choices": {
+            "a": "上下を逆にして、後ろから読める小さな漫画",
+            "b": "最近ずっと頭にある一文。納得いくまで字を選ぶ",
+            "c": "みんなに好きな言葉を一行ずつ書いてもらう",
+            "d": "「天才のノート」と書いて、まず自分が笑う"
+          }
+        },
+        "en": {
+          "text": "Someone gives you a blank notebook. What goes on page one?",
+          "choices": {
+            "a": "A tiny comic that reads from the back with the book upside down",
+            "b": "That one sentence in my head, written out until the words feel right",
+            "c": "One line from each friend, in their own handwriting",
+            "d": "“Notebook of a Genius.” It makes me laugh, at least"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "b": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "c": {
+            "mainType": "amethyst",
+            "secondaryType": "emerald"
+          },
+          "d": {
+            "mainType": "ruby",
+            "secondaryType": "citrine"
+          }
+        },
+        "ja": {
+          "text": "友だちと餃子を包む夜。どこから手をつける？",
+          "choices": {
+            "a": "包んだことのない人の隣を空けておく",
+            "b": "ひだは三つと決めている。丸い皮でも四角い皮でも三つ",
+            "c": "指先をちょっとずつ動かして、きれいなひだを極める",
+            "d": "「巨大なの作ろう！」と一枚目の皮を広げる"
+          }
+        },
+        "en": {
+          "text": "You're making dumplings with friends. What's your move?",
+          "choices": {
+            "a": "Leave a space beside me for whoever hasn't tried folding one",
+            "b": "Three pleats. Round wrappers, square wrappers: three pleats",
+            "c": "Work quietly on the tiny finger movements that make a neat fold",
+            "d": "Start laying out wrappers. Who wants to make a giant one?"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "emerald",
+            "secondaryType": "diamond"
+          },
+          "b": {
+            "mainType": "citrine",
+            "secondaryType": "amethyst"
+          },
+          "c": {
+            "mainType": "opal",
+            "secondaryType": "ruby"
+          },
+          "d": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          }
+        },
+        "ja": {
+          "text": "クラスの黒板に「自由に描いて」とある。何を足す？",
+          "choices": {
+            "a": "端っこの小さな芽に、昨日より大きい葉っぱを一枚",
+            "b": "消し跡の形を使って、妙に堂々としたナス",
+            "c": "文字のまわりを額縁にして、黒板全体を美術館にする",
+            "d": "隅に日付を入れて、誰の絵にも重ならないところに描く"
+          }
+        },
+        "en": {
+          "text": "A chalkboard says “Add anything.” What do you draw?",
+          "choices": {
+            "a": "A new leaf on the little sprout someone drew yesterday",
+            "b": "Turn an eraser smudge into a remarkably dignified eggplant",
+            "c": "Draw a frame around the words. It's a gallery now",
+            "d": "Date my drawing in a corner where it won't cover anyone else's"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "b": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "c": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "d": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          }
+        },
+        "ja": {
+          "text": "なじみのパン屋が新しいパンの名前を募集中。どうする？",
+          "choices": {
+            "a": "焼きたてを一口食べて、勢いでその場で応募する",
+            "b": "中身を聞いて、初めての人にも伝わる名前を考える",
+            "c": "試作のころから通っていた常連さんにも用紙を渡す",
+            "d": "パンの形を横から見て、生き物の名前をつける"
+          }
+        },
+        "en": {
+          "text": "Your local bakery wants a name for its new loaf. How do you help?",
+          "choices": {
+            "a": "Taste it warm and enter a name on the spot",
+            "b": "Ask what's inside so the name helps a first-time customer",
+            "c": "Pass an entry slip to the regular who's tried every test batch",
+            "d": "Look at it sideways and name the creature I see"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "b": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "c": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "d": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          }
+        },
+        "ja": {
+          "text": "久しぶりの休日、雨が降りだした。何がうれしい？",
+          "choices": {
+            "a": "積んでいた長編の世界に、心おきなく潜れる",
+            "b": "家で集まる口実ができた。来たい人に声をかける",
+            "c": "ベランダのじょうろに「本日休業」の札を出せる",
+            "d": "雨の日だけ食べると決めている、あのドーナツの日だ"
+          }
+        },
+        "en": {
+          "text": "Rain on your first day off in ages. What's the upside?",
+          "choices": {
+            "a": "I get to disappear into that enormous novel at last",
+            "b": "It's an excuse to invite people over for the afternoon",
+            "c": "My watering can gets a well-earned “Closed Today” sign",
+            "d": "Time for the doughnut I only buy on rainy days"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "b": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "c": {
+            "mainType": "pearl",
+            "secondaryType": "opal"
+          },
+          "d": {
+            "mainType": "sapphire",
+            "secondaryType": "diamond"
+          }
+        },
+        "ja": {
+          "text": "文化祭の屋台に、最初のお客さんが来た。あなたの持ち場は？",
+          "choices": {
+            "a": "手描きのお品書きのすみに、今日のダジャレを足す",
+            "b": "ずっと練習してた呼び込みを、ここぞと披露する",
+            "c": "注文に迷う親子に、半分ずつ試せる組み合わせを提案する",
+            "d": "値札とおつりをもう一度確認してから、お会計に立つ"
+          }
+        },
+        "en": {
+          "text": "The first customer arrives at your festival stall. Where are you?",
+          "choices": {
+            "a": "Adding today's terrible pun to the corner of the menu",
+            "b": "Finally delivering the sales pitch I've been rehearsing",
+            "c": "Finding a half-and-half order for a family that can't decide",
+            "d": "Checking the prices and change before I take the till"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "opal",
+            "secondaryType": "ruby"
+          },
+          "b": {
+            "mainType": "diamond",
+            "secondaryType": "pearl"
+          },
+          "c": {
+            "mainType": "amethyst",
+            "secondaryType": "sapphire"
+          },
+          "d": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          }
+        },
+        "ja": {
+          "text": "道で大きな落ち葉を拾った。持ち帰る理由は？",
+          "choices": {
+            "a": "窓にかざしたら、知らない街の地図に見えた",
+            "b": "毎年この日に、一枚だけ押し葉にしている",
+            "c": "じっくり葉脈を描いてみたい。一本ずつ、鉛筆で",
+            "d": "最近散歩に出られない人に、秋を一枚届けたい"
+          }
+        },
+        "en": {
+          "text": "You pick up a particularly large fallen leaf. Why take it home?",
+          "choices": {
+            "a": "Against the window it looks like a map of a city I've never seen",
+            "b": "I press exactly one leaf on this date every year",
+            "c": "I want to draw the veins slowly, one pencil line at a time",
+            "d": "I know someone stuck indoors who'd love a little piece of autumn"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "b": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "c": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "d": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          }
+        },
+        "ja": {
+          "text": "友だちに古い集合写真を見せられた。最初に気づいたのは？",
+          "choices": {
+            "a": "時計の針。写っている影から、午前中とわかった",
+            "b": "昔は端っこにいた子が、今はいつも真ん中にいる",
+            "c": "逆さにすると、頭の並びが山脈そっくり",
+            "d": "背景のポスターに、今夢中の映画の小さな広告がある"
+          }
+        },
+        "en": {
+          "text": "A friend shows you an old group photo. What catches your eye first?",
+          "choices": {
+            "a": "The clock hands. The shadows tell me it was morning",
+            "b": "The kid on the edge now stands in the middle of every picture",
+            "c": "Upside down, the row of heads looks like a mountain range",
+            "d": "A tiny ad in the background for the film I'm obsessed with"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "b": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "c": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "d": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          }
+        },
+        "ja": {
+          "text": "文化祭の片付け、最後に一つだけ持ち帰れるなら？",
+          "choices": {
+            "a": "みんなの落書きが集まった、当番表の裏紙",
+            "b": "「焼そば」の「そ」だけ逆だった、あの看板",
+            "c": "自分がどうしてもこの色にしたかった布きれ",
+            "d": "大好評だったゲーム。次は家でもう一回やりたい"
+          }
+        },
+        "en": {
+          "text": "After the festival, you can take one thing home. Which is it?",
+          "choices": {
+            "a": "The back of the rota, covered in everybody's doodles",
+            "b": "The gloriously misspelled noodle sign",
+            "c": "A scrap of the fabric whose color I insisted on",
+            "d": "The game that went down a storm. I want another round at home"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "b": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "c": {
+            "mainType": "citrine",
+            "secondaryType": "amethyst"
+          },
+          "d": {
+            "mainType": "emerald",
+            "secondaryType": "ruby"
+          }
+        },
+        "ja": {
+          "text": "おにぎりを一つだけ結ぶ。自分らしさが出るのは？",
+          "choices": {
+            "a": "具は冒険しても、海苔は絶対に食べる直前",
+            "b": "相手が辛いものを好きだったか、包む前に確かめる",
+            "c": "ひとつだけ、開くと「米です」と書いてある包み紙",
+            "d": "初挑戦の人に、崩れにくい握り方を横で教える"
+          }
+        },
+        "en": {
+          "text": "You're making one rice ball. What makes it unmistakably yours?",
+          "choices": {
+            "a": "I'll experiment with fillings. Seaweed goes on at the last second",
+            "b": "Before wrapping it, I check whether the person likes spicy food",
+            "c": "The wrapper opens to reveal my helpful note: “Rice inside.”",
+            "d": "Show a first-timer the gentle squeeze that keeps it together"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "amethyst",
+            "secondaryType": "sapphire"
+          },
+          "b": {
+            "mainType": "ruby",
+            "secondaryType": "citrine"
+          },
+          "c": {
+            "mainType": "pearl",
+            "secondaryType": "emerald"
+          },
+          "d": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          }
+        },
+        "ja": {
+          "text": "夕方、電車が来るまで十五分。駅前でどう過ごす？",
+          "choices": {
+            "a": "読みかけの一章に入り込める静かなベンチを探す",
+            "b": "太鼓の音がする。始まった輪に入って手をたたく",
+            "c": "同行者の靴ずれに気づいて、休める店を探す",
+            "d": "駅の丸窓から、街がどんな写真に切り取れるか試す"
+          }
+        },
+        "en": {
+          "text": "Fifteen minutes until your train. What do you do near the station?",
+          "choices": {
+            "a": "Find a quiet bench where I can sink back into my chapter",
+            "b": "Follow the drums and clap along with the new crowd",
+            "c": "Notice my friend's blister and find somewhere to sit together",
+            "d": "Use the station's round window as a frame for street photos"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "b": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "c": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "d": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          }
+        },
+        "ja": {
+          "text": "部屋に置いた小さな鉢から芽が二本。どうする？",
+          "choices": {
+            "a": "背くらべの記録をつけて、毎朝ちょっと楽しみにする",
+            "b": "鉢に小さな橋を置いて、二本を川の両岸の木に見立てる",
+            "c": "しばらく見入って、葉の先の色を絵の具で作ってみる",
+            "d": "世話を頼む人にもわかるよう、水やりの日を一緒に決める"
+          }
+        },
+        "en": {
+          "text": "Two seedlings come up in your little pot. What do you do?",
+          "choices": {
+            "a": "Keep a height chart and look forward to checking each morning",
+            "b": "Add a tiny bridge. Now they're trees on opposite riverbanks",
+            "c": "Study the tips of the leaves and mix that precise shade of green",
+            "d": "Agree on watering days with the person who'll look after them too"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "b": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "c": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "d": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          }
+        },
+        "ja": {
+          "text": "旅先で言葉の通じない人と同じテーブルに。どうする？",
+          "choices": {
+            "a": "おいしい！ の顔をして、通じたら二人で笑う",
+            "b": "覚えてきた一言だけは、自分の声でちゃんと伝えたい",
+            "c": "身ぶりで地元のおすすめを聞いて、さっそく注文する",
+            "d": "相手が指した料理とメニューの写真を見比べてたしかめる"
+          }
+        },
+        "en": {
+          "text": "You share a table with someone who speaks a different language. What happens?",
+          "choices": {
+            "a": "Make my best “delicious!” face and share the laugh",
+            "b": "Say the one phrase I practiced, in my own voice",
+            "c": "Mime asking for a local favorite, then order it",
+            "d": "Match what they're pointing at to the picture on the menu"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "b": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "c": {
+            "mainType": "diamond",
+            "secondaryType": "pearl"
+          },
+          "d": {
+            "mainType": "opal",
+            "secondaryType": "sapphire"
+          }
+        },
+        "ja": {
+          "text": "空き箱で何か作っていいよ、と言われた。何ができる？",
+          "choices": {
+            "a": "入った瞬間に歓声が出る、段ボール迷路の入口",
+            "b": "小さい子が明日も続きを作れる、増築式のおうち",
+            "c": "屋根の煙突だけは譲れない、自分の理想の家",
+            "d": "箱を裏返すと昼の街が夜の街に変わる仕掛け"
+          }
+        },
+        "en": {
+          "text": "Given a pile of empty boxes and a free afternoon, what do you make?",
+          "choices": {
+            "a": "An entrance to a cardboard maze that deserves a cheer",
+            "b": "A little house a kid can keep adding rooms to tomorrow",
+            "c": "My dream house. The chimney stays, whatever else changes",
+            "d": "A town that changes from day to night when you flip a box"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "pearl",
+            "secondaryType": "emerald"
+          },
+          "b": {
+            "mainType": "sapphire",
+            "secondaryType": "diamond"
+          },
+          "c": {
+            "mainType": "citrine",
+            "secondaryType": "opal"
+          },
+          "d": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          }
+        },
+        "ja": {
+          "text": "夕飯のおかずが最後に一個。あなたなら？",
+          "choices": {
+            "a": "食べたそうな人に、半分こしようと声をかける",
+            "b": "まだ食べていない人がいたか、そっと確かめる",
+            "c": "「最後の一個選手権です」と箸を実況する",
+            "d": "作った人に、ずっと気になっていた味付けのことを聞く"
+          }
+        },
+        "en": {
+          "text": "There's one last bite on the dinner plate. What do you do?",
+          "choices": {
+            "a": "Offer to split it with the person eyeing it",
+            "b": "Quietly check if anyone hasn't tried it yet",
+            "c": "Start doing sports commentary on the approaching chopsticks",
+            "d": "Ask the cook about the seasoning I've been trying to place"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "b": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "c": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "d": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          }
+        },
+        "ja": {
+          "text": "毎年お決まりの記念写真。今年どう撮る？",
+          "choices": {
+            "a": "同じ並びを、足もとだけの写真でもう一枚",
+            "b": "昔の一枚を隅々まで見て、当時の光を再現する",
+            "c": "初参加の人に、真ん中で一緒に写ろうと声をかける",
+            "d": "みんなが笑った瞬間を撮れるよう、変な合図を決める"
+          }
+        },
+        "en": {
+          "text": "Time for the annual group photo. What's your idea this year?",
+          "choices": {
+            "a": "Same lineup, then one more photo of just our shoes",
+            "b": "Study the old print and recreate the way the light fell",
+            "c": "Bring the newcomer into the middle next to me",
+            "d": "Pick a ridiculous cue so the shutter catches the real laughs"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "b": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "c": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "d": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          }
+        },
+        "ja": {
+          "text": "図書室のおすすめ棚に、一冊置くことに。選び方は？",
+          "choices": {
+            "a": "何度読んでも同じページで泣く、あの一冊",
+            "b": "読み終わった勢いで、今すぐ誰かと語りたい新刊",
+            "c": "「短くて面白い」を探していた人にぴったりの一冊",
+            "d": "最近本を読み始めた子が、続きを楽しみにできる一巻目"
+          }
+        },
+        "en": {
+          "text": "You get one place on the library's staff-picks shelf. Your choice?",
+          "choices": {
+            "a": "The book that gets me on exactly the same page every time",
+            "b": "The new book I'm desperate to talk about right this minute",
+            "c": "The perfect answer to someone's request for “short and good”",
+            "d": "A first volume that'll give a new reader a whole series to look forward to"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "b": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "c": {
+            "mainType": "ruby",
+            "secondaryType": "citrine"
+          },
+          "d": {
+            "mainType": "amethyst",
+            "secondaryType": "emerald"
+          }
+        },
+        "ja": {
+          "text": "商店街の時計が五分進んでいるらしい。あなたは？",
+          "choices": {
+            "a": "手元の時計と合わせて、本当に何分ずれているか見る",
+            "b": "「この広場だけ少し未来」っていう話の出だしを考える",
+            "c": "待ち合わせ相手に会うなり、五分先の未来から来たと名乗る",
+            "d": "昔からこの時計を直している人の話を、座って聞きたい"
+          }
+        },
+        "en": {
+          "text": "Someone says the square's big clock runs five minutes fast. Your reaction?",
+          "choices": {
+            "a": "Check my watch and see exactly how far off it is",
+            "b": "Start a story about a square that lives five minutes in the future",
+            "c": "Greet my friend as a traveler from five minutes in the future",
+            "d": "Settle in for a chat with the person who looks after the clock"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "citrine",
+            "secondaryType": "opal"
+          },
+          "b": {
+            "mainType": "emerald",
+            "secondaryType": "ruby"
+          },
+          "c": {
+            "mainType": "diamond",
+            "secondaryType": "amethyst"
+          },
+          "d": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          }
+        },
+        "ja": {
+          "text": "プレゼントの包み紙が少し足りない。どうする？",
+          "choices": {
+            "a": "すきまに「こちらの窓より中は秘密」と書いた札を貼る",
+            "b": "前にもらったリボンを足して、次の人に受け継ぐ",
+            "c": "巻き方を変えても、リボンの結び目はいつもの形にする",
+            "d": "一緒に包んでいる人のアイデアを聞いて、二色でつなぐ"
+          }
+        },
+        "en": {
+          "text": "The gift wrap comes up a little short. Now what?",
+          "choices": {
+            "a": "Cover the gap with a “No peeking through this window” sign",
+            "b": "Use a ribbon from a gift I received and pass it on",
+            "c": "Change the wrap but keep my signature bow",
+            "d": "Ask my wrapping partner which second color would go well"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "b": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "c": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "d": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          }
+        },
+        "ja": {
+          "text": "ライブのリハーサルを少しだけ見られる。気になるのは？",
+          "choices": {
+            "a": "一音がしっくりくるまで、何度も弾き直す時間",
+            "b": "合図ひとつで全員がぴたっとそろう瞬間",
+            "c": "失敗した直後、全員が笑ってゆるむところ",
+            "d": "曲順が変わっても、最後は必ずあの曲で締めるこだわり"
+          }
+        },
+        "en": {
+          "text": "You get a glimpse of a band's rehearsal. What draws you in?",
+          "choices": {
+            "a": "The time they spend playing one note until it feels right",
+            "b": "The instant one small nod brings everybody in together",
+            "c": "The shared laugh just after someone fluffs a line",
+            "d": "The one song they insist on ending with, whatever the set list"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "b": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "c": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "d": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          }
+        },
+        "ja": {
+          "text": "知らない街の地図を一日だけ自由に歩ける。どんな旅にする？",
+          "choices": {
+            "a": "今日しかない催しを目がけて、朝いちで飛び込む",
+            "b": "道幅や所要時間を見て、連れが歩きやすい道を引く",
+            "c": "小さなお店をのぞいて、おすすめを次のお店で試していく",
+            "d": "地図を回して、歩くと星の形になる道順を探す"
+          }
+        },
+        "en": {
+          "text": "A whole free day with a map of an unfamiliar town. What kind of trip is it?",
+          "choices": {
+            "a": "Be first through the door at a one-day-only event",
+            "b": "Plot a route that suits my friend's pace and the time we have",
+            "c": "Ask each little shop for a recommendation for my next stop",
+            "d": "Turn the map until I find a route shaped like a star"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "b": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "c": {
+            "mainType": "sapphire",
+            "secondaryType": "diamond"
+          },
+          "d": {
+            "mainType": "pearl",
+            "secondaryType": "opal"
+          }
+        },
+        "ja": {
+          "text": "手作りのしおりを一枚、誰かにあげるなら？",
+          "choices": {
+            "a": "読んだ本の数だけ、小さな実を描き足せる木",
+            "b": "自分で何日も試して、指にいちばん馴染んだ和紙",
+            "c": "厚みを測って、ページに跡がつかない薄さにした一枚",
+            "d": "二人の好きな色が、真ん中で出会うように編んだもの"
+          }
+        },
+        "en": {
+          "text": "You're making a bookmark to give away. What's it like?",
+          "choices": {
+            "a": "A tree they can add a little fruit to for each book they've read",
+            "b": "The handmade paper I spent days testing for just the right feel",
+            "c": "One I measured to make sure it won't dent the pages",
+            "d": "A woven strip with our two favorite colors meeting in the middle"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "diamond",
+            "secondaryType": "amethyst"
+          },
+          "b": {
+            "mainType": "opal",
+            "secondaryType": "sapphire"
+          },
+          "c": {
+            "mainType": "ruby",
+            "secondaryType": "pearl"
+          },
+          "d": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          }
+        },
+        "ja": {
+          "text": "風で机の上の紙がばらばらに。最初の一言は？",
+          "choices": {
+            "a": "「表紙だけはこれって決めてた。そこから戻そう」",
+            "b": "「混ざった順に読むと、違う話みたいだね」",
+            "c": "「私が向こうまで拾ってくる！ こっちお願い！」",
+            "d": "「原稿がひと足先に旅に出たね」と窓を閉める"
+          }
+        },
+        "en": {
+          "text": "A gust scatters all the papers on the table. What's your first line?",
+          "choices": {
+            "a": "“That page was always going on top. Let's start there.”",
+            "b": "“In this order it sounds like a completely different story.”",
+            "c": "“I'll get the ones over there! Can you grab these?”",
+            "d": "“The manuscript is out on tour.” Then I shut the window"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "b": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "c": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "d": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          }
+        },
+        "ja": {
+          "text": "ボードゲームを一回遊んだあと、何が残る？",
+          "choices": {
+            "a": "途中で黙っていた二人が、最後には話し込んでいたこと",
+            "b": "負けた自分が残した、やけに立派な最下位の記録",
+            "c": "ずっと狙ってた、あの一手を打てた満足感",
+            "d": "もう一戦やればいけそう！ という熱"
+          }
+        },
+        "en": {
+          "text": "You finish a round of a board game. What sticks with you?",
+          "choices": {
+            "a": "The two quiet players chatting away together by the end",
+            "b": "My own remarkably distinguished last-place finish",
+            "c": "The satisfaction of finally playing the move I had my heart set on",
+            "d": "That burning certainty that the next round is mine"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          },
+          "b": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "c": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "d": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          }
+        },
+        "ja": {
+          "text": "小さな展示会で、出口のノートに何を書く？",
+          "choices": {
+            "a": "どの作品のどこで足が止まったか、具体的に一行",
+            "b": "次の作品も楽しみにしていると、作者にひと言",
+            "c": "ひとつの絵に自分ならどんな別タイトルをつけるか",
+            "d": "しばらく座って、見終えたあとの気持ちを言葉にする"
+          }
+        },
+        "en": {
+          "text": "There's a visitors' book at a tiny exhibition. What do you write?",
+          "choices": {
+            "a": "One precise detail about the work that stopped me in my tracks",
+            "b": "A note to the artist saying I'll be back for their next piece",
+            "c": "An alternate title I'd give one of the paintings",
+            "d": "Sit for a bit, then find the words for how it left me feeling"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "b": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          },
+          "c": {
+            "mainType": "emerald",
+            "secondaryType": "ruby"
+          },
+          "d": {
+            "mainType": "citrine",
+            "secondaryType": "amethyst"
+          }
+        },
+        "ja": {
+          "text": "スープの試食を頼まれた。感想はどんなふう？",
+          "choices": {
+            "a": "味を色で言うと、夕方のオレンジみたい",
+            "b": "作った人が工夫したところを先に聞いて、そこを味わう",
+            "c": "前の試作を覚えているので、よくなったところを伝える",
+            "d": "「おかわり用の胃袋が開きました」と空の器を出す"
+          }
+        },
+        "en": {
+          "text": "Someone asks you to taste their soup. How do you describe it?",
+          "choices": {
+            "a": "“If this flavor had a color, it would be sunset orange.”",
+            "b": "First ask what the cook tried this time, then taste for it",
+            "c": "Remember the previous batch and point out what's come along",
+            "d": "“My second-helping stomach is open for business.” Hold out bowl"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "ruby",
+            "secondaryType": "pearl"
+          },
+          "b": {
+            "mainType": "amethyst",
+            "secondaryType": "emerald"
+          },
+          "c": {
+            "mainType": "sapphire",
+            "secondaryType": "citrine"
+          },
+          "d": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          }
+        },
+        "ja": {
+          "text": "お祭りの太鼓が急に止まり、十秒の間が空いた。あなたなら？",
+          "choices": {
+            "a": "手を一回たたいて、次のリズムを始めてみる",
+            "b": "余韻まで聴きたくて、そのまま耳をすます",
+            "c": "太鼓係の目線を追い、休符なのか困りごとなのか見る",
+            "d": "覚えてきた振り付けの、最後のポーズを決めて待つ"
+          }
+        },
+        "en": {
+          "text": "The festival drums stop. Ten seconds of silence. What do you do?",
+          "choices": {
+            "a": "Start the next rhythm with a single clap",
+            "b": "Listen all the way to the end of the fading note",
+            "c": "Watch the drummer for a clue. Is this a rest or a problem?",
+            "d": "Hold the final pose I practiced until the beat comes back"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "b": {
+            "mainType": "diamond",
+            "secondaryType": "opal"
+          },
+          "c": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          },
+          "d": {
+            "mainType": "sapphire",
+            "secondaryType": "pearl"
+          }
+        },
+        "ja": {
+          "text": "思い出の瓶に、今日の何を入れておく？",
+          "choices": {
+            "a": "笑いすぎて誰も説明できない落書き",
+            "b": "初めて「これが好き」と自分で決めて買った切符",
+            "c": "思い切って応募したときの受付番号",
+            "d": "二人で別々に払ったのに、番号が続いていたレシート"
+          }
+        },
+        "en": {
+          "text": "You keep a little jar of memories. What goes in today?",
+          "choices": {
+            "a": "The doodle nobody can explain without laughing",
+            "b": "The ticket I chose purely because I wanted to go",
+            "c": "The entry number from the day I finally went for it",
+            "d": "Two separately paid receipts that turned out to have consecutive numbers"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "emerald",
+            "secondaryType": "citrine"
+          },
+          "b": {
+            "mainType": "opal",
+            "secondaryType": "diamond"
+          },
+          "c": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "d": {
+            "mainType": "pearl",
+            "secondaryType": "sapphire"
+          }
+        },
+        "ja": {
+          "text": "ちょっと疲れた友だちに、どんな差し入れを選ぶ？",
+          "choices": {
+            "a": "忙しい明日の朝に食べられる、小さな焼き菓子も一緒に",
+            "b": "普通のお菓子を、宝の地図みたいな包みで渡す",
+            "c": "その人が以前ぽつりと話した、思い出の味を探しに行く",
+            "d": "みんなでつまめるものを選び、気が向いたら来てと誘う"
+          }
+        },
+        "en": {
+          "text": "A friend has had a long day. What little treat do you bring?",
+          "choices": {
+            "a": "Something for today and a pastry for their busy morning tomorrow",
+            "b": "An ordinary snack wrapped like a treasure map",
+            "c": "Track down the flavor they once mentioned in passing",
+            "d": "Something to share, and an invitation to come over if they feel like it"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "amethyst",
+            "secondaryType": "ruby"
+          },
+          "b": {
+            "mainType": "citrine",
+            "secondaryType": "emerald"
+          },
+          "c": {
+            "mainType": "opal",
+            "secondaryType": "sapphire"
+          },
+          "d": {
+            "mainType": "diamond",
+            "secondaryType": "pearl"
+          }
+        },
+        "ja": {
+          "text": "自分の机に、小さな札を立てられるなら？",
+          "choices": {
+            "a": "「ただいま没頭中。あと一行で戻ります」",
+            "b": "「おやつ相談所。相談だけでもどうぞ」",
+            "c": "「裏から見ると別のことが書いてあります」",
+            "d": "「この角は空けてあります。マグの指定席です」"
+          }
+        },
+        "en": {
+          "text": "You can put a small sign on your desk. What does it say?",
+          "choices": {
+            "a": "“Deep in thought. Back in one more sentence.”",
+            "b": "“Snack advice. Walk-ins welcome.”",
+            "c": "“Read the other side for a different answer.”",
+            "d": "“Please leave this corner clear. The mug has a reservation.”"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "sapphire",
+            "secondaryType": "citrine"
+          },
+          "b": {
+            "mainType": "pearl",
+            "secondaryType": "opal"
+          },
+          "c": {
+            "mainType": "emerald",
+            "secondaryType": "diamond"
+          },
+          "d": {
+            "mainType": "ruby",
+            "secondaryType": "amethyst"
+          }
+        },
+        "ja": {
+          "text": "一年後の自分に、短い手紙を出す。どんな結び？",
+          "choices": {
+            "a": "「今年ほんとによく笑った日は、手帳の丸印を見て」",
+            "b": "「一緒に読みたい人がいたら、声に出してみてね」",
+            "c": "「今日植えた種、ひとつでも芽が出てたら知らせて」",
+            "d": "「封を開けたら、今日やりたくなったことを一個やろう！」"
+          }
+        },
+        "en": {
+          "text": "You're writing to yourself one year from now. What's the last line?",
+          "choices": {
+            "a": "“For the days you laughed hardest, check the circles in the diary.”",
+            "b": "“If there's someone you'd like to read this with, read it aloud.”",
+            "c": "“If even one of today's seeds has sprouted, tell me about it.”",
+            "d": "“When you open this, go do one thing you're excited about today!”"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "diamond": {
+        "displayName": "そこだけは譲れないダイヤモンド",
+        "visualKey": "gem-diamond",
+        "variations": {
+          "a": {
+            "body": "お昼のお店もメニューも、にこにこと人に任せられるあなた。ただし席を選ぶ瞬間だけ、迷いが消えます。窓際の光でスプーンがきらっとすれば、今日のランチはもう当たり。\n\n自分にとって大事な一点を知っているから、ほかのことでは気前よく譲れます。"
+          },
+          "b": {
+            "body": "部屋の模様替えで机も本棚も移動完了。でも、マグを置くための手のひら一枚ぶんの空き地は、前の部屋とまったく同じ場所にあります。\n\nそばにいる人はそのうち覚えます。「ここ、空けといたよ」があなたに効くことも。"
+          },
+          "c": {
+            "body": "多数決で行き先が変わっても平気な顔。ところが帰り道、「あのパン屋だけ、寄っていい？」と地図を出します。目当ての一本をみんなのぶんまで切り分けたら、あなたのこだわりが今日のおみやげに変わります。"
+          }
+        },
+        "mottos": [
+          "お店はどこでも。窓際だけは譲れない。",
+          "海苔は食べる直前に巻きます。",
+          "私の「何でもいい」には、小さな脚注がある。"
+        ],
+        "good": {
+          "typeId": "opal",
+          "reason": "行き先を三つ思いつく相手と、外せない一点があるあなた。「窓際の席があるなら船の上でもいいよ」で、意外な名案が生まれます。"
+        },
+        "bad": {
+          "typeId": "ruby",
+          "reason": "相手の「今すぐ行こう！」に大事な一か所を通り過ぎられそう。出発前に指を一本立てて、寄りたい店だけ伝えてみて。"
+        }
+      },
+      "ruby": {
+        "displayName": "一番に手が上がるルビー",
+        "visualKey": "gem-ruby",
+        "variations": {
+          "a": {
+            "body": "「誰かやってみる？」の声に、周りが顔を見合わせたときにはもう手が上がっています。失敗して笑っちゃった一回目のおかげで、さっきまで後ろにいた人も安心して二回目に並べます。\n\nあなたの勢いには、人が入ってこられる余白があります。"
+          },
+          "b": {
+            "body": "試食したジャムのおいしさを伝えようとして、説明するより先にスプーンをもう一本もらっています。「一口食べて！」と渡す顔がうれしそうで、店の人までつられてにこにこ。好きなものの宣伝部長に、いつのまにか就任しています。"
+          },
+          "c": {
+            "body": "静かすぎる発表のあと、ぱちんと最初の拍手が鳴ります。あなたです。そこから広がった音を聞いて、発表した人の肩がふっと下がる。帰り道に「どこがよかった？」と聞かれたら、話は駅を二つ通り過ぎる長さです。"
+          }
+        },
+        "mottos": [
+          "「やる人？」の「や」で挙手。",
+          "拍手の一発目、引き受けます。",
+          "好きなものは、熱いうちに語る。"
+        ],
+        "good": {
+          "typeId": "emerald",
+          "reason": "あなたが「始めよう」と火をつけた企画を、相手が次の週も楽しみにしていてくれます。一日限りのお楽しみがふたりの定番に。"
+        },
+        "bad": {
+          "typeId": "amethyst",
+          "reason": "思いついた瞬間に話したいあなたと、あと一行だけ書きたい相手。付箋に「終わったら聞いて！」と残すと、あとでじっくり盛り上がれます。"
+        }
+      },
+      "sapphire": {
+        "displayName": "小さな違いに気づくサファイア",
+        "visualKey": "gem-sapphire",
+        "variations": {
+          "a": {
+            "body": "「時計の下でね」と言われ、駅にある二つの時計を思い出す人です。送った写真には、ちゃんと横のパン屋の看板まで写っています。\n\nおかげで全員が時間どおりに会えたのに、あなたがひと仕事したことは誰も知りません。"
+          },
+          "b": {
+            "body": "友だちの新しい眼鏡を、似合うねの一言で終わらせません。「横から見たときの青がいいね」。本人が最後まで迷って選んだところを当ててしまいます。細かく見ているあなたの感想は、持ち帰ってもう一回うれしくなるおみやげです。"
+          },
+          "c": {
+            "body": "窓辺で写真を見返して、旅先でなくしたと思った赤い傘を発見。傘を持って写っているのは出発前の自分で、背景は玄関。たしかにそこにありました。\n\nよく見る力が役立ったことより、謎が一つ解けたことにこっそり満足しています。"
+          }
+        },
+        "mottos": [
+          "集合場所、その時計が二つあります。",
+          "「たぶん」の前に、もう一回見る。",
+          "間違い探しは、終わってからが長い。"
+        ],
+        "good": {
+          "typeId": "pearl",
+          "reason": "言いそびれた人に気づくあなたと、その人に自然に話を振れる相手。ふたりのいるテーブルでは、小さな声の話も最後まで聞けます。"
+        },
+        "bad": {
+          "typeId": "citrine",
+          "reason": "「集合は昨日の明日！」を真面目に解読し始めるあなた。冗談のあとに、時刻だけ数字でもらえたら二人とも笑えます。"
+        }
+      },
+      "emerald": {
+        "displayName": "芽が出るまで待てるエメラルド",
+        "visualKey": "gem-emerald",
+        "variations": {
+          "a": {
+            "body": "誰かの初めてのパンがちょっと固く焼けたら、「次はどこ変えてみる？」と二個目を半分こ。次の土曜には、前の焼き色をちゃんと覚えてやってきます。\n\nその場の拍手が終わったあとも、続きを楽しみにしてくれる人です。"
+          },
+          "b": {
+            "body": "小さな鉢の土ばかり写った写真が、スマホに七枚。八枚目でようやく芽が出ます。嬉々として一枚目から見せてくれるので、見ていたこちらまで八日ぶん、うれしくなります。\n\n途中経過にもちゃんと見どころを見つけます。"
+          },
+          "c": {
+            "body": "昨日まで跳べなかった子が、今日は縄を一回だけ越えた。あなたの拍手は昨日の練習を覚えているぶん、ちょっと大きめです。\n\n回数を競わせるより「今の足、きれいに上がったね」。その一言が、もう一回ぶんの力になります。"
+          }
+        },
+        "mottos": [
+          "昨日より、葉っぱ一枚ぶん。",
+          "おかわりの芽も育てています。",
+          "来週の楽しみ、植えておこう。"
+        ],
+        "good": {
+          "typeId": "ruby",
+          "reason": "相手の思いきりのいい一歩目に、あなたは「次、いつやる？」とカレンダーを開きます。続編ができる名コンビです。"
+        },
+        "bad": {
+          "typeId": "opal",
+          "reason": "大事に育てている鉢を、相手は早くも箱庭に見立てて改装中。「この芽だけ触らずに」と伝えれば、周りにすてきな庭ができます。"
+        }
+      },
+      "opal": {
+        "displayName": "横から見るとひらめくオパール",
+        "visualKey": "gem-opal",
+        "variations": {
+          "a": {
+            "body": "何気なく置かれたスプーンに、上下逆さまの部屋を発見。お昼を食べに来ただけなのに、食卓が小さな撮影会になります。\n\nみんながもう見たと思った景色に、あなたは別の入り口を見つけます。"
+          },
+          "b": {
+            "body": "みんなでポスターの見出しに悩んでいたら、あなたが紙をくるっと横にします。さっきまでただの余白だったところに、長い長い猫が入る。猫のしっぽをたどると会場に着く。気づけば案内図までできています。"
+          },
+          "c": {
+            "body": "予定が雨で流れた日、あなたが持ってきたのは透明な傘。「下から雨粒の映画が見られるよ」。同じ天気のままで、午後のお題が変わります。\n\n気分の切り替え方を、言葉より先に見せてくれます。"
+          }
+        },
+        "mottos": [
+          "それ、逆さにしてもいい？",
+          "見方は、ひとつ余分に持っていく。",
+          "行き止まり？ 絵の額縁かも。"
+        ],
+        "good": {
+          "typeId": "diamond",
+          "reason": "いくつも案を思いつくあなたに、相手が一つだけ条件をくれます。枠が決まった途端に、いちばん面白い案が飛び出しそう。"
+        },
+        "bad": {
+          "typeId": "sapphire",
+          "reason": "あなたが「時計が未来にいる」と話す横で、相手は時刻を照合中。たとえ話だよ、とひと言添えると、一緒に面白い角度を探せます。"
+        }
+      },
+      "amethyst": {
+        "displayName": "あと一行だけのアメジスト",
+        "visualKey": "gem-amethyst",
+        "variations": {
+          "a": {
+            "body": "図書館の閉館メロディーで、ようやく時計に気づきます。「あと一行だけ」としおりを持った手は、一ページ前からずっと同じ姿勢。\n\nあなたが静かにしている時間、頭の中では登場人物が何人も走り回っています。"
+          },
+          "b": {
+            "body": "好きな音を探して、同じフレーズを何度も弾きます。となりの人には同じに聞こえた三回目に、あなたは小さくうなずく。そこだけを丁寧に楽しめるのは、けっこうぜいたくな才能です。"
+          },
+          "c": {
+            "body": "にぎやかな集まりの帰り、駅で一人になってから言いたかったことがきれいな一文になります。家に着く頃に届くあなたのメッセージは短くて、その日いちばん印象的だった瞬間をちゃんとすくっています。"
+          }
+        },
+        "mottos": [
+          "あと一行。さっきのとは別の一行。",
+          "静かな席で、頭の中は満員。",
+          "返事はします。しおりを挟んだら。"
+        ],
+        "good": {
+          "typeId": "sapphire",
+          "reason": "細かいところまで見る相手に、あなたは腰を据えて付き合えます。同じ写真一枚で、コーヒーが二杯いける組み合わせです。"
+        },
+        "bad": {
+          "typeId": "ruby",
+          "reason": "相手の「今から！」が、集中ちょうど真ん中に飛び込んでくることも。「しおりを挟むまで」と伝えたら、次は一緒に飛び込めます。"
+        }
+      },
+      "pearl": {
+        "displayName": "席をひとつ詰めるパール",
+        "visualKey": "gem-pearl",
+        "variations": {
+          "a": {
+            "body": "話しかけたのに、ちょうど別の声と重なってしまった人。あなたは少しあとで「さっき何て言いかけたの？」と戻ってきます。\n\nその人の小さな話が、その晩いちばんの笑い話になることを、あなたはいくつも知っています。"
+          },
+          "b": {
+            "body": "お皿に餃子が一個、食べたい人は二人。あなたはじゃんけん大会を開く前に、小皿を二枚出してきます。なんでも半分にするわけじゃありません。今日は二人とも、端っこのカリカリが好きだと知っているからです。"
+          },
+          "c": {
+            "body": "初対面ばかりのテーブルで、自分の話を始める前に「二人ともあの商店街に行くんだね」と橋を架ける。話が弾みだしたら、お茶を飲みながら少しだけ得意顔。誰かと誰かの共通点を見つけるのがうまい人です。"
+          }
+        },
+        "mottos": [
+          "詰めたら、もう一人いけるよ。",
+          "その話の続き、聞きたかった。",
+          "真ん中のお皿は、みんなのぶん。"
+        ],
+        "good": {
+          "typeId": "citrine",
+          "reason": "あなたが輪を広げたところに、相手がちょうどいい冗談を一つ。初めて来た人も、一緒に笑ったところから会話に入れます。"
+        },
+        "bad": {
+          "typeId": "diamond",
+          "reason": "みんなの希望を一つにまとめようとすると、相手に一つだけ外せない条件が。最初にそれを聞くと、残りは驚くほどすんなり決まります。"
+        }
+      },
+      "citrine": {
+        "displayName": "おやつ係の太陽シトリン",
+        "visualKey": "gem-citrine",
+        "variations": {
+          "a": {
+            "body": "しょんぼり帰る道で、あなたが取り出すのは大げさな励ましの言葉でも何でもなく、ちょっと割れたクッキー。「見て、うちの県の形」。気づくと二人で、残りのかけらに隣の県を探しています。"
+          },
+          "b": {
+            "body": "失敗したケーキを前に、真っ先に「スプーンで食べる新作です」とお皿を配れます。くずれたところにクリームがたまって、実際ちょっとおいしい。\n\n助け舟の出し方に、あなたらしいおかしみがあります。"
+          },
+          "c": {
+            "body": "友だちのグループで、やたら大事に保存されているのはあなたの短いひと言。会議の空気が重くなったときに、おやつの袋に書いた「議題・どっちの味から？」。真面目な話に戻る前の、あのひと息を作れます。"
+          }
+        },
+        "mottos": [
+          "反省会には、おやつをつけよう。",
+          "笑ったぶんは、おかわり自由。",
+          "本日の大失敗、明日の持ちネタ。"
+        ],
+        "good": {
+          "typeId": "pearl",
+          "reason": "誰かがまだ笑えていないとき、相手がそっと気づいてくれます。あなたの冗談がちゃんと全員に届く、いい相棒です。"
+        },
+        "bad": {
+          "typeId": "amethyst",
+          "reason": "相手は静かに余韻を味わっている真っ最中かも。とっておきのひと言をおやつの袋に書けば、好きなタイミングで笑ってもらえます。"
+        }
+      }
+    },
+    "en": {
+      "diamond": {
+        "displayName": "One-Rule Diamond",
+        "visualKey": "gem-diamond",
+        "variations": {
+          "a": {
+            "body": "You'll happily let someone else pick the café, the menu, even the dessert. Then it's time to sit down, and you know exactly where you're going. A glint of sunlight on a spoon and lunch is made.\n\nKnowing the one thing you care about leaves you wonderfully easygoing about the rest."
+          },
+          "b": {
+            "body": "The desk has moved. So has the bookcase. Yet the palm-sized patch of desk reserved for your mug is right where your hand expects it.\n\nThe people who know you learn this. “I kept your spot clear” beats an elaborate present."
+          },
+          "c": {
+            "body": "You're happy with the group's change of plan. On the way back, though, out comes a map. There's one bakery you'd really love to visit.\n\nTen minutes later you're sharing a still-warm loaf. Your little insistence has become everyone's souvenir."
+          }
+        },
+        "mottos": [
+          "Any café will do. The window seat is mine.",
+          "The seaweed goes on at the last second.",
+          "My “anything is fine” comes with a tiny footnote."
+        ],
+        "good": {
+          "typeId": "opal",
+          "reason": "Opal sees three possible outings. You have one request. “A boat is fine if it has a window seat” might be the start of a brilliant afternoon."
+        },
+        "bad": {
+          "typeId": "ruby",
+          "reason": "Ruby's “Let's go!” can carry you right past your favorite stop. Put one finger up before takeoff and name the shop."
+        }
+      },
+      "ruby": {
+        "displayName": "First-Hand-Up Ruby",
+        "visualKey": "gem-ruby",
+        "variations": {
+          "a": {
+            "body": "Everyone else is still exchanging looks when your hand goes up. Your first attempt might go hilariously wrong. That's often what gets the person at the back to step up for the second.\n\nYour enthusiasm makes room for other people to join in."
+          },
+          "b": {
+            "body": "You try a jam so good that fetching a second spoon seems much more sensible than finding adjectives. “Here, taste!” Even the stallholder grins.\n\nSomehow you've become the unpaid publicity department for an excellent jar of jam."
+          },
+          "c": {
+            "body": "A performance ends in uncertain silence. One clap rings out. Yours. More follow, and the performer's shoulders drop with relief.\n\nAsk which bit you liked on the train home and the answer could last another two stations."
+          }
+        },
+        "mottos": [
+          "My hand went up at “Who wants to…”",
+          "I'll take the first clap.",
+          "Talk about what you love while it's still hot."
+        ],
+        "good": {
+          "typeId": "emerald",
+          "reason": "You start something on a burst of enthusiasm. Emerald remembers to show up next week. A one-off event becomes a tradition."
+        },
+        "bad": {
+          "typeId": "amethyst",
+          "reason": "You want to tell the story now. Amethyst is one sentence from finishing. Leave a “Come find me after!” note and you'll have a much better audience."
+        }
+      },
+      "sapphire": {
+        "displayName": "Spot-the-Detail Sapphire",
+        "visualKey": "gem-sapphire",
+        "variations": {
+          "a": {
+            "body": "“Meet under the clock.” You remember that the station has two. The photo you send includes the bakery sign beside the right one.\n\nEveryone meets on time, blissfully unaware that you did anything at all."
+          },
+          "b": {
+            "body": "Your friend gets new glasses. You notice the flash of blue at the temples, the very detail that made them choose that pair.\n\nYour compliments are specific enough to take home. Next time they fold those glasses, they'll think of you."
+          },
+          "c": {
+            "body": "A photo offers a clue about the red umbrella you lost on holiday. There you are holding it. There's your front door. Hang on, did it ever leave the house?\n\nIt didn't. Finding it is nice. Solving the mystery is even nicer."
+          }
+        },
+        "mottos": [
+          "Just checking: which of the two clocks?",
+          "One more look before I say “probably.”",
+          "I keep spotting differences after the puzzle ends."
+        ],
+        "good": {
+          "typeId": "pearl",
+          "reason": "You notice the person who didn't quite get a word in. Pearl knows how to hand the conversation back. Quiet stories get a proper ending at your table."
+        },
+        "bad": {
+          "typeId": "citrine",
+          "reason": "Citrine says, “See you the day after yesterday!” You start solving it. Get the time in digits too, and both of you can enjoy the joke."
+        }
+      },
+      "emerald": {
+        "displayName": "Give-It-Time Emerald",
+        "visualKey": "gem-emerald",
+        "variations": {
+          "a": {
+            "body": "A friend's first loaf is a little dense. You split another slice and ask what they'd like to try next time. Next Saturday, you still remember exactly how brown the first crust was.\n\nYou're the person who comes back to see what happened after the applause."
+          },
+          "b": {
+            "body": "Your phone has seven photos of what appears to be the same pot of dirt. In the eighth, a shoot appears. You show them in order, so the person watching gets eight days' worth of delight too.\n\nFor you, “nothing yet” is a perfectly good chapter."
+          },
+          "c": {
+            "body": "A kid who couldn't clear the skipping rope yesterday manages one jump today. You saw the practice, so your applause is just that little bit louder.\n\n“Your feet went right over that time!” is exactly enough encouragement for one more go."
+          }
+        },
+        "mottos": [
+          "A leaf more than yesterday.",
+          "I've got a second helping of seedlings coming up.",
+          "Plant something to look forward to next week."
+        ],
+        "good": {
+          "typeId": "ruby",
+          "reason": "Ruby takes the first big leap. You open the calendar and ask, “When's round two?” Great adventures get sequels around you two."
+        },
+        "bad": {
+          "typeId": "opal",
+          "reason": "You're watching a seedling. Opal is already picturing a miniature garden. Point out the one sprout to leave alone, and see what grows around it."
+        }
+      },
+      "opal": {
+        "displayName": "Look-Again Opal",
+        "visualKey": "gem-opal",
+        "variations": {
+          "a": {
+            "body": "You catch an upside-down room in the bowl of a spoon. Lunch turns into a tiny photo shoot.\n\nJust when everyone thinks they've seen all there is to see, you find another way into the picture."
+          },
+          "b": {
+            "body": "The group is stuck on a poster headline. You turn the sheet sideways. That awkward blank space now fits an extraordinarily long cat. Follow its tail and you reach the venue.\n\nSomehow, you've made the map as well."
+          },
+          "c": {
+            "body": "Rain cancels the outing. You turn up with a clear umbrella. “There's a raindrop movie playing underneath.” Same weather, completely different afternoon.\n\nYou have a way of demonstrating a change of perspective before anyone needs to explain it."
+          }
+        },
+        "mottos": [
+          "Mind if I turn it upside down?",
+          "I always pack a spare point of view.",
+          "Dead end? Could be a picture frame."
+        ],
+        "good": {
+          "typeId": "diamond",
+          "reason": "You have a dozen possibilities. Diamond gives you one condition. Somehow, that's when your best idea turns up."
+        },
+        "bad": {
+          "typeId": "sapphire",
+          "reason": "You say the clock lives in the future. Sapphire reaches for a watch. Give them a wink, then see which other details the two of you can uncover."
+        }
+      },
+      "amethyst": {
+        "displayName": "One-More-Line Amethyst",
+        "visualKey": "gem-amethyst",
+        "variations": {
+          "a": {
+            "body": "The library's closing music is the first time signal you've noticed. “One more line,” you think, bookmark poised. Your hand has been poised since the previous page.\n\nWhen you're sitting quietly, there's usually a whole cast tearing around inside your head."
+          },
+          "b": {
+            "body": "You play the same phrase several times in search of a particular sound. On the third pass, which sounds identical to the person next door, you give a little nod.\n\nBeing able to enjoy something that precisely is its own kind of luxury."
+          },
+          "c": {
+            "body": "After a lively evening, the sentence you wanted to say finally comes together on the platform. By the time your friends get home, there's a short message from you.\n\nYou've found the words for the one moment they'll want to remember."
+          }
+        },
+        "mottos": [
+          "One more line. A different one this time.",
+          "Quiet seat. Full house in my head.",
+          "Let me put a bookmark in that thought."
+        ],
+        "good": {
+          "typeId": "sapphire",
+          "reason": "Sapphire notices the details and you're happy to linger over them. One photograph can easily last the two of you through two coffees."
+        },
+        "bad": {
+          "typeId": "ruby",
+          "reason": "Ruby's “Right now!” sometimes lands midway through your best thought. Ask for time to place your bookmark, then join the fun."
+        }
+      },
+      "pearl": {
+        "displayName": "Scoot-Over Pearl",
+        "visualKey": "gem-pearl",
+        "variations": {
+          "a": {
+            "body": "Someone starts a sentence and gets talked over. A moment later you circle back: “What were you about to say?”\n\nYou've heard enough great stories to know that the quiet one might be the best of the night."
+          },
+          "b": {
+            "body": "One dumpling, two hopeful diners. Before anyone suggests a showdown, you produce two little plates.\n\nYou don't split absolutely everything. You just happen to know that these two both love a crispy end."
+          },
+          "c": {
+            "body": "At a table of strangers, you spot that two people shop on the same street. You mention it before starting your own story.\n\nTen minutes later they're comparing favorite stalls. You sip your tea with the tiniest look of satisfaction."
+          }
+        },
+        "mottos": [
+          "Scoot over. We can fit one more.",
+          "I wanted to hear the end of your story.",
+          "The dish in the middle is for everyone."
+        ],
+        "good": {
+          "typeId": "citrine",
+          "reason": "You widen the circle and Citrine comes up with a joke everyone can share. A first laugh is an easy way into the conversation."
+        },
+        "bad": {
+          "typeId": "diamond",
+          "reason": "You want an arrangement that works for everyone. Ask for Diamond's one non-negotiable first; the rest often falls into place with surprising ease."
+        }
+      },
+      "citrine": {
+        "displayName": "Snack-Break Sunshine Citrine",
+        "visualKey": "gem-citrine",
+        "variations": {
+          "a": {
+            "body": "Walking home with a disappointed friend, you pull out a cracked biscuit. “Look, it's shaped like our hometown.”\n\nA minute later the two of you are searching the crumbs for the neighboring town. The afternoon feels a touch lighter."
+          },
+          "b": {
+            "body": "The cake has collapsed. You hand out plates and announce a new spoon dessert. Cream gathers in the sunken bit, which turns out to be genuinely excellent.\n\nWhen you come to the rescue, you tend to bring a punchline and cutlery."
+          },
+          "c": {
+            "body": "Your friends have kept one particular snack wrapper. During a tense meeting you wrote on it, “First item of business: which flavor?”\n\nYou know how to give a room a little breathing space before everyone gets back to the hard part."
+          }
+        },
+        "mottos": [
+          "Every debrief deserves a biscuit.",
+          "Unlimited refills on the laughs.",
+          "Today's flop is tomorrow's best story."
+        ],
+        "good": {
+          "typeId": "pearl",
+          "reason": "Pearl notices when somebody missed the joke and gently brings them in. Together you can make a whole table feel at home."
+        },
+        "bad": {
+          "typeId": "amethyst",
+          "reason": "Amethyst may be savoring a quiet moment. Put your best line on the snack bag. They'll get to enjoy the laugh in their own time."
+        }
+      }
+    }
+  },
+  "home": {
+    "id": "gem",
+    "icon": {
+      "emoji": "💎",
+      "label": {
+        "ja": "宝石",
+        "en": "Gem"
+      }
+    },
+    "cardTitle": {
+      "ja": {
+        "line1": "宝石",
+        "line2": "タイプ診断"
+      },
+      "en": {
+        "line1": "Gem",
+        "line2": "Type"
+      }
+    },
+    "description": {
+      "ja": "窓際だけは譲れないダイヤモンド？ それとも、見方を変えるのが得意なオパール？",
+      "en": "A diamond with one firm rule, or an opal with a fresh angle on everything?"
+    },
+    "accessibleLabel": {
+      "ja": "宝石タイプ診断を始める",
+      "en": "Start the Gem Type quiz"
+    }
+  }
+}

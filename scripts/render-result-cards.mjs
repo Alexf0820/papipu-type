@@ -70,7 +70,7 @@ let count = 0;
 for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
   const background = paper(tint);
   // Longer character names can span two lines at a legible size.
-  const title = quizId === "dog" || quizId === "car" ? { y: 263, height: 101, minSize: 39 } : { y: 266, height: 81, minSize: 28 };
+  const title = ["dog", "car", "gem"].includes(quizId) ? { y: 263, height: 101, minSize: 39 } : { y: 266, height: 81, minSize: 28 };
   const art = new Map();
   for (const locale of getQuizLocales(quizId)) {
     const cards = listResultCards(quizId, locale);
