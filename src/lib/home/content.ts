@@ -119,6 +119,11 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
     name: { ja: "宝石", en: "Gem" },
     description: { ja: "もしもあなたが宝石だったら、どの宝石？", en: "If you were a gem, which one would you be?" },
   },
+  {
+    id: "ramen", genre: "food", artwork: "/characters/ramen/shoyu.webp",
+    name: { ja: "ラーメン", en: "Ramen" },
+    description: { ja: "もしもあなたがラーメンだったら、どんな一杯？", en: "If you were ramen, which bowl would you be?" },
+  },
 ];
 
 export const HOME_PRIMARY_QUIZ_ID = CAMP_GEAR_QUIZ_ID;

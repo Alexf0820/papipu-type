@@ -13,7 +13,8 @@ import { getQuiz } from "@/lib/type-engine/registry";
 
 describe("home page content", () => {
   it("lists all released quizzes with locale copy for both languages", () => {
-    expect(HOME_QUIZZES).toHaveLength(11);
+    expect(HOME_QUIZZES).toHaveLength(12);
+    expect(HOME_QUIZZES[11]?.id).toBe("ramen");
     expect(HOME_QUIZZES[10]?.id).toBe("gem");
     expect(HOME_QUIZZES[9]?.id).toBe("car");
     expect(HOME_QUIZZES[8]?.id).toBe("dog");
