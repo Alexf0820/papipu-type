@@ -245,6 +245,8 @@ function QuizResultView({
           quizTitle={quizTitle}
           quizId={result.quizId}
           mottoIndex={presentation.mottoIndex}
+          face={presentation.face}
+          motto={motto}
           resultType={result.typeId}
           onRetry={onRetry}
         />

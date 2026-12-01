@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { trackShareClick } from "@/lib/analytics/events";
 import type { Locale } from "@/lib/locale";
-import { houseCatCardPaths } from "@/lib/share/houseCatCard";
+import { resultCardMotto, resultCardPaths } from "@/lib/share/resultCard";
 import { copyTextToClipboard } from "@/lib/share/useShare";
 
 const COPY = {
@@ -24,21 +24,22 @@ type Props = {
   locale: Locale;
   resultType: string;
   displayName: string;
-  mottoIndex: number;
+  quizId: string;
+  card: string;
+  motto: string;
   className: string;
 };
 
-export function HouseCatShareButton({ locale, resultType, displayName, mottoIndex, className }: Props) {
+export function ResultCardShareButton({ locale, quizId, resultType, displayName, motto, card, className }: Props) {
   const labels = COPY[locale];
-  const card = `${resultType}-${mottoIndex + 1}`;
-  const paths = houseCatCardPaths(locale, card);
-  const filename = `papipu-${locale}-${card}.jpg`;
+  const paths = resultCardPaths(locale, quizId, card);
+  const filename = `papipu-${quizId}-${locale}-${card}.jpg`;
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
   const [file, setFile] = useState<File>();
   const [feedback, setFeedback] = useState("");
   const [manualLink, setManualLink] = useState("");
-  const analytics = { locale, quiz_id: "house-cat", result_type: resultType };
+  const analytics = { locale, quiz_id: quizId, result_type: resultType };
 
   useEffect(() => {
     if (!open || !navigator.canShare || !navigator.share) return;
@@ -88,15 +89,15 @@ export function HouseCatShareButton({ locale, resultType, displayName, mottoInde
         setOpen(true);
         dialog.current?.showModal();
       }}>{labels.open}</button>
-      <dialog ref={dialog} aria-labelledby="house-cat-card-title" onClose={() => setOpen(false)}
+      <dialog ref={dialog} aria-labelledby="result-card-title" onClose={() => setOpen(false)}
         className="fixed inset-0 m-auto max-h-[92dvh] w-[min(92vw,36rem)] overflow-y-auto rounded-3xl bg-white p-5 text-slate-800 shadow-xl backdrop:bg-slate-900/55">
         {open && <>
           <div className="mb-4 flex items-center justify-between gap-4">
-            <h2 id="house-cat-card-title" className="text-xl font-extrabold">{labels.title}</h2>
+            <h2 id="result-card-title" className="text-xl font-extrabold">{labels.title}</h2>
             <button type="button" aria-label={labels.close} onClick={() => dialog.current?.close()}
               className="grid size-11 place-items-center rounded-full bg-slate-100 text-2xl">×</button>
           </div>
-          <Image unoptimized src={paths.image} alt={displayName} width={1200} height={630}
+          <Image unoptimized src={paths.image} alt={`${displayName} — ${resultCardMotto(locale, motto)}`} width={1200} height={630}
             className="mb-4 h-auto w-full rounded-xl" />
           <div className="flex flex-wrap justify-center gap-2">
             {file && <button type="button" onClick={sendImage} className="rounded-full bg-[#bf315d] px-5 py-3 font-bold text-white">{labels.send}</button>}

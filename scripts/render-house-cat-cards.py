@@ -41,8 +41,10 @@ def render(locale, cat, result, index, font_path):
     label = "わたしの家猫タイプ" if locale == "ja" else "MY HOUSE CAT TYPE"
     fitted_text(draw, (588, 192), label, font_path, 27, 545, accent)
     fitted_text(draw, (584, 272), result["displayName"], font_path, 61, 555, INK)
-    draw.rounded_rectangle((588, 355, 1138, 450), radius=20, fill=tint)
-    fitted_text(draw, (614, 402), result["mottos"][index], font_path, 31, 500, INK)
+    draw.rounded_rectangle((588, 320, 1138, 489), radius=20, fill=tint)
+    heading = "座右の銘" if locale == "ja" else "MY PHILOSOPHY"
+    fitted_text(draw, (614, 352), heading, font_path, 28, 500, accent)
+    fitted_text(draw, (614, 425), result["mottos"][index], font_path, 31, 500, INK)
     fitted_text(draw, (588, 541), "papiputype.com", font_path, 24, 545, accent)
 
     folder = ROOT / "public/share/house-cat" / locale
