@@ -193,6 +193,13 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
     description: { ja: "もしもあなたが犬だったら、何犬？", en: "Would you greet every guest with a slipper or stay tucked in your blanket?" },
     accessibleLabel: { ja: "犬タイプ診断を始める", en: "Start the Dog Type quiz" },
   },
+  {
+    id: "car",
+    icon: { emoji: "🚗", label: { ja: "車", en: "Car" } },
+    cardTitle: { ja: { line1: "車", line2: "タイプ診断" }, en: { line1: "Car", line2: "Type" } },
+    description: {ja: "いちばんに動くスポーツカー？ それとも、どこでもお茶を沸かすキャンピングカー？", en: "First off the line, or first to put the kettle on? Find your four-wheeled alter ego."},
+    accessibleLabel: { ja: "車タイプ診断を始める", en: "Start the Car Type quiz" },
+  },
 ];
 
 /** Primary quiz linked from the hero main CTA. */
