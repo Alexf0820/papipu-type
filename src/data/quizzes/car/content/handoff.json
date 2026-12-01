@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "car",
+    "title": {
+      "ja": "もしもあなたが車だったら？",
+      "en": "If You Were a Car, What Would You Be?"
+    },
+    "resultTypeIds": [
+      "sports",
+      "suv",
+      "minivan",
+      "compact",
+      "sedan",
+      "convertible",
+      "camper",
+      "truck"
+    ],
+    "traitIds": [
+      "initiative",
+      "exploration",
+      "inclusion",
+      "simplicity",
+      "foresight",
+      "flair",
+      "comfort",
+      "helpfulness"
+    ],
+    "typeTraitMap": {
+      "sports": "initiative",
+      "suv": "exploration",
+      "minivan": "inclusion",
+      "compact": "simplicity",
+      "sedan": "foresight",
+      "convertible": "flair",
+      "camper": "comfort",
+      "truck": "helpfulness"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "b": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "c": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "d": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          }
+        },
+        "ja": {
+          "text": "朝市についたら、ちょうど開店のベル。最初に何をする？",
+          "choices": {
+            "a": "狙ってた焼きたてパンの列に一番乗り",
+            "b": "奥の路地から漂う、知らないスパイスの匂いを追う",
+            "c": "連れに食べたいものを聞いて、みんなで分ける",
+            "d": "かごを一つ借りて、荷物をまとめる"
+          }
+        },
+        "en": {
+          "text": "The opening bell rings just as you reach a street market. First move?",
+          "choices": {
+            "a": "Be first in line for the bread I came for",
+            "b": "Follow an unfamiliar spice smell down the back lane",
+            "c": "Ask what everyone fancies and split a few things",
+            "d": "Grab one basket so we can carry everything together"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "b": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "c": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "d": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          }
+        },
+        "ja": {
+          "text": "友だちの家で映画の準備中。気づくと何をしてる？",
+          "choices": {
+            "a": "上映時間を調べて、終電に間に合う一本を選ぶ",
+            "b": "予告編に合わせて大げさなナレーションを入れる",
+            "c": "クッションを集めて、いちばん沈む席を作る",
+            "d": "リモコンの電池を入れ替える"
+          }
+        },
+        "en": {
+          "text": "It's movie night at a friend's. What do you catch yourself doing?",
+          "choices": {
+            "a": "Checking runtimes to pick a film that ends before the last train",
+            "b": "Doing a very serious voice-over for the trailers",
+            "c": "Building a nest out of the softest cushions",
+            "d": "Changing the batteries in the remote"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "b": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "c": {
+            "mainType": "convertible",
+            "secondaryType": "compact"
+          },
+          "d": {
+            "mainType": "suv",
+            "secondaryType": "truck"
+          }
+        },
+        "ja": {
+          "text": "予定が一つ消えて、知らない駅で自由時間。どうする？",
+          "choices": {
+            "a": "窓の大きい喫茶店で、ポットのお茶を頼む",
+            "b": "ちょうど始まる体験教室に飛び入りする",
+            "c": "広場の演奏に合わせて、しばらく足でリズムをとる",
+            "d": "地図にある「旧道」がどんな道か見に行く"
+          }
+        },
+        "en": {
+          "text": "A plan falls through. You've got an hour near an unfamiliar station. Now what?",
+          "choices": {
+            "a": "Order a whole pot of tea at the café with the big windows",
+            "b": "Grab the last seat at a workshop that's starting now",
+            "c": "Tap along to the music in the square for a while",
+            "d": "Find out what the map means by “Old Road”"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "compact",
+            "secondaryType": "sports"
+          },
+          "b": {
+            "mainType": "truck",
+            "secondaryType": "convertible"
+          },
+          "c": {
+            "mainType": "sedan",
+            "secondaryType": "suv"
+          },
+          "d": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          }
+        },
+        "ja": {
+          "text": "ピクニックの前夜、あなたの一言は？",
+          "choices": {
+            "a": "「シートは一枚で足りそう。うちの持ってくね」",
+            "b": "「取っ手の取れたクーラー、今夜直しとくよ」",
+            "c": "「集合は東口ね。西口にも似た時計があるよ」",
+            "d": "「あと一人来られるって！ おにぎり多めにするね」"
+          }
+        },
+        "en": {
+          "text": "It's the night before a picnic. What message do you send?",
+          "choices": {
+            "a": "“One blanket should do it. I'll bring mine.”",
+            "b": "“I'll fix the loose handle on the cooler tonight.”",
+            "c": "“East entrance, remember. There's a similar clock on the west side.”",
+            "d": "“We've got one more coming! I'll pack extra rice balls.”"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "b": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "c": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "d": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          }
+        },
+        "ja": {
+          "text": "商店街のスタンプラリー。作戦は？",
+          "choices": {
+            "a": "一番場所のわかりにくい店から探す",
+            "b": "みんなに台紙を配って、せーので始める",
+            "c": "帰り道に並ぶ店だけで一列そろえる",
+            "d": "定休日を確認して、回る順を決める"
+          }
+        },
+        "en": {
+          "text": "How do you tackle a neighborhood stamp rally?",
+          "choices": {
+            "a": "Track down the hardest shop to find first",
+            "b": "Hand everyone a card and start together",
+            "c": "Fill one row using shops already on my way home",
+            "d": "Check closing days before choosing the order"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "b": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "c": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "d": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          }
+        },
+        "ja": {
+          "text": "明日は遠足。リュックにあと一つ入れるなら？",
+          "choices": {
+            "a": "集合写真用の、妙に似合うサングラス",
+            "b": "休憩の時間が楽しみになる、小さな魔法瓶",
+            "c": "ぐらつく物を何でもとめられる、布テープ",
+            "d": "出発前にひと勝負できる、縄跳び"
+          }
+        },
+        "en": {
+          "text": "One last thing will fit in your bag for tomorrow's outing. What goes in?",
+          "choices": {
+            "a": "The sunglasses that look suspiciously good in group photos",
+            "b": "A little flask that makes me look forward to the break",
+            "c": "A roll of cloth tape for anything that comes loose",
+            "d": "A skipping rope for a quick challenge before we set off"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "b": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "c": {
+            "mainType": "camper",
+            "secondaryType": "sedan"
+          },
+          "d": {
+            "mainType": "minivan",
+            "secondaryType": "sports"
+          }
+        },
+        "ja": {
+          "text": "新しい公園に着いた。どこにいる？",
+          "choices": {
+            "a": "自転車置き場で、友だちの外れたチェーンを戻してる",
+            "b": "木のトンネルの向こうまで歩いてる",
+            "c": "日当たりと風向きを吟味してシートを広げてる",
+            "d": "先に来た組と後から来る組の待ち合わせ係"
+          }
+        },
+        "en": {
+          "text": "You've arrived at a new park. Where are you?",
+          "choices": {
+            "a": "By the bike racks, putting a friend's chain back on",
+            "b": "Walking through a tunnel of trees to see what's beyond",
+            "c": "Finding the sunniest, least windy spot for the blanket",
+            "d": "Making sure the early birds and late arrivals find each other"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "sedan",
+            "secondaryType": "suv"
+          },
+          "b": {
+            "mainType": "sports",
+            "secondaryType": "camper"
+          },
+          "c": {
+            "mainType": "convertible",
+            "secondaryType": "minivan"
+          },
+          "d": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          }
+        },
+        "ja": {
+          "text": "文化祭の出し物を決める会議。どの言葉が出る？",
+          "choices": {
+            "a": "「体育館が使える時間、先に聞いてみよう」",
+            "b": "「30秒だけやってみるから見てて」",
+            "c": "「入場曲から決めていい？ 一曲ある！」",
+            "d": "「机二つでできる案に絞ったら決めやすいよ」"
+          }
+        },
+        "en": {
+          "text": "The group is choosing an act for a festival. Which line is yours?",
+          "choices": {
+            "a": "“Let's check when the hall is free.”",
+            "b": "“Give me thirty seconds. I'll show you.”",
+            "c": "“Can we start with the entrance music? I've got just the song.”",
+            "d": "“What if we stick to ideas that fit on two tables?”"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "b": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "c": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "d": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          }
+        },
+        "ja": {
+          "text": "旅先で昼ごはん。どの店に入る？",
+          "choices": {
+            "a": "大きな円卓があって、全員いっしょに座れる店",
+            "b": "おにぎり二個と汁物で、さっと頼める店",
+            "c": "予約時間にきっちり席を用意してくれる店",
+            "d": "テラスからアコーディオンが聞こえてくる店"
+          }
+        },
+        "en": {
+          "text": "Picking a lunch stop on a trip. Which place gets your vote?",
+          "choices": {
+            "a": "The one with a round table big enough for us all",
+            "b": "The counter where two rice balls and soup make an easy order",
+            "c": "The place that has our reserved table ready on time",
+            "d": "The terrace with an accordion playing outside"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "b": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "c": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "d": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          }
+        },
+        "ja": {
+          "text": "午後から雨の予報。休日の過ごし方は？",
+          "choices": {
+            "a": "スープを火にかけて、雨音の席を窓辺に作る",
+            "b": "前から気になっていた雨どいの詰まりを取る",
+            "c": "晴れてるうちに、やりたかったことを一つ始める",
+            "d": "屋根続きでどこまで歩けるか探ってみる"
+          }
+        },
+        "en": {
+          "text": "Rain is due this afternoon. How do you spend your day off?",
+          "choices": {
+            "a": "Put soup on and make a window seat for listening to rain",
+            "b": "Clear that gutter I've been meaning to fix",
+            "c": "Start the one thing I've been itching to try while it's clear",
+            "d": "See how far the covered walkways take me"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "b": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "c": {
+            "mainType": "truck",
+            "secondaryType": "convertible"
+          },
+          "d": {
+            "mainType": "compact",
+            "secondaryType": "suv"
+          }
+        },
+        "ja": {
+          "text": "ゲーム大会の受付。まだ誰もエントリーしていない。",
+          "choices": {
+            "a": "一番上に名前を書く。ルールは一回やればわかる",
+            "b": "初心者同士で組めるチームを作る",
+            "c": "反応しないコントローラーの接続を直す",
+            "d": "対戦表を紙一枚に収まる形にする"
+          }
+        },
+        "en": {
+          "text": "Sign-ups are open for a game tournament. The list is empty. What do you do?",
+          "choices": {
+            "a": "Put my name on the first line. I'll learn in round one",
+            "b": "Round up a team of fellow beginners",
+            "c": "Reconnect the controller that isn't responding",
+            "d": "Fit the whole bracket onto a single sheet"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "convertible",
+            "secondaryType": "minivan"
+          },
+          "b": {
+            "mainType": "suv",
+            "secondaryType": "truck"
+          },
+          "c": {
+            "mainType": "camper",
+            "secondaryType": "compact"
+          },
+          "d": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          }
+        },
+        "ja": {
+          "text": "写真を一枚だけ旅のアルバムの表紙にするなら？",
+          "choices": {
+            "a": "風でみんなの前髪が同じ方向を向いた一瞬",
+            "b": "看板にちょっとだけ写った、次に行きたい地名",
+            "c": "宿の縁側に並んだ、湯気の立つマグ",
+            "d": "駅の時計と切符。何時に始まった旅か思い出せる"
+          }
+        },
+        "en": {
+          "text": "Which shot goes on the cover of your travel album?",
+          "choices": {
+            "a": "The gust that blew everyone's hair in the same direction",
+            "b": "The road sign with the name of the place I want to visit next",
+            "c": "The steaming mugs lined up on the porch",
+            "d": "The station clock and our tickets, right when it all began"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "b": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "c": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "d": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          }
+        },
+        "ja": {
+          "text": "引っ越し初日。段ボールを一つだけ開けるなら？",
+          "choices": {
+            "a": "充電器も歯ブラシも入れた「今夜はこれだけ」箱",
+            "b": "鍵と書類と、新しい家の連絡先を入れた箱",
+            "c": "スピーカー！ この部屋の一曲目を選びたい",
+            "d": "いつもの枕とマグ。これでちゃんと自分の部屋"
+          }
+        },
+        "en": {
+          "text": "Moving day. You have time to unpack one box. Which one?",
+          "choices": {
+            "a": "The “just tonight” box with my charger and toothbrush",
+            "b": "The box with the keys, paperwork and building contacts",
+            "c": "The speaker. A new room deserves a first song",
+            "d": "My own pillow and mug. That's how a room becomes mine"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "b": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "c": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "d": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          }
+        },
+        "ja": {
+          "text": "みんなで夕飯を作ることに。どこから手をつける？",
+          "choices": {
+            "a": "切れ味の悪い包丁を研いでおく",
+            "b": "鉄板を温めて、まず一枚焼いてみる",
+            "c": "棚の奥の知らない調味料をひとなめ",
+            "d": "まだ手の空いてる人に、味見係を頼む"
+          }
+        },
+        "en": {
+          "text": "Everyone is making dinner together. Where do you start?",
+          "choices": {
+            "a": "Sharpen the knife that's been squashing the tomatoes",
+            "b": "Heat the griddle and make a test pancake",
+            "c": "Taste the mystery seasoning at the back of the shelf",
+            "d": "Invite the person without a job to be our official taster"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "b": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "c": {
+            "mainType": "sports",
+            "secondaryType": "camper"
+          },
+          "d": {
+            "mainType": "sedan",
+            "secondaryType": "minivan"
+          }
+        },
+        "ja": {
+          "text": "いつもの帰り道に「本日だけ」の貼り紙。どうする？",
+          "choices": {
+            "a": "矢印の先を曲がって、何があるか確かめる",
+            "b": "買い物も一緒に済ませられそうなら寄る",
+            "c": "残り一席の体験を見つけて、その場で申し込む",
+            "d": "終了時刻を見て、買い物の前と後どちらがいいか決める"
+          }
+        },
+        "en": {
+          "text": "A “today only” sign appears on your way home. Your reaction?",
+          "choices": {
+            "a": "Follow the arrow around the corner and find out",
+            "b": "Stop if I can pick up my groceries there too",
+            "c": "Spot the last workshop place and sign up on the spot",
+            "d": "Check the closing time and decide whether to go before shopping or after"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "camper",
+            "secondaryType": "compact"
+          },
+          "b": {
+            "mainType": "minivan",
+            "secondaryType": "sports"
+          },
+          "c": {
+            "mainType": "truck",
+            "secondaryType": "sedan"
+          },
+          "d": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          }
+        },
+        "ja": {
+          "text": "外で食べるおやつが少し余った。何にする？",
+          "choices": {
+            "a": "もう一杯お茶をいれて、おやつの時間を延長する",
+            "b": "遅れて来た子のぶんを、お皿に取っておく",
+            "c": "空き箱を折って、持ち帰り用の入れ物を作る",
+            "d": "最後の一個に旗を立てて「本日の主役」にする"
+          }
+        },
+        "en": {
+          "text": "You've got a little picnic food left. What next?",
+          "choices": {
+            "a": "Brew another cup and let the snack break run long",
+            "b": "Set a plate aside for the friend arriving late",
+            "c": "Fold the empty box into a little takeaway carton",
+            "d": "Give the last piece a tiny flag and a moment of fame"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "b": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "c": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "d": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          }
+        },
+        "ja": {
+          "text": "集合場所が工事中。みんなが来る前に何をする？",
+          "choices": {
+            "a": "地図のピンを新しい入口に移して、集合時刻も書く",
+            "b": "目印に、やたら目立つポーズで立っておく",
+            "c": "待つ人が座れる、ひさしの下のベンチを確保する",
+            "d": "曲がった案内板を、係の人と一緒に立て直す"
+          }
+        },
+        "en": {
+          "text": "Your meeting spot is under construction. What do you do before everyone arrives?",
+          "choices": {
+            "a": "Move the map pin to the new entrance and add the time",
+            "b": "Strike a thoroughly unmissable pose as the landmark",
+            "c": "Find a sheltered bench for whoever gets there early",
+            "d": "Help the attendant stand the fallen arrow sign back up"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "b": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "c": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "d": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          }
+        },
+        "ja": {
+          "text": "商店街で福引券を一枚もらった。あなたの番！",
+          "choices": {
+            "a": "勢いよく回して、一番に結果をのぞく",
+            "b": "「謎の景品」の中身を係の人に聞く",
+            "c": "連れに券を渡して、二人でハンドルを回す",
+            "d": "景品を選べるなら、ポケットに収まるものにする"
+          }
+        },
+        "en": {
+          "text": "You've got one turn at the neighborhood raffle. What do you do?",
+          "choices": {
+            "a": "Give it a spin and peek at the result first",
+            "b": "Ask what on earth the “mystery prize” might be",
+            "c": "Hand my friend the ticket so we can turn the handle together",
+            "d": "Choose a prize that fits in my pocket"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "b": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "c": {
+            "mainType": "suv",
+            "secondaryType": "truck"
+          },
+          "d": {
+            "mainType": "convertible",
+            "secondaryType": "compact"
+          }
+        },
+        "ja": {
+          "text": "旅行のグループチャットでよく送るのは？",
+          "choices": {
+            "a": "「まだ返事してない人、食べられないものある？」",
+            "b": "「予約はこの名前。画面も保存しといたよ」",
+            "c": "「川の対岸にも道があるよ。帰りはそっちどう？」",
+            "d": "「この曲、海が見えた瞬間にかけて！」"
+          }
+        },
+        "en": {
+          "text": "Which message sounds like you in the trip group chat?",
+          "choices": {
+            "a": "“Anyone we haven't heard from have food allergies?”",
+            "b": "“It's booked under this name. I've saved the confirmation.”",
+            "c": "“There's a path on the other bank. Fancy taking it back?”",
+            "d": "“Play this song the second the sea comes into view!”"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "truck",
+            "secondaryType": "sedan"
+          },
+          "b": {
+            "mainType": "compact",
+            "secondaryType": "suv"
+          },
+          "c": {
+            "mainType": "sports",
+            "secondaryType": "convertible"
+          },
+          "d": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          }
+        },
+        "ja": {
+          "text": "公園で風が吹いて、紙のお皿が飛びそう。どうする？",
+          "choices": {
+            "a": "余ったひもで、皿立てをかごに固定する",
+            "b": "皿を重ねて、かごのふた一枚で押さえる",
+            "c": "浮いた一枚を、落ちる前にキャッチする",
+            "d": "風の当たらない木陰に、お茶の場所ごと移す"
+          }
+        },
+        "en": {
+          "text": "A gust is about to lift the paper plates at a picnic. Quick!",
+          "choices": {
+            "a": "Tie the plate holder to the basket with spare string",
+            "b": "Stack the plates and hold them down with the basket lid",
+            "c": "Catch the first one in midair",
+            "d": "Move the whole tea setup to a sheltered spot"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "b": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "c": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "d": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          }
+        },
+        "ja": {
+          "text": "友だちの誕生日、ケーキが登場。あなたは？",
+          "choices": {
+            "a": "誰にも頼まれてないのに、歌い出しの音を取る",
+            "b": "「あとでゆっくり食べよう」とお茶をいれる",
+            "c": "傾いたケーキ台の脚に、紙を折ってかませる",
+            "d": "「ろうそく係やる！」と真っ先に立ち上がる"
+          }
+        },
+        "en": {
+          "text": "The birthday cake comes out. What are you doing?",
+          "choices": {
+            "a": "Giving everyone a starting note without being asked",
+            "b": "Making tea so we can linger over the cake",
+            "c": "Sliding folded paper under the wobbly cake stand",
+            "d": "Jumping up first to volunteer for candle duty"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "b": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "c": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "d": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          }
+        },
+        "ja": {
+          "text": "はじめての街で丸一日。地図に印を一つつけるなら？",
+          "choices": {
+            "a": "観光地図のぎりぎり外にある吊り橋",
+            "b": "はぐれても全員が戻ってこられる大時計",
+            "c": "駅と市場と宿のちょうど真ん中",
+            "d": "帰りのバスの乗り場。似た名前の停留所が二つある"
+          }
+        },
+        "en": {
+          "text": "A whole day in a new town. Where does your first map pin go?",
+          "choices": {
+            "a": "The footbridge just off the edge of the tourist map",
+            "b": "The big clock where everyone can regroup",
+            "c": "The midpoint between the station, market and hotel",
+            "d": "Our bus stop for the way home. Two stops have almost identical names"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "b": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "c": {
+            "mainType": "minivan",
+            "secondaryType": "sports"
+          },
+          "d": {
+            "mainType": "camper",
+            "secondaryType": "sedan"
+          }
+        },
+        "ja": {
+          "text": "古本市で、友だちに一冊選ぶなら？",
+          "choices": {
+            "a": "ポケットにちょうど入る、短編ばかりの文庫",
+            "b": "表紙の色が、今日の友だちの服にそっくりな本",
+            "c": "みんなで一品ずつ選んで作れそうな料理本",
+            "d": "雨の日に毛布の中でじっくり読みたい長編"
+          }
+        },
+        "en": {
+          "text": "Which secondhand book would you give a friend?",
+          "choices": {
+            "a": "A pocket-sized collection of very short stories",
+            "b": "The one whose cover matches their outfit almost exactly",
+            "c": "A cookbook with a dish for everyone in the group to make",
+            "d": "A long novel to take under a blanket on a rainy day"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "sports",
+            "secondaryType": "convertible"
+          },
+          "b": {
+            "mainType": "sedan",
+            "secondaryType": "minivan"
+          },
+          "c": {
+            "mainType": "suv",
+            "secondaryType": "camper"
+          },
+          "d": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          }
+        },
+        "ja": {
+          "text": "机の上に百ピースのパズル。どこから始める？",
+          "choices": {
+            "a": "目についた二つを今すぐ合わせてみる",
+            "b": "四隅とふちを分けて、外枠を組む",
+            "c": "見本に小さく写った、妙な生き物の部分から",
+            "d": "箱のふたを仕切って、ピースが落ちないようにする"
+          }
+        },
+        "en": {
+          "text": "A hundred-piece puzzle is spread out on the table. Where do you start?",
+          "choices": {
+            "a": "Try the first two pieces that catch my eye",
+            "b": "Separate corners and edges, then build the frame",
+            "c": "Look for the strange little creature in the corner of the picture",
+            "d": "Divide up the box lid so the pieces can't slide off"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "b": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "c": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "d": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          }
+        },
+        "ja": {
+          "text": "日曜の朝、自由に使える小部屋をもらった。何部屋にする？",
+          "choices": {
+            "a": "ひとりぶんのソファと、いつでも沸かせるケトル",
+            "b": "万力と工具箱。ぐらつく椅子を持ち込んでほしい",
+            "c": "今日から試せる新しい趣味を並べた実験机",
+            "d": "古地図を壁に貼って、次の散策を考える場所"
+          }
+        },
+        "en": {
+          "text": "You get a little room all to yourself on Sundays. What goes in?",
+          "choices": {
+            "a": "A sofa for one and a kettle that's always ready",
+            "b": "A vise and a toolbox. Wobbly chairs welcome",
+            "c": "An experiment table for trying a new hobby right now",
+            "d": "Old maps on the wall for planning the next walk"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          },
+          "b": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "c": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "d": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          }
+        },
+        "ja": {
+          "text": "町内のお祭り。屋台でお願いしたいサービスは？",
+          "choices": {
+            "a": "小さめ四人分に分けてくれるお好み焼き",
+            "b": "片手に収まる、食べ歩き全部入りセット",
+            "c": "焼き上がり時刻を書いた整理券",
+            "d": "注文するたび、店のおじさんが一節歌ってくれる"
+          }
+        },
+        "en": {
+          "text": "What would you love a stall to offer at the local fair?",
+          "choices": {
+            "a": "A savory pancake cut into four portions for sharing",
+            "b": "A whole tasting menu I can hold in one hand",
+            "c": "A ticket with the exact time my order will be ready",
+            "d": "A stallholder who sings one line with every order"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "b": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          },
+          "c": {
+            "mainType": "compact",
+            "secondaryType": "suv"
+          },
+          "d": {
+            "mainType": "truck",
+            "secondaryType": "convertible"
+          }
+        },
+        "ja": {
+          "text": "三日間のお出かけ。荷造りが終わったサインは？",
+          "choices": {
+            "a": "予約票と出発時刻を最後に読み合わせた",
+            "b": "お気に入りの部屋着をいちばん上に入れた",
+            "c": "行きのバッグに、お土産用の空きがまだある",
+            "d": "取れかけた持ち手を縫い直して、ぐっと引いても平気"
+          }
+        },
+        "en": {
+          "text": "How do you know you're packed for three days away?",
+          "choices": {
+            "a": "I've checked the bookings against the departure times",
+            "b": "My favorite lounge clothes are right on top",
+            "c": "There's still a little room in my one bag for souvenirs",
+            "d": "I've stitched the loose handle and given it a good tug"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "suv",
+            "secondaryType": "camper"
+          },
+          "b": {
+            "mainType": "convertible",
+            "secondaryType": "compact"
+          },
+          "c": {
+            "mainType": "minivan",
+            "secondaryType": "truck"
+          },
+          "d": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          }
+        },
+        "ja": {
+          "text": "あと十分で夕日が沈む。どこで見る？",
+          "choices": {
+            "a": "まだ登ったことのない、向かいの小さな丘",
+            "b": "水たまりに空が映って、夕日が二つ見える場所",
+            "c": "遅れてる友だちが駅から来ても見つけやすい広場",
+            "d": "いま見つけた特等席。「ここ空いてるよ！」と駆け寄る"
+          }
+        },
+        "en": {
+          "text": "Ten minutes until sunset. Where do you watch it?",
+          "choices": {
+            "a": "The little hill across the way that I've never climbed",
+            "b": "The puddle that gives me two sunsets for the price of one",
+            "c": "The square where the friend coming from the station can find us",
+            "d": "The good spot that just opened up. I'm already waving everyone over"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "b": {
+            "mainType": "sports",
+            "secondaryType": "sedan"
+          },
+          "c": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          },
+          "d": {
+            "mainType": "minivan",
+            "secondaryType": "camper"
+          }
+        },
+        "ja": {
+          "text": "お出かけの帰りに「助かったよ」と言われた。何をした？",
+          "choices": {
+            "a": "壊れた傘をまとめて持って帰った",
+            "b": "閉店直前のお店に電話して、忘れ物を確保した",
+            "c": "通行止めの先に、川沿いの抜け道を見つけた",
+            "d": "別々の電車で帰る全員に、手を振って見送った"
+          }
+        },
+        "en": {
+          "text": "Someone thanks you on the way home. What for?",
+          "choices": {
+            "a": "Carrying the broken umbrellas back for everyone",
+            "b": "Calling the shop just before closing to claim a lost item",
+            "c": "Finding a riverside way around the closed street",
+            "d": "Staying to wave everyone off, train by train"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "compact",
+            "secondaryType": "truck"
+          },
+          "b": {
+            "mainType": "sedan",
+            "secondaryType": "sports"
+          },
+          "c": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "d": {
+            "mainType": "camper",
+            "secondaryType": "minivan"
+          }
+        },
+        "ja": {
+          "text": "家に帰って、今日の思い出を何に残す？",
+          "choices": {
+            "a": "半券一枚を手帳にはさんで、おしまい",
+            "b": "時刻と場所の順に写真を並べたアルバム",
+            "c": "風の音まで入った十秒の動画",
+            "d": "おみやげの茶葉。明日もう一度、ゆっくりいれる"
+          }
+        },
+        "en": {
+          "text": "Back home, how do you keep a memento of the day?",
+          "choices": {
+            "a": "Tuck one ticket stub into my notebook. Done",
+            "b": "Make an album in order, with the times and places",
+            "c": "Save ten seconds of video, wind noise and all",
+            "d": "Keep the tea I brought home and brew it slowly tomorrow"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "convertible",
+            "secondaryType": "suv"
+          },
+          "b": {
+            "mainType": "truck",
+            "secondaryType": "compact"
+          },
+          "c": {
+            "mainType": "sedan",
+            "secondaryType": "minivan"
+          },
+          "d": {
+            "mainType": "sports",
+            "secondaryType": "camper"
+          }
+        },
+        "ja": {
+          "text": "寄せ書きの余白がちょっと残った。何を入れる？",
+          "choices": {
+            "a": "本人がよくするポーズの、小さな似顔絵",
+            "b": "折れた角を補強して、きれいに渡せるようにする",
+            "c": "日付と場所。何年後でも思い出せるように",
+            "d": "「また集まろう！」と次の約束の一言目を書く"
+          }
+        },
+        "en": {
+          "text": "There's a little space left on the group's farewell card. What do you add?",
+          "choices": {
+            "a": "A tiny drawing of their signature pose",
+            "b": "Reinforce the bent corner so the card arrives in one piece",
+            "c": "The date and place so we'll remember years from now",
+            "d": "“Let's do it again!” I'll get the next plan started"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "minivan",
+            "secondaryType": "truck"
+          },
+          "b": {
+            "mainType": "camper",
+            "secondaryType": "sedan"
+          },
+          "c": {
+            "mainType": "compact",
+            "secondaryType": "sports"
+          },
+          "d": {
+            "mainType": "suv",
+            "secondaryType": "convertible"
+          }
+        },
+        "ja": {
+          "text": "休日がもう一日増えたら、何がいちばんうれしい？",
+          "choices": {
+            "a": "今回予定が合わなかった人も、一緒に出かけられる",
+            "b": "朝ごはんを二時間かけても、まだ午前中",
+            "c": "用事を一度で済ませて、バッグも予定も軽くできる",
+            "d": "帰りの切符を一駅先まで買って、知らない駅で降りられる"
+          }
+        },
+        "en": {
+          "text": "You've been given one extra day off. What's the best part?",
+          "choices": {
+            "a": "The friend who couldn't make it can finally come along",
+            "b": "I can spend two hours over breakfast and still have a morning left",
+            "c": "I can combine my errands and clear both my bag and my calendar",
+            "d": "I can buy a ticket one stop farther and get off somewhere new"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "sports": {
+        "displayName": "一番乗りのスポーツカー",
+        "visualKey": "car-sports",
+        "variations": {
+          "a": {
+            "body": "新しい遊びを前に全員が説明書を読んでいると、もう試しの一回を終えています。おかげで二人目には「ここを押すといいよ」と言える人がいます。\n\nたまに失敗第一号にもなりますが、そのときはいちばん笑えるお手本の完成です。"
+          },
+          "b": {
+            "body": "喫茶店の「本日から」に弱いあなた。見たことのないメニューを頼んだあと、ひと口目の表情だけで隣の三人分の注文を決めてしまいます。\n\n最初の一歩に勢いをつけるのが得意です。"
+          },
+          "c": {
+            "body": "会議で「誰か試してみます？」と聞かれると、その「す？」の途中で手が挙がります。出来ばえはあとで整えればいい。まず動くものがあると、みんな急に話しやすくなるのを知っています。"
+          }
+        },
+        "mottos": [
+          "まず一周。話はそれから。",
+          "一番好きな音は、開始のベル。",
+          "「やってみたい」の賞味期限は今日。"
+        ],
+        "good": {
+          "typeId": "sedan",
+          "reason": "あなたがスタートを切るころ、相手はゴールの場所を確認済み。勢いがちゃんと目的地まで届く組み合わせです。"
+        },
+        "bad": {
+          "typeId": "camper",
+          "reason": "あなたの「そろそろ行こう」は、相手にとってはお湯が沸いた合図。次の出発時刻だけ先に決めておくと、お茶にも間に合います。"
+        }
+      },
+      "suv": {
+        "displayName": "わき道探検SUV",
+        "visualKey": "car-suv",
+        "variations": {
+          "a": {
+            "body": "案内板の太い矢印より、余白に描かれた細い小道が気になる人。行ってみた先が行き止まりでも、途中にあった変な形の木の話だけで元は取れます。"
+          },
+          "b": {
+            "body": "買い物を頼まれて出かけたはずが、帰りには目的の品と、町に一軒しかない豆屋さんの情報を持っています。\n\n情報源は偶然曲がった角。あなたにとって寄り道は、地元の取材です。"
+          },
+          "c": {
+            "body": "予定の道が通れないと、みんなが立ち止まる横で地図をくるっと回します。「じゃ、こっちは？」の声がほんの少し楽しそう。次の道を見つけるたび、旅のおみやげ話が一つ増えます。"
+          }
+        },
+        "mottos": [
+          "地図の点線が呼んでいる。",
+          "目的地には、裏口からも着ける。",
+          "あの角の向こうまで、が三回目。"
+        ],
+        "good": {
+          "typeId": "truck",
+          "reason": "あなたが発見した小道に、相手は歩きやすい靴と替えのひもを持ってくる。探検に心強い相棒です。"
+        },
+        "bad": {
+          "typeId": "compact",
+          "reason": "最短で帰りたい相手に「近道かも」は少しあやしい響き。今日は探検の日、と先に言えば二人とも楽しめます。"
+        }
+      },
+      "minivan": {
+        "displayName": "もう一人乗れるミニバン",
+        "visualKey": "car-minivan",
+        "variations": {
+          "a": {
+            "body": "「満席かな？」と入口をのぞく人に、もう荷物をどけています。誰が何を好きだったか、ふとした会話をよく覚えていて、買い出しの袋にはちゃんとその人のぶんがあります。"
+          },
+          "b": {
+            "body": "集合写真を撮ったあと、まず数えるのは写っている人の数。撮った人が入っていないと気づくと、カメラを置ける平らな場所を探しにいきます。\n\nあなたの「全員」には、撮影係も含まれます。"
+          },
+          "c": {
+            "body": "別々のグループの友だちと同時にばったり。一瞬の沈黙のあと、「二人とも同じパン屋が好きだよね」と紹介できます。次に会う頃には、あなた抜きでパンの話が続いています。"
+          }
+        },
+        "mottos": [
+          "席は、詰めればできる。",
+          "点呼は、おやつの数でもう一度。",
+          "最後の一人が来たら出発。"
+        ],
+        "good": {
+          "typeId": "camper",
+          "reason": "あなたが人数をそろえ、相手がお茶をいれる。初対面どうしでも、いつのまにか二杯目を飲んでいます。"
+        },
+        "bad": {
+          "typeId": "sports",
+          "reason": "あなたが最後の一人に声をかける頃、相手はもうスタート地点。出発の合図を二人で決めておくと息が合います。"
+        }
+      },
+      "compact": {
+        "displayName": "小回り上手なコンパクトカー",
+        "visualKey": "car-compact",
+        "variations": {
+          "a": {
+            "body": "小さいバッグ一つで現れるのに、困っている様子がありません。雨具は上着と兼用、お土産の袋は畳んでポケットへ。\n\n「それだけで足りるの？」の答え合わせが、帰り道で静かに完了します。"
+          },
+          "b": {
+            "body": "冷蔵庫に野菜が少しずつ残った夜、あなたの頭の中ではもう一皿できています。余り物を持て余さず、洗い物もお鍋一つ。身軽になった分だけ、食後の時間が増えます。"
+          },
+          "c": {
+            "body": "予定が六つ並ぶと、似た用事に小さな丸をつけて、三つの立ち寄り先にまとめます。できた余白に予定を足さず、帰りのアイスをゆっくり選ぶ。そこまで含めてあなたの段取りです。"
+          }
+        },
+        "mottos": [
+          "身軽がいちばんの装備。",
+          "入る分だけ、いいものを。",
+          "用事三つ、ひと筆書き。"
+        ],
+        "good": {
+          "typeId": "sedan",
+          "reason": "手順を整える相手と、手数を減らすあなた。ふたりで立てた予定表には、ちゃんと余白が残ります。"
+        },
+        "bad": {
+          "typeId": "suv",
+          "reason": "あなたの一筆書きルートに、相手が小さな枝道を足しがち。寄り道を一つだけ選んでもらうと、いいおまけになります。"
+        }
+      },
+      "sedan": {
+        "displayName": "五分前到着のセダン",
+        "visualKey": "car-sedan",
+        "variations": {
+          "a": {
+            "body": "待ち合わせに早く着いて、改札の外でひと息。約束の時刻に涼しい顔で現れます。\n\nたまたま落ち着いて見えるわけではありません。昨日のうちに「似た名前の駅」をひとつ候補から消してあります。"
+          },
+          "b": {
+            "body": "予約メールを開こうとして圏外。そんなとき、あなたの写真フォルダには昨日のスクリーンショットが一枚。見せたらすっとしまうので、同行者はいま何のピンチだったか気づいていません。"
+          },
+          "c": {
+            "body": "時間割どおりに動くのが目的ではありません。楽しみにしていたプリンを「本日終了」の五分後に見たくないだけ。必要なところを押さえたら、窓際の席で誰よりゆっくりスプーンを動かします。"
+          }
+        },
+        "mottos": [
+          "余裕は、五分から作れる。",
+          "確認できたら、のんびりできる。",
+          "帰りの切符は、もうポケット。"
+        ],
+        "good": {
+          "typeId": "sports",
+          "reason": "出発のきっかけは相手に任せて、あなたは着地点を決める。見切り発車が、楽しい日帰り旅行に化けます。"
+        },
+        "bad": {
+          "typeId": "convertible",
+          "reason": "曲が終わるまで景色を眺めたい相手には、分刻みの予定が少し窮屈。途中に空白を一曲ぶん取っておきましょう。"
+        }
+      },
+      "convertible": {
+        "displayName": "風まかせのオープンカー",
+        "visualKey": "car-convertible",
+        "variations": {
+          "a": {
+            "body": "曲のサビにぴったり合わせて海が見えた瞬間、その旅はもう大成功。あなたは「何をしたか」と同じくらい「そのときどんな感じだったか」を覚えています。友だちの動画には、だいたいあなたの笑い声入りです。"
+          },
+          "b": {
+            "body": "少し気まずい沈黙に、窓の外の変な形の雲を見つけます。「あれ、餃子じゃない？」と誰かが吹き出したら、それで十分。場の空気を入れ替えるつまみが、あなたにだけ見えているようです。"
+          },
+          "c": {
+            "body": "帰宅して見返すと、名所の写真より、風でひっくり返った友だちの帽子の写真のほうがよく撮れています。きれいな予定表からこぼれたところに、あなたの好きな瞬間が残ります。"
+          }
+        },
+        "mottos": [
+          "天気がいいので、予定変更。",
+          "この景色には、この一曲。",
+          "風も相席でどうぞ。"
+        ],
+        "good": {
+          "typeId": "suv",
+          "reason": "相手が見つけた新しい道に、あなたがテーマ曲をつける。二人で迷った場所ほどよく覚えています。"
+        },
+        "bad": {
+          "typeId": "sedan",
+          "reason": "「夕焼けをもう少し」と「予約まであと十分」がぶつかりがち。帰り道に眺めのいい席を取ってもらうと、二つとも叶います。"
+        }
+      },
+      "camper": {
+        "displayName": "お茶が沸くまでキャンピングカー",
+        "visualKey": "car-camper",
+        "variations": {
+          "a": {
+            "body": "目的地に着くと、景色を見る前に椅子の角度をほんの少し直す人。カップが置けて、午後の風が抜ければ、駐車場の片隅だって本日の特等席です。\n\n同行者の「五分だけ」が一時間になるのには、あなたの席作りが効いています。"
+          },
+          "b": {
+            "body": "旅行かばんから、よその宿では見かけない自分のマグが出てきます。いつもの一杯があれば、初めての土地でもちゃんと朝が始まる。あなたはお気に入りの居心地を、折り畳んで持ち歩ける人です。"
+          },
+          "c": {
+            "body": "次の名所へ急ぐ人に、ひと口ぶんのお茶を渡します。「あ、ここ川の音がするんだ」。急いでいた友だちが初めて肩の荷物を下ろす。今日の見どころを一つ増やしたのは、あなたの休憩でした。"
+          }
+        },
+        "mottos": [
+          "ここを本日のリビングとする。",
+          "絶景には、二杯目を。",
+          "帰り支度は、お茶のあと。"
+        ],
+        "good": {
+          "typeId": "minivan",
+          "reason": "相手が連れてきた人の分だけ、あなたはカップを並べます。気づくとそこが待ち合わせ場所になっています。"
+        },
+        "bad": {
+          "typeId": "sports",
+          "reason": "相手が靴ひもを結ぶころに、あなたはお茶のおかわり中。先に少し走ってきてもらえば、帰ってくる頃が飲み頃です。"
+        }
+      },
+      "truck": {
+        "displayName": "よろずお助け軽トラ",
+        "visualKey": "car-truck",
+        "variations": {
+          "a": {
+            "body": "誰かの「これ、どうやって運ぶ？」に、置き場所まで考えて返事をします。大きなことは言わないのに、気づけば箱は運ばれ、ぐらついていた棚までまっすぐ。\n\nあなたが通ったあとは、物の使い勝手が少しよくなります。"
+          },
+          "b": {
+            "body": "お祭りの準備でいちばん先に覚えられるのは、あなたの名前より「ガムテープ持ってる人」。それで困っている人が見つけてくれるなら、なかなかいい肩書きだと思っています。"
+          },
+          "c": {
+            "body": "椅子をたたむ音がすると、いつの間にか袖をまくっています。大変だったことを笑い話にするのは、荷物を全部置いたあと。帰り際の「ほんと助かったよ」が、何よりちょうどいい燃料です。"
+          }
+        },
+        "mottos": [
+          "積めるよ。手も貸すよ。",
+          "工具箱は、わりと名刺。",
+          "出番はだいたい「ちょっといい？」から。"
+        ],
+        "good": {
+          "typeId": "compact",
+          "reason": "相手が荷物を小さくまとめ、あなたが一回で運ぶ。片付けが早く終わって、帰りに二人でアイスを買えます。"
+        },
+        "bad": {
+          "typeId": "minivan",
+          "reason": "頼まれごとを引き受ける二人がそろうと、最後の一箱がいつまでも現れます。休憩の係も一人決めておくと安心です。"
+        }
+      }
+    },
+    "en": {
+      "sports": {
+        "displayName": "First-Off-the-Line Sports Car",
+        "visualKey": "car-sports",
+        "variations": {
+          "a": {
+            "body": "While everyone else is reading the instructions, you've already had a go. Now the next person has someone to say, “Try this button.”\n\nOccasionally you also supply the first spectacular flop. Even better: nobody's nervous after that."
+          },
+          "b": {
+            "body": "The café has something new as of today. Of course you've ordered it. Three people at the next table decide what to order based on your first bite.\n\nYou make the first step look wonderfully easy."
+          },
+          "c": {
+            "body": "When someone asks for a volunteer, your hand goes up before the question mark. The first attempt can be a little scruffy.\n\nYou know the conversation gets better the moment there's something real to try."
+          }
+        },
+        "mottos": [
+          "One lap first. Then we'll talk.",
+          "My favorite sound is the starting bell.",
+          "“I'd love to try that” is best served today."
+        ],
+        "good": {
+          "typeId": "sedan",
+          "reason": "You get things rolling and the Sedan knows where the finish line is. A promising start actually gets somewhere."
+        },
+        "bad": {
+          "typeId": "camper",
+          "reason": "You're ready to leave just as the Camper's kettle boils. Agree on a departure time and there's room for a cup."
+        }
+      },
+      "suv": {
+        "displayName": "Detour Scout SUV",
+        "visualKey": "car-suv",
+        "variations": {
+          "a": {
+            "body": "Other people follow the big arrow. You're squinting at the little path in the margin. Even a dead end pays for itself if you spot a tree shaped like a teapot on the way."
+          },
+          "b": {
+            "body": "You go out for milk and come home with milk, plus news of the only bean shop in town. Your source? A corner you turned on a whim.\n\nYour errands tend to double as local reporting."
+          },
+          "c": {
+            "body": "The usual route is blocked. While the others stop, you rotate the map. There's a suspicious note of delight in your “What about this way?”\n\nOne extra turn, one more story to take home."
+          }
+        },
+        "mottos": [
+          "The dotted line on the map is calling.",
+          "There's more than one way in.",
+          "“Just round that bend.” Third bend so far."
+        ],
+        "good": {
+          "typeId": "truck",
+          "reason": "You find the trail. The Kei Truck remembers decent shoes and spare laces. That's a good expedition team."
+        },
+        "bad": {
+          "typeId": "compact",
+          "reason": "“Could be a shortcut” sounds a little dodgy to someone keen to get home. Call it an expedition from the start."
+        }
+      },
+      "minivan": {
+        "displayName": "Room-for-One-More Minivan",
+        "visualKey": "car-minivan",
+        "variations": {
+          "a": {
+            "body": "Someone peeks in and asks if the table is full. You've already moved your bag. You remember a favorite snack mentioned in passing, and there's one in the shopping bag with their name on it."
+          },
+          "b": {
+            "body": "You count heads in the group photo and notice the photographer is missing. Off you go to find a flat spot for the camera.\n\nIn your version of “everybody,” the person who took the picture counts too."
+          },
+          "c": {
+            "body": "Two friends from different circles run into you at once. Before the silence settles, you remember they both love the same bakery.\n\nNext time you see them, they're swapping bread tips without any help."
+          }
+        },
+        "mottos": [
+          "Scoot over. We have room.",
+          "Head count, then snack count.",
+          "We leave when the last one's here."
+        ],
+        "good": {
+          "typeId": "camper",
+          "reason": "You gather the people and the Camper puts the kettle on. Complete strangers somehow stay for a second cup."
+        },
+        "bad": {
+          "typeId": "sports",
+          "reason": "You're checking on the last person while the Sports Car is at the starting line. Pick a signal to set off together."
+        }
+      },
+      "compact": {
+        "displayName": "Small-Gap Hatchback",
+        "visualKey": "car-compact",
+        "variations": {
+          "a": {
+            "body": "You turn up with one small bag and look remarkably untroubled. The jacket doubles as rainwear; the souvenir bag folds into a pocket.\n\nBy the end of the day, everyone's “Is that all you brought?” has answered itself."
+          },
+          "b": {
+            "body": "Three half-used vegetables in the fridge? In your head they're already one dish. Everything gets used, one pot needs washing, and somehow you've gained half an evening."
+          },
+          "c": {
+            "body": "Six errands become three stops with a few little circles on your list. The space you've saved stays empty on purpose.\n\nTaking your time over the ice cream flavors was part of the plan."
+          }
+        },
+        "mottos": [
+          "Travel light. That's the whole kit.",
+          "Just enough room for the good stuff.",
+          "Three errands, one neat loop."
+        ],
+        "good": {
+          "typeId": "sedan",
+          "reason": "The Sedan puts things in order; you trim the extra steps. Your shared itinerary actually has breathing room."
+        },
+        "bad": {
+          "typeId": "suv",
+          "reason": "Your tidy route keeps sprouting side trips around the SUV. Ask for one favorite detour and it becomes a bonus."
+        }
+      },
+      "sedan": {
+        "displayName": "Five-Minutes-Early Sedan",
+        "visualKey": "car-sedan",
+        "variations": {
+          "a": {
+            "body": "You arrive early, have a quiet minute outside the ticket gates, then appear perfectly composed at the agreed time.\n\nThat calm has a backstory. Yesterday you ruled out a station with almost exactly the same name."
+          },
+          "b": {
+            "body": "No signal just as the booking email is needed. Your photo roll holds a screenshot from yesterday. You flash it and put it away.\n\nThe rest of the group never even realizes there was a problem."
+          },
+          "c": {
+            "body": "Your careful timing has a delicious reason. Nobody wants to arrive five minutes after the last pudding sells out. Once dessert is secured, you can take the window seat and eat it very, very slowly."
+          }
+        },
+        "mottos": [
+          "Five minutes early buys a lot of calm.",
+          "Check it once. Then relax.",
+          "The ticket home is already in my pocket."
+        ],
+        "good": {
+          "typeId": "sports",
+          "reason": "The Sports Car provides the spark; you work out the landing. An impulsive start turns into an excellent day trip."
+        },
+        "bad": {
+          "typeId": "convertible",
+          "reason": "A minute-by-minute plan can pinch when the Convertible wants to stay for the last chorus. Leave a song-sized gap."
+        }
+      },
+      "convertible": {
+        "displayName": "Top-Down Convertible",
+        "visualKey": "car-convertible",
+        "variations": {
+          "a": {
+            "body": "The sea comes into view exactly as the chorus hits. Trip made. You remember how a day felt as clearly as what you did.\n\nThere's a good chance your laugh is on everyone else's video."
+          },
+          "b": {
+            "body": "There's an awkward silence until you spot a cloud shaped like a dumpling. One friend snorts. That's all it takes.\n\nYou seem to know exactly which window to open when a room gets stuffy."
+          },
+          "c": {
+            "body": "Back home, the finest photo isn't the famous landmark. It's your friend's hat turning inside out.\n\nYour favorite moments tend to live just outside the edges of the itinerary."
+          }
+        },
+        "mottos": [
+          "Blue sky. New plan.",
+          "This view needs this song.",
+          "There's a seat for the breeze."
+        ],
+        "good": {
+          "typeId": "suv",
+          "reason": "The SUV finds an unfamiliar road. You give it a theme tune. The places you got lost together are the ones you remember."
+        },
+        "bad": {
+          "typeId": "sedan",
+          "reason": "One more minute of sunset meets ten minutes until the booking. A window seat on the way back makes room for both."
+        }
+      },
+      "camper": {
+        "displayName": "Kettle-On Camper RV",
+        "visualKey": "car-camper",
+        "variations": {
+          "a": {
+            "body": "Before taking in the view, you adjust the chair by a few degrees. Room for a cup and a little afternoon breeze can turn a corner of a car park into the best seat in town.\n\nThere's a reason your guests' “just five minutes” becomes an hour."
+          },
+          "b": {
+            "body": "Out of your travel bag comes a mug no hotel would supply: your own. That familiar first cup makes even an unfamiliar morning feel right.\n\nYou have a knack for packing a little bit of home."
+          },
+          "c": {
+            "body": "You pass a little tea to a friend already headed for the next sight. “Oh, you can hear the river here.” Down comes the backpack.\n\nYour break just added a stop worth remembering."
+          }
+        },
+        "mottos": [
+          "This looks like today's living room.",
+          "Good views deserve a second cup.",
+          "We'll pack up after tea."
+        ],
+        "good": {
+          "typeId": "minivan",
+          "reason": "Set out a cup for each person the Minivan brings. Pretty soon, your corner is the official meeting place."
+        },
+        "bad": {
+          "typeId": "sports",
+          "reason": "You're pouring a refill as the Sports Car laces up. Let them go for a little spin; the tea will be perfect when they're back."
+        }
+      },
+      "truck": {
+        "displayName": "Can-Do Kei Truck",
+        "visualKey": "car-truck",
+        "variations": {
+          "a": {
+            "body": "Someone asks how to move a box. Your answer includes where to set it down. No grand speech, but the box gets moved and the wobbly shelf beside it gets leveled too.\n\nThings work a little better wherever you've been."
+          },
+          "b": {
+            "body": "At the festival setup, people learn “the one with the tape” before they learn your name. You rather like the title. It makes you easy to find when a cardboard castle starts falling apart."
+          },
+          "c": {
+            "body": "Folding chairs start to clatter and your sleeves are already rolled up. The stories about how heavy it all was can wait until the last box is down.\n\nA quiet “That really helped” is precisely your kind of fuel."
+          }
+        },
+        "mottos": [
+          "I can carry that. And lend a hand.",
+          "My toolbox does the introductions.",
+          "My cue is usually “Got a second?”"
+        ],
+        "good": {
+          "typeId": "compact",
+          "reason": "The Hatchback packs it small. You carry it in one go. That's enough time saved for ice cream on the way home."
+        },
+        "bad": {
+          "typeId": "minivan",
+          "reason": "Two people saying yes to favors can produce an endless last box. Put one of you in charge of calling a break."
+        }
+      }
+    }
+  },
+  "home": {
+    "id": "car",
+    "icon": {
+      "emoji": "🚗",
+      "label": {
+        "ja": "車",
+        "en": "Car"
+      }
+    },
+    "cardTitle": {
+      "ja": {
+        "line1": "車",
+        "line2": "タイプ診断"
+      },
+      "en": {
+        "line1": "Car",
+        "line2": "Type"
+      }
+    },
+    "description": {
+      "ja": "いちばんに動くスポーツカー？ それとも、どこでもお茶を沸かすキャンピングカー？",
+      "en": "First off the line, or first to put the kettle on? Find your four-wheeled alter ego."
+    },
+    "accessibleLabel": {
+      "ja": "車タイプ診断を始める",
+      "en": "Start the Car Type quiz"
+    }
+  }
+}

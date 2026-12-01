@@ -1,3 +1,7 @@
+import { CAR_QUIZ_ID } from "@/data/quizzes/car/definition";
+import { carQuizJa } from "@/data/quizzes/car/ja";
+import { carQuizEn } from "@/data/quizzes/car/en";
+import { getCarResultContent } from "@/data/quizzes/car/results";
 import { DOG_QUIZ_ID } from "@/data/quizzes/dog/definition";
 import { dogQuizJa } from "@/data/quizzes/dog/ja";
 import { dogQuizEn } from "@/data/quizzes/dog/en";
@@ -59,6 +63,7 @@ const QUIZZES: Record<string, Partial<Record<Locale, Quiz>>> = {
   [STATIONERY_QUIZ_ID]: { ja: stationeryQuizJa, en: stationeryQuizEn },
   [HOUSE_CAT_QUIZ_ID]: { ja: houseCatQuizJa, en: houseCatQuizEn },
   [DOG_QUIZ_ID]: { ja: dogQuizJa, en: dogQuizEn },
+  [CAR_QUIZ_ID]: { ja: carQuizJa, en: carQuizEn },
 };
 
 const RESULT_CONTENT: Record<
@@ -80,6 +85,7 @@ const RESULT_CONTENT: Record<
   [STATIONERY_QUIZ_ID]: { ja: getStationeryResultContent("ja"), en: getStationeryResultContent("en") },
   [HOUSE_CAT_QUIZ_ID]: { ja: getHouseCatResultContent("ja"), en: getHouseCatResultContent("en") },
   [DOG_QUIZ_ID]: { ja: getDogResultContent("ja"), en: getDogResultContent("en") },
+  [CAR_QUIZ_ID]: { ja: getCarResultContent("ja"), en: getCarResultContent("en") },
 };
 
 export function getQuiz(quizId: string, locale: Locale): Quiz | undefined {
