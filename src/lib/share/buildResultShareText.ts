@@ -5,7 +5,7 @@ export function buildCampGearResultShareText(
   displayName: string,
 ): string {
   if (locale === "ja") {
-    return `私のパピプは「${displayName}タイプ」でした！🍿\nあなたもパピプってみる？`;
+    return `私のパピプは「${displayName}タイプ」でした！🍿\nあなたもパヒプる？`;
   }
 
   return `My Papipu is the ${displayName} type! 🍿\nWhat's your Papipu?`;

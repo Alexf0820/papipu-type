@@ -2,7 +2,7 @@ import { createSushiQuiz, type SushiText } from "./definition";
 
 /** Display text only — judgement data lives in SUSHI_SCORING. */
 const SUSHI_TEXT_JA: SushiText = {
-  title: "お寿司タイプ診断",
+  title: "お寿司タイプ",
   questions: {
     q01: { text: "初対面の人が多い場所。あなたは？", choices: { a: "まず様子を見る。必要なら自然に話す", b: "気になる人が一人いれば十分", c: "話しかけられるとけっこううれしい", d: "近くの人に話しかけてみる" } },
     q02: { text: "友達が新しい友達を連れてきた。", choices: { a: "どんな人なのかちょっと気になる", b: "隣の席をあけて「何飲む？」。これでもうテーブルの仲間", c: "みんなが話しやすいように話題を振る", d: "無理に仲良くならなくても、そのうちでいい" } },

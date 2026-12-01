@@ -3,7 +3,7 @@
   "quiz": {
     "id": "stationery",
     "title": {
-      "ja": "文房具タイプ診断",
+      "ja": "文房具タイプ",
       "en": "Stationery Type"
     },
     "resultTypeIds": [

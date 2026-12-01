@@ -288,7 +288,7 @@ This scaffold intentionally contains no authored quiz content. Replace every pla
 2. Run \`npm run import-quiz-content -- ${quizId}\`. It validates all input before replacing \`definition.ts\`, \`ja.ts\`, \`en.ts\`, and both result files.
 3. Keep each visual key as \`${quizId}-<result-type>\`; after image handoff, manually add the VisualKey union, Body, visual registry entry, and faceTransform.
 4. Manually register both locales and both result-content maps in \`src/lib/type-engine/registry.ts\`.
-5. Manually add the approved home-card title, description, accessible labels, and icon in \`src/lib/home/content.ts\`.
+5. Manually add the theme name, description, genre, and artwork path in \`src/lib/home/content.ts\`.
 6. Run \`npm run validate-quiz -- ${quizId}\` and \`npm run verify-quiz -- ${quizId}\` before production review.
 `;
 }

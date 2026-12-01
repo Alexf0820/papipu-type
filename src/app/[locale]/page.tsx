@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { AdSlot } from "@/components/AdSlot";
 import { HomeHero } from "@/components/home/HomeHero";
 import { HomePageDecorations } from "@/components/home/HomePageDecorations";
+import { HomeShareAction } from "@/components/home/HomeShareAction";
 import { QuizListing } from "@/components/home/QuizListing";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -13,8 +14,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   if (!isValidLocale(locale)) notFound();
   return locale === "ja"
-    ? pageMetadata(locale, "", "パピプタイプ｜身近なモノで遊ぶ性格診断", "キャンプ道具、お寿司、ピザ。8つの質問に答えると、身近なモノにたとえたあなたのタイプが見つかります。")
-    : pageMetadata(locale, "", "Papipu Type | Playful personality quizzes", "Are you a lantern, a scoop of ice cream, or a slice of pizza? Pick a quiz and answer eight questions to find your everyday alter ego.");
+    ? pageMetadata(locale, "", "パピプタイプ｜身近なモノでパヒプる", "キャンプ道具、お寿司、ピザ。8つの質問に答えると、身近なモノにたとえたあなたのタイプが見つかります。")
+    : pageMetadata(locale, "", "Papipu Type | Find your type", "Are you a lantern, a scoop of ice cream, or a slice of pizza? Pick a theme and answer eight questions to find your everyday alter ego.");
 }
 
 export default async function LocaleHomePage({
@@ -34,6 +35,9 @@ export default async function LocaleHomePage({
         <main className="relative z-10 space-y-8 sm:space-y-10">
           <HomeHero locale={locale} />
           <QuizListing locale={locale} />
+          <div className="flex justify-center">
+            <HomeShareAction locale={locale} />
+          </div>
           <div className="mt-2 sm:mt-4">
             <AdSlot placement="home" locale={locale} />
           </div>

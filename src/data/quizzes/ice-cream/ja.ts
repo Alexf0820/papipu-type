@@ -1,7 +1,7 @@
 import { createIceCreamQuiz, type IceCreamText } from "./definition";
 
 const ICE_CREAM_TEXT_JA: IceCreamText = {
-  "title": "アイスクリームタイプ診断",
+  "title": "アイスクリームタイプ",
   "questions": {
     "q01": {
       "text": "初対面の人が多い場所では？",

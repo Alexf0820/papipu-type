@@ -1,7 +1,7 @@
 import { createStationeryQuiz, type StationeryText } from "./definition";
 
 const STATIONERY_TEXT_JA: StationeryText = {
-  "title": "文房具タイプ診断",
+  "title": "文房具タイプ",
   "questions": {
     "q01": {
       "text": "待ち合わせ場所が「大きい時計の下」。時計が三つある。どうする？",
