@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "dog",
+    "title": {
+      "ja": "もしもあなたが犬だったら、何犬？",
+      "en": "If You Were a Dog, Which Breed Would You Be?"
+    },
+    "resultTypeIds": [
+      "shiba",
+      "golden",
+      "chihuahua",
+      "beagle",
+      "collie",
+      "papillon",
+      "shihtzu",
+      "dachshund"
+    ],
+    "traitIds": [
+      "independence",
+      "warmth",
+      "watchfulness",
+      "curiosity",
+      "organization",
+      "showmanship",
+      "ease",
+      "persistence"
+    ],
+    "typeTraitMap": {
+      "shiba": "independence",
+      "golden": "warmth",
+      "chihuahua": "watchfulness",
+      "beagle": "curiosity",
+      "collie": "organization",
+      "papillon": "showmanship",
+      "shihtzu": "ease",
+      "dachshund": "persistence"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "b": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "c": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "d": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          }
+        },
+        "ja": {
+          "text": "休日の朝、玄関を出て最初の角。どっちへ歩く？",
+          "choices": {
+            "a": "お気に入りのパン屋を目指す。今日はそこって決めてた",
+            "b": "向こうから来た友だちと、そのまま一緒に歩く",
+            "c": "角の日陰で、人の少ない道を見きわめる",
+            "d": "どこかからいい匂い。出どころを探す"
+          }
+        },
+        "en": {
+          "text": "It's a day off. You step outside and reach the first corner. Which way?",
+          "choices": {
+            "a": "Straight to my favorite bakery. I've had it in mind all morning",
+            "b": "Whichever way my friend is going. I just spotted them",
+            "c": "Pause in the shade and see which street is quieter",
+            "d": "Something smells amazing. Follow my nose"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "b": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "c": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "d": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          }
+        },
+        "ja": {
+          "text": "あと10分でみんなで出発。あなたは何してる？",
+          "choices": {
+            "a": "人数を数えながら足りない傘を出す",
+            "b": "鏡の前で帽子を斜めにして、反応を待つ",
+            "c": "靴を履いたまま玄関でひと休み",
+            "d": "かばんの底で引っかかったファスナーと格闘中"
+          }
+        },
+        "en": {
+          "text": "Ten minutes until everyone leaves. What are you doing?",
+          "choices": {
+            "a": "Counting heads and finding the missing umbrella",
+            "b": "Tilting my hat in the mirror until somebody spots it",
+            "c": "Shoes on, sitting by the door. Ten minutes is a whole break",
+            "d": "Working a stuck zipper loose, one tooth at a time"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "b": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "c": {
+            "mainType": "papillon",
+            "secondaryType": "beagle"
+          },
+          "d": {
+            "mainType": "golden",
+            "secondaryType": "dachshund"
+          }
+        },
+        "ja": {
+          "text": "朝ごはん、トーストが焼けるまでの3分間。",
+          "choices": {
+            "a": "湯気の向こうでぼんやりする",
+            "b": "いつもの焼き色になるまで見届ける",
+            "c": "お皿の果物で顔を作る",
+            "d": "もう一人分のマグも温めておく"
+          }
+        },
+        "en": {
+          "text": "You've got three minutes until the toast pops.",
+          "choices": {
+            "a": "Watch the steam curl up from my cup",
+            "b": "Stay by the dial. There's one shade of toast I like",
+            "c": "Make a face out of the fruit on my plate",
+            "d": "Warm a second mug for whoever's up next"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "beagle",
+            "secondaryType": "shiba"
+          },
+          "b": {
+            "mainType": "dachshund",
+            "secondaryType": "papillon"
+          },
+          "c": {
+            "mainType": "collie",
+            "secondaryType": "golden"
+          },
+          "d": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          }
+        },
+        "ja": {
+          "text": "旅先で半日だけ自由時間。まず何をする？",
+          "choices": {
+            "a": "チラシで見つけた、名前も知らない料理を食べに行く",
+            "b": "昨日途中で諦めた街歩きパズルを再開する",
+            "c": "寄りたい場所を地図に書き込んで道順を決める",
+            "d": "カフェの窓際に座って、外の様子を眺める"
+          }
+        },
+        "en": {
+          "text": "Half a day to yourself on a trip. What do you do first?",
+          "choices": {
+            "a": "Go looking for a dish I can't even name from a local flyer",
+            "b": "Pick up the walking puzzle I didn't finish yesterday",
+            "c": "Mark the places I'd like to see and plot a route",
+            "d": "Settle into a café window seat and watch the street"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "b": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "c": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "d": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          }
+        },
+        "ja": {
+          "text": "友だちの集まり。ひと席だけ空いている。",
+          "choices": {
+            "a": "まだ立ってる人に「ここ空いてるよ！」",
+            "b": "隣の会話を少し聞いてからそっと座る",
+            "c": "テーブルの不思議な箱について聞く",
+            "d": "椅子をずらして、全員が話せる輪にする"
+          }
+        },
+        "en": {
+          "text": "There's one empty chair at a get-together. What do you do?",
+          "choices": {
+            "a": "Wave over the person who's still standing",
+            "b": "Listen for a moment before slipping into the seat",
+            "c": "Ask what's in the odd little box on the table",
+            "d": "Shift the chairs so everyone can see each other"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "b": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "c": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "d": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          }
+        },
+        "ja": {
+          "text": "集合写真、シャッターまであと3秒！",
+          "choices": {
+            "a": "最後列でこっそり名物ポーズ",
+            "b": "隣の人につられて自然ににっこり",
+            "c": "傾いた三脚の脚を最後まで支える",
+            "d": "みんなが変顔でも、いつもの真顔で写る"
+          }
+        },
+        "en": {
+          "text": "Group photo. Three seconds till the shutter!",
+          "choices": {
+            "a": "Strike my signature pose from the back row",
+            "b": "Let the person next to me make me smile",
+            "c": "Hold the wobbly tripod leg steady till it clicks",
+            "d": "Keep my usual straight face in a sea of silly ones"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "b": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "c": {
+            "mainType": "shihtzu",
+            "secondaryType": "collie"
+          },
+          "d": {
+            "mainType": "chihuahua",
+            "secondaryType": "shiba"
+          }
+        },
+        "ja": {
+          "text": "友だちが「話を聞いて」とお茶に誘ってきた。",
+          "choices": {
+            "a": "前に聞いた話の続きから、じっくり聞く",
+            "b": "まず顔を見て「会えてよかった」",
+            "c": "お茶をもう一杯頼んで、急がず待つ",
+            "d": "声の調子を聞きながら、話し出すのを待つ"
+          }
+        },
+        "en": {
+          "text": "A friend asks you out for tea because they need to talk.",
+          "choices": {
+            "a": "Pick up where we left off last time and give it time",
+            "b": "Tell them how glad I am to see them",
+            "c": "Order another pot so there's no reason to rush",
+            "d": "Listen to their tone and let them find the first words"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "collie",
+            "secondaryType": "golden"
+          },
+          "b": {
+            "mainType": "shiba",
+            "secondaryType": "shihtzu"
+          },
+          "c": {
+            "mainType": "papillon",
+            "secondaryType": "chihuahua"
+          },
+          "d": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          }
+        },
+        "ja": {
+          "text": "初対面が多いピクニック。最初の一手は？",
+          "choices": {
+            "a": "お皿とコップを配って席を整える",
+            "b": "好きなおかずを一品、迷いなく取る",
+            "c": "タコさんウインナーを一匹、指人形にする",
+            "d": "見慣れないサンドイッチの中身を当てる"
+          }
+        },
+        "en": {
+          "text": "It's a picnic with lots of new faces. What's your opening move?",
+          "choices": {
+            "a": "Pass out plates and cups and make room",
+            "b": "Head straight for the one dish I came for",
+            "c": "Give a sausage octopus a tiny speaking part",
+            "d": "Try to guess what's in the unfamiliar sandwich"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "b": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "c": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "d": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          }
+        },
+        "ja": {
+          "text": "楽しみにしていたお店、まさかの臨時休業。",
+          "choices": {
+            "a": "少し下がって張り紙を最後まで読む",
+            "b": "角の先に見えた小さな看板を追う",
+            "c": "近い順に候補を三つ並べる",
+            "d": "閉じた扉の前で記念のがっかり顔を撮る"
+          }
+        },
+        "en": {
+          "text": "The shop you came for is unexpectedly closed.",
+          "choices": {
+            "a": "Step back and read the whole note on the door",
+            "b": "Investigate that little sign around the corner",
+            "c": "Line up three backup spots by walking distance",
+            "d": "Take our finest disappointed-face photo by the door"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "b": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "c": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "d": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          }
+        },
+        "ja": {
+          "text": "午後の予定がぽっかり空いた。",
+          "choices": {
+            "a": "日なたに椅子を出して足を伸ばす",
+            "b": "ずっと直しかけだった引き出しに再挑戦",
+            "c": "誰にも合わせず、観たかった映画の時間を取る",
+            "d": "「今ひま？」と、一番に浮かんだ人に連絡"
+          }
+        },
+        "en": {
+          "text": "Your afternoon just opened up.",
+          "choices": {
+            "a": "Pull a chair into the sun and stretch out",
+            "b": "Have another crack at the drawer that keeps sticking",
+            "c": "Claim that time for the movie I've been wanting to see",
+            "d": "Text the first person who comes to mind"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "b": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "c": {
+            "mainType": "dachshund",
+            "secondaryType": "papillon"
+          },
+          "d": {
+            "mainType": "beagle",
+            "secondaryType": "golden"
+          }
+        },
+        "ja": {
+          "text": "近道と遠回り、地図アプリの意見が割れた。",
+          "choices": {
+            "a": "いつもの曲がり角には信頼がある",
+            "b": "人通りと明るさを見比べる",
+            "c": "途中までたどった道を最後まで確かめる",
+            "d": "初めて見る通りの名前にひかれる"
+          }
+        },
+        "en": {
+          "text": "Two map apps disagree about the way home.",
+          "choices": {
+            "a": "My usual turning has earned my loyalty",
+            "b": "Compare the light and foot traffic on both routes",
+            "c": "Finish tracing the route I already started checking",
+            "d": "Pick the street whose name makes me curious"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "papillon",
+            "secondaryType": "chihuahua"
+          },
+          "b": {
+            "mainType": "golden",
+            "secondaryType": "dachshund"
+          },
+          "c": {
+            "mainType": "shihtzu",
+            "secondaryType": "beagle"
+          },
+          "d": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          }
+        },
+        "ja": {
+          "text": "外で遊ぶつもりが雨。家で何を始める？",
+          "choices": {
+            "a": "タオルをマントにして即席の舞台",
+            "b": "みんなに飲み物を聞いて、台所へ",
+            "c": "雨音のいちばんよく聞こえる席に落ち着く",
+            "d": "遊べるゲームを人数別に並べてみる"
+          }
+        },
+        "en": {
+          "text": "Rain canceled the outdoor plan. What happens indoors?",
+          "choices": {
+            "a": "A towel cape and a one-minute show",
+            "b": "Take drink orders and head for the kitchen",
+            "c": "Settle where I can hear the rain best",
+            "d": "Sort the games by how many people can play"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "b": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "c": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "d": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          }
+        },
+        "ja": {
+          "text": "公園の広場に着いた。自由に遊べるなら？",
+          "choices": {
+            "a": "落ち葉の下のカサカサ音を追う",
+            "b": "コーンを並べてミニコースを作る",
+            "c": "きれいにターンして、見てた人を振り返る",
+            "d": "木陰を陣取ってみんなの声を聞く"
+          }
+        },
+        "en": {
+          "text": "You've got a whole park lawn to play on. What's first?",
+          "choices": {
+            "a": "Track down the rustle under the leaves",
+            "b": "Make a small obstacle course with cones",
+            "c": "Nail a spin and check who saw it",
+            "d": "Claim a patch of shade within earshot of the fun"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "b": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "c": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "d": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          }
+        },
+        "ja": {
+          "text": "友だちに新しいボードゲームを教わった。",
+          "choices": {
+            "a": "さっき失敗した手をもう一度試す",
+            "b": "気に入った色のコマを毎回選ぶ",
+            "c": "初心者同士でチームを組もうと声をかける",
+            "d": "一回だけ観戦して、流れをつかむ"
+          }
+        },
+        "en": {
+          "text": "A friend teaches you a new board game.",
+          "choices": {
+            "a": "Try the move I couldn't pull off last round",
+            "b": "Stick with my favorite color piece every time",
+            "c": "Invite the other beginner to team up",
+            "d": "Watch one round to get the rhythm"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "b": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "c": {
+            "mainType": "shiba",
+            "secondaryType": "shihtzu"
+          },
+          "d": {
+            "mainType": "collie",
+            "secondaryType": "chihuahua"
+          }
+        },
+        "ja": {
+          "text": "バザーで自由にお店を出せる。何をする？",
+          "choices": {
+            "a": "顔を覚えて二回目に名前で呼ぶジュース屋",
+            "b": "箱を開けるまで中身が謎の雑貨屋",
+            "c": "好きな味だけに絞ったおにぎり屋",
+            "d": "行列をきれいにさばく輪投げ屋"
+          }
+        },
+        "en": {
+          "text": "You can run any stall at the neighborhood fair. What's yours?",
+          "choices": {
+            "a": "A juice stand where I remember returning customers",
+            "b": "A surprise shop where even the boxes are clues",
+            "c": "A rice ball stand serving just my favorite filling",
+            "d": "A ring toss where the line moves like clockwork"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "shihtzu",
+            "secondaryType": "beagle"
+          },
+          "b": {
+            "mainType": "chihuahua",
+            "secondaryType": "shiba"
+          },
+          "c": {
+            "mainType": "dachshund",
+            "secondaryType": "collie"
+          },
+          "d": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          }
+        },
+        "ja": {
+          "text": "好きな曲が流れてきた。体が先にどう動く？",
+          "choices": {
+            "a": "クッションに沈んだまま、つま先だけ拍子を取る",
+            "b": "周りの音を聞きながら小さく口ずさむ",
+            "c": "昨日できなかった指のリズムを繰り返す",
+            "d": "サビの決めポーズが勝手に出る"
+          }
+        },
+        "en": {
+          "text": "Your favorite song comes on. What moves first?",
+          "choices": {
+            "a": "Just my toes, keeping time from the cushions",
+            "b": "Hum quietly enough to hear everyone else",
+            "c": "Practice that finger rhythm I missed yesterday",
+            "d": "The chorus hits and my pose happens by itself"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "b": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "c": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "d": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          }
+        },
+        "ja": {
+          "text": "テーブルの上でジュースが倒れた！",
+          "choices": {
+            "a": "「コップ起こす係と布巾係！」と手を分ける",
+            "b": "大げさに紙ナプキンを広げ、場を和ませる",
+            "c": "「乾くまでこっちでお茶しよ」と席を空ける",
+            "d": "テーブルの溝に残った一滴まで拭く"
+          }
+        },
+        "en": {
+          "text": "A glass of juice tips over at the table!",
+          "choices": {
+            "a": "Assign one person the glass and one the towels",
+            "b": "Unfurl a napkin with a flourish to break the tension",
+            "c": "Offer a dry spot to sit while things dry off",
+            "d": "Chase the last drop out of the groove in the table"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "b": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "c": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "d": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          }
+        },
+        "ja": {
+          "text": "玄関チャイム。届く予定の荷物はない。",
+          "choices": {
+            "a": "やりかけの一行を書き終えてから立つ",
+            "b": "画面に知ってる顔を見つけて手を振る",
+            "c": "音を止めて、まずモニターをのぞく",
+            "d": "どこの制服だろう、と帽子のマークを見る"
+          }
+        },
+        "en": {
+          "text": "The doorbell rings, but you're not expecting a package.",
+          "choices": {
+            "a": "Finish the line I'm writing before I get up",
+            "b": "Spot a familiar face on the screen and wave",
+            "c": "Turn down the sound and check the door camera",
+            "d": "Try to place the tiny logo on the visitor's cap"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "b": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "c": {
+            "mainType": "golden",
+            "secondaryType": "dachshund"
+          },
+          "d": {
+            "mainType": "papillon",
+            "secondaryType": "beagle"
+          }
+        },
+        "ja": {
+          "text": "集合場所に、なぜか誰もいない。",
+          "choices": {
+            "a": "少し離れて、似た入口がないか見渡す",
+            "b": "時刻とピンを確認してグループに送る",
+            "c": "いちばん迷いそうな友だちに電話する",
+            "d": "銅像と同じポーズの写真で居場所を知らせる"
+          }
+        },
+        "en": {
+          "text": "You're at the meeting point. Where is everybody?",
+          "choices": {
+            "a": "Step back and scan for a second entrance",
+            "b": "Check the time and send everyone the map pin",
+            "c": "Call the friend most likely to have got lost",
+            "d": "Send a photo of me doing the statue's pose"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "dachshund",
+            "secondaryType": "collie"
+          },
+          "b": {
+            "mainType": "beagle",
+            "secondaryType": "golden"
+          },
+          "c": {
+            "mainType": "shiba",
+            "secondaryType": "papillon"
+          },
+          "d": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          }
+        },
+        "ja": {
+          "text": "洗濯から帰ってきた靴下が片方だけ。",
+          "choices": {
+            "a": "かごの裏まで、見つかるまで探す",
+            "b": "どの服にくっついたのか推理する",
+            "c": "相棒が戻るまで、定位置で待機させる",
+            "d": "今日は左右違ってもいいやと履いてみる"
+          }
+        },
+        "en": {
+          "text": "Only one sock made it back from the laundry.",
+          "choices": {
+            "a": "Keep looking, including behind the basket",
+            "b": "Work out which garment might have carried it off",
+            "c": "Leave it in its usual spot till its partner returns",
+            "d": "Wear odd socks today. They both feel fine"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "b": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "c": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "d": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          }
+        },
+        "ja": {
+          "text": "誰かが手伝ってくれたときのお礼は？",
+          "choices": {
+            "a": "その人だけに通じる変な敬礼",
+            "b": "いい席を譲って、お茶をもう一杯",
+            "c": "困っていた修理を今度こそ仕上げて返す",
+            "d": "自分が本当に好きなものをひとつ贈る"
+          }
+        },
+        "en": {
+          "text": "How do you thank someone who helped you?",
+          "choices": {
+            "a": "Our very own ridiculous salute",
+            "b": "Give them the good seat and a fresh cup of tea",
+            "c": "Finish the repair they've been stuck on",
+            "d": "Give them one thing I genuinely love"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "b": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "c": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "d": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          }
+        },
+        "ja": {
+          "text": "友だちが引っ越してきた。得意な手伝いは？",
+          "choices": {
+            "a": "空の冷蔵庫に差し入れを持っていく",
+            "b": "何を触っていいか先に確かめる",
+            "c": "近所で一番おいしそうな店を探検する",
+            "d": "段ボールを部屋ごとに振り分ける"
+          }
+        },
+        "en": {
+          "text": "A friend has just moved. Which job suits you?",
+          "choices": {
+            "a": "Bring something good for the empty fridge",
+            "b": "Check what they're happy for me to unpack",
+            "c": "Scout the neighborhood for a promising place to eat",
+            "d": "Get every box into the right room"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "b": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "c": {
+            "mainType": "chihuahua",
+            "secondaryType": "shiba"
+          },
+          "d": {
+            "mainType": "shihtzu",
+            "secondaryType": "collie"
+          }
+        },
+        "ja": {
+          "text": "小さい子に「何して遊ぶ？」と聞かれた。",
+          "choices": {
+            "a": "虫眼鏡を持って小さな探検に出る",
+            "b": "ぬいぐるみ二匹に声を当ててみる",
+            "c": "好きなおもちゃを選ぶまで隣で見てる",
+            "d": "床に寝そべって雲の形を言い合う"
+          }
+        },
+        "en": {
+          "text": "A kid asks what the two of you should play.",
+          "choices": {
+            "a": "Take a magnifying glass on a tiny expedition",
+            "b": "Give two stuffed animals very different voices",
+            "c": "Sit beside them while they choose their favorite toy",
+            "d": "Lie down together and name shapes in the clouds"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "shiba",
+            "secondaryType": "papillon"
+          },
+          "b": {
+            "mainType": "collie",
+            "secondaryType": "chihuahua"
+          },
+          "c": {
+            "mainType": "golden",
+            "secondaryType": "shihtzu"
+          },
+          "d": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          }
+        },
+        "ja": {
+          "text": "片付けで担当を一つ選ぶなら？",
+          "choices": {
+            "a": "自分の道具を、使いやすい定位置に戻す",
+            "b": "全員が通れるよう先に通路を空ける",
+            "c": "帰る人に忘れ物を届けながら見送る",
+            "d": "机の下に転がった最後の一個を救出する"
+          }
+        },
+        "en": {
+          "text": "Pick a job for cleanup.",
+          "choices": {
+            "a": "Put my tools back exactly where my hand expects them",
+            "b": "Clear a path for everyone carrying things",
+            "c": "Walk people out and bring them anything they forgot",
+            "d": "Retrieve the last runaway piece from under the table"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "b": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "c": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "d": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          }
+        },
+        "ja": {
+          "text": "久しぶりに家でゆっくり。ソファに座ったら？",
+          "choices": {
+            "a": "いちばん体に合うくぼみに収まる",
+            "b": "座った瞬間、外れかけのボタンが気になって縫う",
+            "c": "誰に何を言われてもいつもの席を守る",
+            "d": "隣をぽんぽんして「ここ空いてるよ」"
+          }
+        },
+        "en": {
+          "text": "A rare quiet day at home. You sit down on the sofa and…",
+          "choices": {
+            "a": "Sink into the dip that fits me perfectly",
+            "b": "Notice a loose button and finally sew it back on",
+            "c": "Keep my usual spot, even if someone tries to trade",
+            "d": "Pat the cushion next to me to invite someone over"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          },
+          "b": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "c": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "d": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          }
+        },
+        "ja": {
+          "text": "カフェで飲み物を待つ間、目はどこへ？",
+          "choices": {
+            "a": "鏡越しに見える入口と店内の様子",
+            "b": "厨房の奥にある謎の形の道具",
+            "c": "注文がどんな順番で出来ていくか",
+            "d": "スプーンに映った自分の変な顔"
+          }
+        },
+        "en": {
+          "text": "While you wait for your drink, what catches your eye?",
+          "choices": {
+            "a": "The reflection in the mirror that shows the whole room",
+            "b": "An odd-shaped gadget behind the counter",
+            "c": "The order in which the drinks come together",
+            "d": "My hilariously stretched face in a spoon"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "b": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          },
+          "c": {
+            "mainType": "beagle",
+            "secondaryType": "golden"
+          },
+          "d": {
+            "mainType": "dachshund",
+            "secondaryType": "papillon"
+          }
+        },
+        "ja": {
+          "text": "午後、音楽を聴くならどんな楽しみ方？",
+          "choices": {
+            "a": "散歩時間ぴったりの曲順を組む",
+            "b": "窓辺で一枚、最後まで流しておく",
+            "c": "聞いたことのない楽器の音をたどる",
+            "d": "弾けなかった四小節をゆっくり練習"
+          }
+        },
+        "en": {
+          "text": "How would you spend an afternoon with music?",
+          "choices": {
+            "a": "Build a playlist exactly as long as my walk",
+            "b": "Play a whole album by the window",
+            "c": "Follow a sound until I learn which instrument made it",
+            "d": "Work slowly through the four bars I keep missing"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "golden",
+            "secondaryType": "shihtzu"
+          },
+          "b": {
+            "mainType": "papillon",
+            "secondaryType": "beagle"
+          },
+          "c": {
+            "mainType": "chihuahua",
+            "secondaryType": "dachshund"
+          },
+          "d": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          }
+        },
+        "ja": {
+          "text": "気に入った喫茶店。次はどんなふうに来たい？",
+          "choices": {
+            "a": "連れてきたい人の顔がもう浮かんでる",
+            "b": "あの窓席で、いい写真を一枚撮りたい",
+            "c": "空いている時間を選んでまた本を読みたい",
+            "d": "同じ席で同じものを頼みたい"
+          }
+        },
+        "en": {
+          "text": "You've found a café you like. What brings you back?",
+          "choices": {
+            "a": "I already know who I want to bring",
+            "b": "That window seat has a perfect portrait waiting to happen",
+            "c": "I'd come back at a quiet hour with my book",
+            "d": "Same table, same order, please"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "b": {
+            "mainType": "shiba",
+            "secondaryType": "collie"
+          },
+          "c": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          },
+          "d": {
+            "mainType": "chihuahua",
+            "secondaryType": "shihtzu"
+          }
+        },
+        "ja": {
+          "text": "帰り支度中、あと一分だけ使えるなら？",
+          "choices": {
+            "a": "結び目がほどけそうなひもを結び直す",
+            "b": "お気に入りの景色をもう一度だけ見る",
+            "c": "今日話せてよかった人にひと言伝えに行く",
+            "d": "一歩引いて、席に物が残っていないか見る"
+          }
+        },
+        "en": {
+          "text": "You're about to leave and have one minute to spare.",
+          "choices": {
+            "a": "Redo the knot that's been slipping all day",
+            "b": "Take one last look at my favorite view",
+            "c": "Find someone and tell them I loved catching up",
+            "d": "Stand back and give my seat a final scan"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "beagle",
+            "secondaryType": "dachshund"
+          },
+          "b": {
+            "mainType": "collie",
+            "secondaryType": "shiba"
+          },
+          "c": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "d": {
+            "mainType": "shihtzu",
+            "secondaryType": "chihuahua"
+          }
+        },
+        "ja": {
+          "text": "一日の写真を一枚だけ残すなら？",
+          "choices": {
+            "a": "道端で初めて見つけた妙な形の実",
+            "b": "みんながちゃんと一枚に収まった集合写真",
+            "c": "ジャンプの頂点が撮れた奇跡の一枚",
+            "d": "日なたでうとうとしてる何でもない午後"
+          }
+        },
+        "en": {
+          "text": "Which single photo would you keep from today?",
+          "choices": {
+            "a": "The strangest seed pod I've ever come across",
+            "b": "The group shot with absolutely everyone in it",
+            "c": "That one shot where I actually caught the jump",
+            "d": "An ordinary afternoon nap in a patch of sun"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "papillon",
+            "secondaryType": "golden"
+          },
+          "b": {
+            "mainType": "dachshund",
+            "secondaryType": "beagle"
+          },
+          "c": {
+            "mainType": "collie",
+            "secondaryType": "chihuahua"
+          },
+          "d": {
+            "mainType": "shiba",
+            "secondaryType": "shihtzu"
+          }
+        },
+        "ja": {
+          "text": "明日の自分に小さな置き土産。何にする？",
+          "choices": {
+            "a": "開けたら吹き出す自分あての落書き",
+            "b": "途中の工作を、あと一手で仕上がるところまで",
+            "c": "朝持ち出すものを玄関にひとまとめ",
+            "d": "明日の楽しみに、最後のひと口を取っておく"
+          }
+        },
+        "en": {
+          "text": "Leave a small gift for tomorrow-you. What is it?",
+          "choices": {
+            "a": "A doodle that will make me laugh when I open it",
+            "b": "Get my project within one last step of finished",
+            "c": "Put everything I'll need in one pile by the door",
+            "d": "Save the best bite for exactly when I want it"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "chihuahua",
+            "secondaryType": "dachshund"
+          },
+          "b": {
+            "mainType": "shihtzu",
+            "secondaryType": "collie"
+          },
+          "c": {
+            "mainType": "beagle",
+            "secondaryType": "shiba"
+          },
+          "d": {
+            "mainType": "golden",
+            "secondaryType": "papillon"
+          }
+        },
+        "ja": {
+          "text": "楽しかった一日の最後。どんなふうに眠りたい？",
+          "choices": {
+            "a": "聞き慣れた生活音のする部屋の隅で",
+            "b": "まぶたが重くなったその場所で、そのまま",
+            "c": "明日調べたいことをひとつ思い浮かべて",
+            "d": "大好きな人におやすみを伝えてから"
+          }
+        },
+        "en": {
+          "text": "At the end of a good day, how do you drift off?",
+          "choices": {
+            "a": "In a quiet corner with familiar sounds nearby",
+            "b": "Right here, wherever my eyelids start to drop",
+            "c": "With one good mystery to look into tomorrow",
+            "d": "After saying goodnight to my favorite person"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "shiba": {
+        "displayName": "帰り道だけ聞こえない柴犬",
+        "visualKey": "dog-shiba",
+        "variations": {
+          "a": {
+            "body": "行きは軽やか、帰りは突然の四輪ブレーキ。曲がり角で踏ん張るあなたには、もう一度見たい景色がちゃんとあります。\n\nみんなに合わせて通り過ぎるより、「こっち好きなんだ」と言える人。そのおかげで、一緒に歩く人までお気に入りの夕焼けに間に合います。"
+          },
+          "b": {
+            "body": "空いているベンチはほかにもあるのに、あなたが選ぶのは端から二番目。背中に当たる木の丸みまで覚えています。\n\n好みを聞かれて即答できるのがあなたのいいところ。初めて来た友だちにだけ、特等席をちょっと譲ります。"
+          },
+          "c": {
+            "body": "帰りたくない交差点で、リードの端の人と目が合う。あなたは一歩だけ、行きたい方に前足を置きます。\n\n大声で押し通さなくても、意思表示はできるもの。話がまとまったあとは、誰よりご機嫌な足取りです。"
+          }
+        },
+        "mottos": [
+          "「帰る」は初耳です。",
+          "決めた道には、いい匂いがする。",
+          "あと一角。それから考える。"
+        ],
+        "good": {
+          "typeId": "shihtzu",
+          "reason": "ベンチを決めるのはあなた、そこでゆっくりする天才は相手。寄り道するたび、いい休憩になります。"
+        },
+        "bad": {
+          "typeId": "collie",
+          "reason": "あなたが一歩も動かない角は、相手の予定表では通過済み。最初に寄りたい場所を伝えると、ルートに入れてくれます。"
+        }
+      },
+      "golden": {
+        "displayName": "来客を全員親友だと思っているゴールデン",
+        "visualKey": "dog-golden",
+        "variations": {
+          "a": {
+            "body": "チャイムが鳴った瞬間、口はスリッパを探し、しっぽはもう玄関。初めて来た人にも「やっと会えたね」という顔をします。\n\n人の輪に入れずにいる子を見つけるのが得意。あなたが隣に座るだけで、そこはもう一人分広くなります。"
+          },
+          "b": {
+            "body": "公園で名前を覚えた相手には、翌日きちんと昨日の続きからごあいさつ。昨日が一瞬でも、あなたにとっては立派な思い出です。\n\n相手が覚えていなくても平気。しっぽをもう一度振れば、楽しい一日目をもう一回できます。"
+          },
+          "c": {
+            "body": "両手に荷物を抱えた人が帰ってきたので、あなたも何か持とうとしました。選んだのは、今その人が履く予定のスリッパ。\n\n順番はちょっと違ったけれど、「待ってたよ」は玄関いっぱいに伝わっています。"
+          }
+        },
+        "mottos": [
+          "初対面は、最初の3秒だけ。",
+          "手ぶらの歓迎はできません。",
+          "会えてうれしい。もう一回言うね。"
+        ],
+        "good": {
+          "typeId": "papillon",
+          "reason": "相手が新技をひとつ見せるたび、あなたは初演みたいに喜ぶ。もう一回！の声に、しっぽも耳も止まりません。"
+        },
+        "bad": {
+          "typeId": "chihuahua",
+          "reason": "歓迎のしっぽが大きいほど、毛布の入口が小さくなる日も。そばにスリッパを置いて待つと、向こうから鼻が出ます。"
+        }
+      },
+      "chihuahua": {
+        "displayName": "毛布から鼻だけ出すチワワ",
+        "visualKey": "dog-chihuahua",
+        "variations": {
+          "a": {
+            "body": "毛布に小さな山ができたら、そのてっぺんの鼻があなた。部屋の隅から、誰の声が少し元気をなくしたかまで聞いています。\n\nにぎやかな輪に飛び込むには少し時間がかかるけれど、困った人の隣に寄るときは、びっくりするほど静かで速い。"
+          },
+          "b": {
+            "body": "みんなが新しい遊びで盛り上がる中、毛布の下からルールを見学。三周目、いきなり誰よりいいタイミングで前足が出ます。\n\n乗り遅れていたように見えたのは、助走が見えなかっただけ。"
+          },
+          "c": {
+            "body": "「大丈夫？」と全員に聞かれると、いったん毛布の奥へ。一人だけが小さく手を振ったら、鼻先をそちらに向けます。\n\n人にしてあげる気遣いも、これと同じサイズ。相手が受け取りやすい分だけ、そっと渡せる人です。"
+          }
+        },
+        "mottos": [
+          "様子はここから見ます。",
+          "参加は鼻先から。",
+          "小声もちゃんと聞いてるよ。"
+        ],
+        "good": {
+          "typeId": "shihtzu",
+          "reason": "同じ部屋で別々にくつろげる二匹。毛布の端とクッションの端をくっつけるだけで話が通じます。"
+        },
+        "bad": {
+          "typeId": "golden",
+          "reason": "相手が手土産のスリッパごと突っ込んでくると、鼻を出すタイミングを逃しがち。ひと呼吸ぶんの距離がちょうどいい。"
+        }
+      },
+      "beagle": {
+        "displayName": "落ち葉を尾行するビーグル",
+        "visualKey": "dog-beagle",
+        "variations": {
+          "a": {
+            "body": "散歩中、一枚の葉っぱの前で鼻が急停止。昨日ここを通った誰かのことまで知りたくなります。\n\n気になるものがあると、いつもの道から小さな冒険が始まる。あなたと歩くと「ただの帰り道」で終わりません。"
+          },
+          "b": {
+            "body": "パン屋の裏で甘い匂いを見つけました。入口へ走る前に、風上に鼻を向けて正体を確かめたい。\n\n答えだけもらうより、手掛かりをつないでいく時間が好きな人。正解が焼き芋屋でも、それはそれで大発見です。"
+          },
+          "c": {
+            "body": "昨日は何もなかった塀の下に、小さな赤い実がひとつ。あなたの散歩地図に、新名所ができました。\n\n気づいたことを楽しそうに話すから、聞いていた人まで明日その角を通りたくなります。"
+          }
+        },
+        "mottos": [
+          "この匂い、続きがある。",
+          "曲がり角は予告編。",
+          "調べてから、おやつ。たぶん。"
+        ],
+        "good": {
+          "typeId": "dachshund",
+          "reason": "あなたが手掛かりを発見し、相手が最後の一個を引っ張り出す。迷子のボール捜索ならこの二匹。"
+        },
+        "bad": {
+          "typeId": "shiba",
+          "reason": "「こっちも嗅ぎたい」と「今日はあの道」が同時に発動。目的地の手前に寄り道をひとつ挟むと、どちらも満足。"
+        }
+      },
+      "collie": {
+        "displayName": "ボール整列係のボーダーコリー",
+        "visualKey": "dog-collie",
+        "variations": {
+          "a": {
+            "body": "ボールを三つ並べたら、青だけ少し前に出ている。鼻先でちょん。これでようやく試合開始です。\n\n誰が何をすればいいかが見えると落ち着く人。初めて来た子にもボールをひとつ配って、ちゃんとスタメンに入れます。"
+          },
+          "b": {
+            "body": "公園で「適当に集合ね」と聞いた瞬間、あなたの頭には木陰の位置と帰りの時間が浮かぶ。\n\n仕切るのが好きというより、誰かがぽつんと取り残されるのが気になる。最後の一匹と目が合ったら出発です。"
+          },
+          "c": {
+            "body": "風でボールが全部転がっても、一番端の一個から集め直す。手順があるあなたは、慌てている人の良い相棒です。\n\n整列後にみんなが一斉に蹴っても平気。遊ぶために並べているんですから。"
+          }
+        },
+        "mottos": [
+          "丸いものにも集合場所を。",
+          "点呼、緑、ピンク、青。",
+          "散らかったら出番です。"
+        ],
+        "good": {
+          "typeId": "dachshund",
+          "reason": "あなたがボールを数え、足りない一個を相手が回収。片付け終了の合図が、どちらも同じ瞬間に出ます。"
+        },
+        "bad": {
+          "typeId": "beagle",
+          "reason": "一列で移動したいあなたの前で、相手は匂いを発見して直角ターン。途中に自由時間を入れると隊列が戻ります。"
+        }
+      },
+      "papillon": {
+        "displayName": "拍手でもう一芸のパピヨン",
+        "visualKey": "dog-papillon",
+        "variations": {
+          "a": {
+            "body": "おじぎを終えて顔を上げたら、一人だけ笑っていた。十分です。あなたの大きな耳が、もう一曲ぶん立ち上がります。\n\n場が硬くなったとき、最初にちょっとおどけられる人。その一芸に助けられている人がいます。"
+          },
+          "b": {
+            "body": "おやつのために覚えたターンなのに、いつからか名前を呼ばれただけで披露するように。お客さんは台所に一人。\n\nその一人の笑顔で今日の公演は大入りです。"
+          },
+          "c": {
+            "body": "玄関の鏡に耳がきれいに映ったので、片足を上げてみました。誰も見ていなくても、けっこう楽しい。\n\n自分で面白がれる人だからこそ、誰かを巻き込むときも気負わずにいられます。"
+          }
+        },
+        "mottos": [
+          "拍手？　じゃ、もう一回。",
+          "耳まで決めポーズです。",
+          "ひとり笑った。大成功。"
+        ],
+        "good": {
+          "typeId": "golden",
+          "reason": "ちょっと首をかしげただけで、相手のしっぽが大喝采。初めての芸も試したくなる観客です。"
+        },
+        "bad": {
+          "typeId": "collie",
+          "reason": "あなたのアンコールが始まるのは、だいたい相手の片付け開始と同時。「あと一回」の回数を先に決めておくと安心。"
+        }
+      },
+      "shihtzu": {
+        "displayName": "あごのせ昼寝のシーズー",
+        "visualKey": "dog-shihtzu",
+        "variations": {
+          "a": {
+            "body": "クッションの真ん中にあごを置くと、部屋の時間までちょっとゆっくりに。忙しそうだった人が、隣に腰を下ろします。\n\n急かさずにそこにいてくれるあなたのそばでは、話の続きも自然に出てきます。"
+          },
+          "b": {
+            "body": "いちばん気持ちいいのは、洗いたてより少し使ったクッション。あごのへこみが自分サイズになったところです。\n\n何気ない毎日から、ちょうどいい瞬間を見つけるのが得意な人です。"
+          },
+          "c": {
+            "body": "友だちが落ち込んでいるので、名案の代わりに場所を半分空けました。窓から入る風がちょうど二人分。\n\n話したくなったらいつでもどうぞ、という合図は、言葉より上手です。"
+          }
+        },
+        "mottos": [
+          "急ぎの用なら、隣へどうぞ。",
+          "いい午後は、ちょっとへこむ。",
+          "枕半分、空いてます。"
+        ],
+        "good": {
+          "typeId": "chihuahua",
+          "reason": "鼻先だけ毛布から出ていても、相手が楽しいのは分かる。一緒に静かな午後を過ごすのがうまい組み合わせ。"
+        },
+        "bad": {
+          "typeId": "papillon",
+          "reason": "うとうとした瞬間に目の前でアンコール。クッションを舞台の端へ少しずらせば、寝ながら特等席です。"
+        }
+      },
+      "dachshund": {
+        "displayName": "すきま救出隊のダックス",
+        "visualKey": "dog-dachshund",
+        "variations": {
+          "a": {
+            "body": "ボールが台の下に入ったら、あなたの出番。長い体をぺたんと伸ばし、前足の角度を少しずつ変えます。\n\nすぐに報われないことにも、次の一手を思いつける人。ようやく転がり出た一個を、いちばん大事そうにくわえます。"
+          },
+          "b": {
+            "body": "さっきは右から届かなかった。では左から。あなたは同じことを繰り返しているようで、毎回どこか工夫しています。\n\n誰かが「もういいよ」と言ったころに、コトン。机の下から探し物が出てきます。"
+          },
+          "c": {
+            "body": "みんなが次の遊びに移っても、椅子の脚のそばで赤いボールを見張る一匹。やり残しがあると気になるのです。\n\n戻ってきた友だちの足元に、何気ない顔でボールを置く。そのひと仕事が、あなたらしい挨拶です。"
+          }
+        },
+        "mottos": [
+          "あと前足一本ぶん。",
+          "奥にあるなら、作戦変更。",
+          "取れました。現場からは以上です。"
+        ],
+        "good": {
+          "typeId": "beagle",
+          "reason": "相手の鼻が場所を当て、あなたの前足が回収する。足りない道具が一つもない探偵コンビです。"
+        },
+        "bad": {
+          "typeId": "shihtzu",
+          "reason": "こちらが必死に取りたいボールの真上で、相手は至福のお昼寝中。起きるのを待つ間に、別の角度を探せます。"
+        }
+      }
+    },
+    "en": {
+      "shiba": {
+        "displayName": "One More Block Shiba",
+        "visualKey": "dog-shiba",
+        "variations": {
+          "a": {
+            "body": "You trot out the door, then deploy all four brakes on the way back. There's a view around that corner you haven't had your fill of yet.\n\nYou're good at saying what you'd actually like. Thanks to you, the person holding the lead gets to catch the sunset too."
+          },
+          "b": {
+            "body": "Lots of benches are free. You pick the second from the end, the one with the slat that fits your back.\n\nAsk what you like and you'll give a straight answer. Bring a first-time visitor and you'll scoot over to share the good seat."
+          },
+          "c": {
+            "body": "At the crossroads you catch your human's eye and place one paw, very deliberately, on the road you'd prefer.\n\nYou have a whole vocabulary for standing your ground. Once the two of you agree, nobody has a jauntier walk."
+          }
+        },
+        "mottos": [
+          "“Home”? New word to me.",
+          "My route smells better.",
+          "One more corner. Then we'll talk."
+        ],
+        "good": {
+          "typeId": "shihtzu",
+          "reason": "You pick the bench and the Shih Tzu settles in. Every detour comes with a lovely break."
+        },
+        "bad": {
+          "typeId": "collie",
+          "reason": "You're planted on a corner the Collie crossed off two minutes ago. Mention your favorite stop early and it'll make the itinerary."
+        }
+      },
+      "golden": {
+        "displayName": "Instant Bestie Golden Retriever",
+        "visualKey": "dog-golden",
+        "variations": {
+          "a": {
+            "body": "The bell rings. Your mouth goes looking for a slipper while your tail is practically at the door. Even a stranger gets a look that says, “There you are!”\n\nYou spot the person on the edge of a group. Sit beside them and suddenly the circle has room for one more."
+          },
+          "b": {
+            "body": "Yesterday you learned a name at the park. Today you pick up the friendship exactly where you left off.\n\nIf they've forgotten you, that's fine. One good tail wag and you get a second first day together."
+          },
+          "c": {
+            "body": "Someone comes home with both hands full, so you carry something too. Specifically, the slipper they were about to put on.\n\nYour timing could use work. Your welcome needs none."
+          }
+        },
+        "mottos": [
+          "Strangers for three seconds.",
+          "A welcome calls for a slipper.",
+          "Great to see you. Did I say that yet?"
+        ],
+        "good": {
+          "typeId": "papillon",
+          "reason": "Every Papillon trick gets opening-night applause from you. Neither tail nor ears can keep still for the encore."
+        },
+        "bad": {
+          "typeId": "chihuahua",
+          "reason": "A giant welcome can make the blanket flap close. Leave the slipper nearby and a little nose will come to investigate."
+        }
+      },
+      "chihuahua": {
+        "displayName": "Blanket Burrito Chihuahua",
+        "visualKey": "dog-chihuahua",
+        "variations": {
+          "a": {
+            "body": "That little hill in the blanket? The nose at the top is yours. From your corner you can hear when someone's voice loses a little sparkle.\n\nJoining a loud circle takes time. Quietly edging over to someone who needs company takes you no time at all."
+          },
+          "b": {
+            "body": "From under the blanket you watch the first two rounds. On round three, a paw shoots out with immaculate timing.\n\nThey thought you were missing the fun. They just couldn't see your warm-up."
+          },
+          "c": {
+            "body": "A whole room asking if you're okay sends you deeper under the covers. One small wave makes your nose turn toward it.\n\nThat's the size of kindness you give, too. Just enough for the other person to take comfortably."
+          }
+        },
+        "mottos": [
+          "I've got a view from here.",
+          "Nose first. The rest can wait.",
+          "I heard the quiet bit, too."
+        ],
+        "good": {
+          "typeId": "shihtzu",
+          "reason": "One blanket edge beside one cushion edge. With the Shih Tzu, that counts as a really good conversation."
+        },
+        "bad": {
+          "typeId": "golden",
+          "reason": "A Golden carrying a welcome slipper is quite an entrance. Leave a beat between hello and the next tail wag."
+        }
+      },
+      "beagle": {
+        "displayName": "Leaf Detective Beagle",
+        "visualKey": "dog-beagle",
+        "variations": {
+          "a": {
+            "body": "One leaf stops your nose in its tracks. You'd quite like to know who walked past here yesterday.\n\nCuriosity can turn your usual route into a small expedition. Nobody gets “just the walk home” with you."
+          },
+          "b": {
+            "body": "Something sweet is drifting past the bakery. Before heading in, you point your nose upwind to check your theory.\n\nPutting clues together is half the fun. If the real culprit is the roast sweet potato stand, that's an excellent discovery too."
+          },
+          "c": {
+            "body": "Today there's a red berry under a wall that was bare yesterday. Your personal map has a brand-new landmark.\n\nYou tell these tiny discoveries so well that someone else takes the long way home just to see."
+          }
+        },
+        "mottos": [
+          "This smell has a sequel.",
+          "Corners are trailers.",
+          "Clues first. Snacks soon."
+        ],
+        "good": {
+          "typeId": "dachshund",
+          "reason": "You sniff out the clue and the Dachshund extracts the missing ball. The park's lost-and-found is in good paws."
+        },
+        "bad": {
+          "typeId": "shiba",
+          "reason": "Your fresh trail meets the Shiba's favorite route. Put one sniffing stop on the way and both of you get a good walk."
+        }
+      },
+      "collie": {
+        "displayName": "Ball Captain Border Collie",
+        "visualKey": "dog-collie",
+        "variations": {
+          "a": {
+            "body": "Three balls in a row, but the blue one's a nose ahead. One nudge. Now the game can start.\n\nYou like it when everyone knows their part. A newcomer gets a ball and a place in the starting lineup."
+          },
+          "b": {
+            "body": "Someone says, “We'll meet somewhere in the park.” You already have a shady spot and a time in mind.\n\nWhat bothers you is somebody being left behind. You set off once you've made eye contact with the last dog."
+          },
+          "c": {
+            "body": "Wind scatters the whole row. You start again with the farthest ball. Having a first step makes you a fine friend in a muddle.\n\nOnce the line is ready, everyone can kick the balls everywhere. That's what the line was for."
+          }
+        },
+        "mottos": [
+          "Even tennis balls need a meeting point.",
+          "Roll call. Green, pink, blue.",
+          "A little chaos? That's my cue."
+        ],
+        "good": {
+          "typeId": "dachshund",
+          "reason": "You count the balls and the Dachshund finds the missing one. You both call “all done” at the very same instant."
+        },
+        "bad": {
+          "typeId": "beagle",
+          "reason": "Your tidy procession makes a right-angle turn whenever the Beagle finds a smell. A sniffing break gets the parade back together."
+        }
+      },
+      "papillon": {
+        "displayName": "Encore Papillon",
+        "visualKey": "dog-papillon",
+        "variations": {
+          "a": {
+            "body": "You finish your bow and catch one person smiling. That's enough. Your butterfly ears are up for another number.\n\nWhen a room goes quiet, you're willing to be the first to look a little silly. Someone in the audience really needed that."
+          },
+          "b": {
+            "body": "You learned the spin for a treat. These days, hearing your name is enough for a kitchen performance. Audience size: one.\n\nOne grin from that one person and it's a sold-out show."
+          },
+          "c": {
+            "body": "Your ears look splendid in the hall mirror, so you lift one paw. Turns out a solo rehearsal is fun too.\n\nBeing able to amuse yourself is what makes it so easy for other people to join in."
+          }
+        },
+        "mottos": [
+          "Applause? I've got another.",
+          "The ears are part of the pose.",
+          "One laugh counts as a full house."
+        ],
+        "good": {
+          "typeId": "golden",
+          "reason": "One head tilt earns a whole tail's worth of applause from the Golden. That's an audience worth trying new material on."
+        },
+        "bad": {
+          "typeId": "collie",
+          "reason": "Your encore starts just as the Collie packs up. Agree on how many times “one more” really means."
+        }
+      },
+      "shihtzu": {
+        "displayName": "Chin-on-a-Cushion Shih Tzu",
+        "visualKey": "dog-shihtzu",
+        "variations": {
+          "a": {
+            "body": "Chin on cushion, you seem to slow the whole room down. Someone who was rushing a minute ago takes the seat beside you.\n\nYou don't hurry people along. Given a little quiet, they find the rest of their story."
+          },
+          "b": {
+            "body": "A freshly fluffed pillow is fine. A pillow with a little dip precisely the shape of your chin is better.\n\nYou have a knack for noticing the moment an ordinary day gets perfectly comfortable."
+          },
+          "c": {
+            "body": "A friend's had a rough day. You shift over half a cushion; the breeze from the window reaches both of you.\n\n“Talk whenever you're ready” is something you say especially well without words."
+          }
+        },
+        "mottos": [
+          "In a hurry? Sit here a minute.",
+          "A good afternoon leaves a dent.",
+          "There's half a pillow free."
+        ],
+        "good": {
+          "typeId": "chihuahua",
+          "reason": "You can tell the Chihuahua is having a good time from one visible nose. The two of you do quiet afternoons beautifully."
+        },
+        "bad": {
+          "typeId": "papillon",
+          "reason": "The encore tends to start just as you drift off. Slide the cushion to the side of the stage for a front-row nap."
+        }
+      },
+      "dachshund": {
+        "displayName": "Under-the-Sofa Dachshund",
+        "visualKey": "dog-dachshund",
+        "variations": {
+          "a": {
+            "body": "When the ball rolls under the stool, you flatten your long body and try a slightly different angle with one paw.\n\nYou're good at finding one more thing to try. When the ball finally rolls free, you carry it like a small treasure."
+          },
+          "b": {
+            "body": "The right side didn't work. How about the left? It looks like the same attempt, but each try has a little adjustment.\n\nJust as somebody says to leave it, there's a soft clunk. Out comes the thing they'd given up on."
+          },
+          "c": {
+            "body": "The others have moved on, but you're still beside the chair leg, eyes on the red ball. Loose ends have a way of sticking with you.\n\nLater you drop it at a friend's feet as if it's nothing. Finishing the job is your own kind of hello."
+          }
+        },
+        "mottos": [
+          "One more paw's reach.",
+          "Too far back? New angle.",
+          "Ball recovered. End of report."
+        ],
+        "good": {
+          "typeId": "beagle",
+          "reason": "The Beagle locates the evidence; your paw retrieves it. This detective duo has all the tools it needs."
+        },
+        "bad": {
+          "typeId": "shihtzu",
+          "reason": "The Shih Tzu is napping right over your quarry. While you wait for a stretch and a yawn, there's time to try the other side."
+        }
+      }
+    }
+  },
+  "home": {
+    "id": "dog",
+    "icon": {
+      "emoji": "🐶",
+      "label": {
+        "ja": "犬",
+        "en": "Dog"
+      }
+    },
+    "cardTitle": {
+      "ja": {
+        "line1": "犬",
+        "line2": "タイプ診断"
+      },
+      "en": {
+        "line1": "Dog",
+        "line2": "Type"
+      }
+    },
+    "description": {
+      "ja": "もしもあなたが犬だったら、何犬？",
+      "en": "Would you greet every guest with a slipper or stay tucked in your blanket?"
+    },
+    "accessibleLabel": {
+      "ja": "犬タイプ診断を始める",
+      "en": "Start the Dog Type quiz"
+    }
+  }
+}

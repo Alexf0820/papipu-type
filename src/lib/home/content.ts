@@ -186,6 +186,13 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
     description: { ja: "もしもあなたが家猫だったら？", en: "Would you claim the keyboard or squeeze into the delivery box?" },
     accessibleLabel: { ja: "家猫タイプ診断を始める", en: "Start the House Cat Type quiz" },
   },
+  {
+    id: "dog",
+    icon: { emoji: "🐶", label: { ja: "犬", en: "Dog" } },
+    cardTitle: { ja: { line1: "犬", line2: "タイプ診断" }, en: { line1: "Dog", line2: "Type" } },
+    description: { ja: "もしもあなたが犬だったら、何犬？", en: "Would you greet every guest with a slipper or stay tucked in your blanket?" },
+    accessibleLabel: { ja: "犬タイプ診断を始める", en: "Start the Dog Type quiz" },
+  },
 ];
 
 /** Primary quiz linked from the hero main CTA. */

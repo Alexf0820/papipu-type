@@ -29,7 +29,7 @@ function paper(tint) {
   </svg>`);
 }
 
-async function textLayer(text, color, left, centerY, width, height, fontSize) {
+async function textLayer(text, color, left, centerY, width, height, fontSize, minSingleLineSize = 28) {
   const safe = text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   const render = (size, wrapWidth) => sharp({ text: {
     text: `<span foreground="${color}">${safe}</span>`, rgba: true, fontfile,
@@ -38,7 +38,7 @@ async function textLayer(text, color, left, centerY, width, height, fontSize) {
   const layer = ({ data, info }) => ({ input: data, left, top: Math.round(centerY - info.height / 2) });
   const single = await render(fontSize);
   const fittedSize = Math.min(fontSize, Math.floor(fontSize * width / single.info.width));
-  if (fittedSize >= Math.min(28, fontSize)) {
+  if (fittedSize >= Math.min(minSingleLineSize, fontSize)) {
     const fitted = fittedSize === fontSize ? single : await render(fittedSize);
     if (fitted.info.width <= width && fitted.info.height <= height) return layer(fitted);
   }
@@ -69,6 +69,8 @@ async function character(visual, face) {
 let count = 0;
 for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
   const background = paper(tint);
+  // Long dog nicknames can span two lines at a legible size.
+  const title = quizId === "dog" ? { y: 263, height: 101, minSize: 39 } : { y: 266, height: 81, minSize: 28 };
   const art = new Map();
   for (const locale of getQuizLocales(quizId)) {
     const cards = listResultCards(quizId, locale);
@@ -92,7 +94,7 @@ for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
         cachedText("PAPIPU", "#BD325E", 588, 82, 115, 38, 33),
         cachedText("TYPE", "#137F78", 710, 82, 98, 38, 33),
         cachedText(label, ink, 588, 186, 550, 48, 30),
-        cachedText(card.name, "#2D2631", 586, 266, 552, 81, 64),
+        cachedText(card.name, "#2D2631", 586, title.y, 552, title.height, 64, title.minSize),
         cachedText(UI_LABELS[locale].mottoHeading, ink, 612, 352, 502, 36, 28),
         cachedText(card.motto, "#2D2631", 612, 425, 502, 100, 34),
         cachedText("papiputype.com", ink, 588, 541, 540, 36, 26),
