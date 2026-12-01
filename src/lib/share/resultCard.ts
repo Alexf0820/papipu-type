@@ -3,6 +3,7 @@ import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
 
 export const CARD_THEMES = {
+  ramen: { tint: "#F8D9B9", ink: "#844B2E" },
   gem: { tint: "#E9DFF4", ink: "#634380" },
   car: { tint: "#CEE9E6", ink: "#31646A" },
   dog: { tint: "#F5E1BA", ink: "#79542E" },

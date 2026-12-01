@@ -1,0 +1,1762 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "ramen",
+    "title": {
+      "ja": "もしもあなたがラーメンだったら？",
+      "en": "If You Were Ramen, Which Bowl Would You Be?"
+    },
+    "resultTypeIds": [
+      "shoyu",
+      "shio",
+      "miso",
+      "tonkotsu",
+      "tantanmen",
+      "tsukemen",
+      "aburasoba",
+      "toripaitan"
+    ],
+    "traitIds": [
+      "constancy",
+      "clarity",
+      "hospitality",
+      "practice",
+      "initiative",
+      "independence",
+      "ingenuity",
+      "consideration"
+    ],
+    "typeTraitMap": {
+      "shoyu": "constancy",
+      "shio": "clarity",
+      "miso": "hospitality",
+      "tonkotsu": "practice",
+      "tantanmen": "initiative",
+      "tsukemen": "independence",
+      "aburasoba": "ingenuity",
+      "toripaitan": "consideration"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "b": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "c": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "d": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          }
+        },
+        "ja": {
+          "text": "駅前で十五分だけ時間ができた。さて？",
+          "choices": {
+            "a": "いつものパン屋で、いつものパンと新しいジャムを選ぶ",
+            "b": "路地の奥で開店したばかりの店をのぞく",
+            "c": "ベンチに座って、荷物と頭をいったん軽くする",
+            "d": "ずっと練習中の曲を、サビの手前からもう一度聴く"
+          }
+        },
+        "en": {
+          "text": "You've got fifteen minutes to spare by the station. Where to?",
+          "choices": {
+            "a": "My usual bakery for my usual bread and one unfamiliar jam",
+            "b": "Follow the side street to a shop that opened this morning",
+            "c": "Find a bench, put my bags down and clear my head",
+            "d": "Replay the bit just before the chorus of the song I'm learning"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "b": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "c": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "d": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          }
+        },
+        "ja": {
+          "text": "班の名札を作れることになった。どんな一枚？",
+          "choices": {
+            "a": "裏返すと別の名前になる仕掛けつき",
+            "b": "名前は小さく、話の合う人が気づく絵をひとつ",
+            "c": "遠くからも読める太い字。ふりがなも添える",
+            "d": "余ったシールを机の真ん中に出して、みんなで飾る"
+          }
+        },
+        "en": {
+          "text": "You get to make a name tag for a group event. What's yours like?",
+          "choices": {
+            "a": "Flip it over and I've got a second identity",
+            "b": "Small name, tiny drawing a kindred spirit might spot",
+            "c": "Big readable letters, with a little pronunciation guide",
+            "d": "Put the spare stickers in the middle so everyone can decorate"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "b": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "c": {
+            "mainType": "tsukemen",
+            "secondaryType": "tonkotsu"
+          },
+          "d": {
+            "mainType": "tantanmen",
+            "secondaryType": "miso"
+          }
+        },
+        "ja": {
+          "text": "友だちの引っ越し。最初に開ける箱を任されたら？",
+          "choices": {
+            "a": "「コップ」。いま水を飲みたそうな人がいる",
+            "b": "「玄関」。鍵のお皿をいつもの位置に置く",
+            "c": "友だちにだけ聞いて、大切な箱から二人で開ける",
+            "d": "「謎」。このでっかい物の正体が知りたい"
+          }
+        },
+        "en": {
+          "text": "A friend is moving. You get to open the first box. Which one?",
+          "choices": {
+            "a": "Cups. Someone looks like they could use some water",
+            "b": "Hallway stuff. The key dish belongs right by the door",
+            "c": "Ask my friend quietly which box they'd like us to open together",
+            "d": "The one marked “Mystery.” What on earth is that big thing?"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "tonkotsu",
+            "secondaryType": "shoyu"
+          },
+          "b": {
+            "mainType": "miso",
+            "secondaryType": "tsukemen"
+          },
+          "c": {
+            "mainType": "aburasoba",
+            "secondaryType": "tantanmen"
+          },
+          "d": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          }
+        },
+        "ja": {
+          "text": "まっさらな手帳を開いた。一番に書くのは？",
+          "choices": {
+            "a": "一年かけて覚えたい曲。練習した日に印をつける",
+            "b": "友だちの誕生日。会えそうな週末にも丸",
+            "c": "使わなそうなページで始める、しりとり漫画",
+            "d": "次の約束ひとつ。空白の見やすさを楽しむ"
+          }
+        },
+        "en": {
+          "text": "You've opened a fresh planner. What goes in first?",
+          "choices": {
+            "a": "A tune I'd love to learn this year, with boxes for practice days",
+            "b": "Birthdays, with circles around weekends we might meet up",
+            "c": "A comic on the spare pages, each panel playing off the last",
+            "d": "Just my next appointment. I like being able to find it"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "b": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "c": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "d": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          }
+        },
+        "ja": {
+          "text": "お祭りの屋台、どこから回る？",
+          "choices": {
+            "a": "何が当たるか分からないくじを一番に引く",
+            "b": "ひと回り見て、心が決まった一軒へ",
+            "c": "職人さんが飴を鳥にするのを、最後まで見届ける",
+            "d": "たこ焼きとチーズの串。合わせたら新メニューかも"
+          }
+        },
+        "en": {
+          "text": "How do you start a lap of a street fair?",
+          "choices": {
+            "a": "Try the mystery draw before I know what the prizes are",
+            "b": "Walk one lap, then go straight to the one stall I want",
+            "c": "Watch the candy maker turn a blob into a bird, right to the last feather",
+            "d": "Octopus balls from one stall, cheese from another. A menu in the making"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "b": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "c": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "d": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          }
+        },
+        "ja": {
+          "text": "同じ電車に、最近知り合った人が乗ってきた。どうする？",
+          "choices": {
+            "a": "目が合ったら手を振る。来てくれたら奥の席を空ける",
+            "b": "重そうな荷物に気づいて、座れるよう少し詰める",
+            "c": "「ここ空いてるよ！」と声をかけ、昨日の話の続きを聞く",
+            "d": "いつもの挨拶をして、降りる時にもひと言"
+          }
+        },
+        "en": {
+          "text": "Someone you recently met gets on your train. What do you do?",
+          "choices": {
+            "a": "Wave when our eyes meet, and scoot over if they come my way",
+            "b": "Notice the heavy bag and make a bit more room on the seat",
+            "c": "Call them over and ask how yesterday's story ended",
+            "d": "Say my usual hello and remember to say goodbye at my stop"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "b": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "c": {
+            "mainType": "toripaitan",
+            "secondaryType": "aburasoba"
+          },
+          "d": {
+            "mainType": "shio",
+            "secondaryType": "shoyu"
+          }
+        },
+        "ja": {
+          "text": "みんなで大きな紙に地図を描く。どこを担当する？",
+          "choices": {
+            "a": "集合場所に、全員が知ってる大きな時計を描く",
+            "b": "「こっち未開拓！」と、自分で歩いて確かめに行く",
+            "c": "曲がり角に「坂がゆるい道もあるよ」と書き足す",
+            "d": "迷いやすい分かれ道だけ、太線一本ですっきり"
+          }
+        },
+        "en": {
+          "text": "Everyone's drawing a neighborhood map on one big sheet. Your bit?",
+          "choices": {
+            "a": "Draw the huge clock everybody knows at the meeting point",
+            "b": "Volunteer to explore the street nobody has tried yet",
+            "c": "Mark the gentler route for anyone who'd rather skip the hill",
+            "d": "One clean, bold line through the confusing fork"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "aburasoba",
+            "secondaryType": "tantanmen"
+          },
+          "b": {
+            "mainType": "shoyu",
+            "secondaryType": "toripaitan"
+          },
+          "c": {
+            "mainType": "tsukemen",
+            "secondaryType": "shio"
+          },
+          "d": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          }
+        },
+        "ja": {
+          "text": "雨で予定が空いた日、何をして過ごす？",
+          "choices": {
+            "a": "昔のカードゲームを二つ混ぜて、新ルールの実験",
+            "b": "いつもの喫茶店へ。店主さんの近況も聞きたい",
+            "c": "通知を切って、好きな本の世界にしばらくこもる",
+            "d": "何度も失敗したパンに再挑戦。今度は発酵からじっくり"
+          }
+        },
+        "en": {
+          "text": "Rain just cleared your afternoon. How do you spend it?",
+          "choices": {
+            "a": "Combine two old card games and test my new rules",
+            "b": "My regular café. I want to hear how the owner's doing",
+            "c": "Silence my phone and move into a book for a while",
+            "d": "Give that stubborn bread recipe another go, from the very first rise"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "b": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "c": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "d": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          }
+        },
+        "ja": {
+          "text": "部屋の棚がひとつ空いた。何を置く？",
+          "choices": {
+            "a": "よく使うものを一つだけ。手を伸ばせば届く位置に",
+            "b": "少しずつ増やしている手作りの作品",
+            "c": "瓶と板を組み合わせて作った小さな飾り台",
+            "d": "大切な人にもらったものを、自分だけに分かる順番で"
+          }
+        },
+        "en": {
+          "text": "You've freed up a whole shelf. What goes there?",
+          "choices": {
+            "a": "One useful thing, exactly where my hand can reach it",
+            "b": "Things I've made, with room for the next one",
+            "c": "A mini display stand I'm building out of a jar and a board",
+            "d": "Gifts from my favorite people, arranged in an order only I know"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "b": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "c": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "d": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          }
+        },
+        "ja": {
+          "text": "グループ写真、シャッターを押す直前のひと言は？",
+          "choices": {
+            "a": "「後ろの人、ちゃんと見えてる？」",
+            "b": "「もう一枚撮ろう。撮ってくれた人も一緒に！」",
+            "c": "「せーの、でいくよ。いつものやつね」",
+            "d": "「みんなで跳ぼう。いちばん高い人の勝ち！」"
+          }
+        },
+        "en": {
+          "text": "The group photo is about to happen. What do you say?",
+          "choices": {
+            "a": "“Can we see everyone in the back?”",
+            "b": "“One more, with the photographer in it this time!”",
+            "c": "“On three. You know the drill.”",
+            "d": "“Everybody jump! Let's see who gets the most air.”"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "b": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "c": {
+            "mainType": "miso",
+            "secondaryType": "tsukemen"
+          },
+          "d": {
+            "mainType": "tonkotsu",
+            "secondaryType": "tantanmen"
+          }
+        },
+        "ja": {
+          "text": "旅行のおみやげ、どれに手が伸びる？",
+          "choices": {
+            "a": "前も喜んでくれたお菓子。今年限定の包み紙",
+            "b": "手になじむ小皿一枚。帰ったらすぐ使いたい",
+            "c": "箱を開けたら人数分に配れる、味違いの詰め合わせ",
+            "d": "作り方を教わって、自分で仕上げる木のさじ"
+          }
+        },
+        "en": {
+          "text": "You're picking a souvenir. What catches your hand?",
+          "choices": {
+            "a": "The sweets that went down well last time, in this year's wrapper",
+            "b": "One little plate that fits my hand. I'll use it tonight",
+            "c": "A sampler with enough different flavors to pass around",
+            "d": "A wooden spoon I can finish myself after a lesson"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "tsukemen",
+            "secondaryType": "shio"
+          },
+          "b": {
+            "mainType": "tantanmen",
+            "secondaryType": "miso"
+          },
+          "c": {
+            "mainType": "toripaitan",
+            "secondaryType": "tonkotsu"
+          },
+          "d": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          }
+        },
+        "ja": {
+          "text": "初めての店で、長いメニューを渡されたら？",
+          "choices": {
+            "a": "ひとりで静かに一周読んでから注文する",
+            "b": "いちばん名前が気になる一皿を、まず頼む",
+            "c": "迷っている人に「半分ずつにする？」と聞く",
+            "d": "サイド二品で、自分だけの定食を組み立てる"
+          }
+        },
+        "en": {
+          "text": "A new café hands you a long menu. What now?",
+          "choices": {
+            "a": "Read it through in peace before deciding",
+            "b": "Order the dish with the name I can't stop wondering about",
+            "c": "Ask the person who's stuck if they'd like to split two dishes",
+            "d": "Build a set meal out of two side dishes"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "b": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "c": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "d": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          }
+        },
+        "ja": {
+          "text": "紙飛行機を飛ばしたら、すぐ落ちた。次は？",
+          "choices": {
+            "a": "折り目を一か所だけ変えて、同じ場所から試す",
+            "b": "羽の先をくるっと巻く。変な飛び方も見てみたい",
+            "c": "人が帰ったあと、広いところでこっそり研究する",
+            "d": "小さい子が拾ってくれたから、次はその子に渡す"
+          }
+        },
+        "en": {
+          "text": "Your paper plane noses straight into the floor. What next?",
+          "choices": {
+            "a": "Adjust one crease and launch again from the same spot",
+            "b": "Curl the wingtips. A weird flight path counts as progress",
+            "c": "Wait for the room to empty, then run my own flight trials",
+            "d": "Give the next launch to the kid who fetched it for me"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "b": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "c": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "d": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          }
+        },
+        "ja": {
+          "text": "持ち寄りのお昼ごはん。何を持っていく？",
+          "choices": {
+            "a": "冷めてもおいしくて、取り分けやすい大皿",
+            "b": "毎回リクエストされる、うちの卵焼き",
+            "c": "初挑戦のレシピ。最初の一口は自分がいく",
+            "d": "味の濃いおかずに合う、さっぱりした一品"
+          }
+        },
+        "en": {
+          "text": "It's a potluck lunch. What do you bring?",
+          "choices": {
+            "a": "A big easy-to-share dish that tastes good at room temperature",
+            "b": "The rolled omelet people ask me to bring every time",
+            "c": "A recipe I've never tried. I'll take the first bite myself",
+            "d": "One crisp, light side to go with all the richer dishes"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "b": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "c": {
+            "mainType": "shoyu",
+            "secondaryType": "toripaitan"
+          },
+          "d": {
+            "mainType": "aburasoba",
+            "secondaryType": "shio"
+          }
+        },
+        "ja": {
+          "text": "散歩中、小さな坂の途中に看板がある。どうする？",
+          "choices": {
+            "a": "「展望台」の矢印を見た瞬間、坂を上る",
+            "b": "前回は途中まで。今日はあの曲がり角まで行く",
+            "c": "いつもの道を進んで、帰りに寄れるよう場所を覚える",
+            "d": "看板の影が面白い。手を添えて動物にしてみる"
+          }
+        },
+        "en": {
+          "text": "There's a sign halfway up the hill on your walk. Your move?",
+          "choices": {
+            "a": "See the word “lookout” and head straight up",
+            "b": "Last time I stopped here. Today I'm aiming for the bend",
+            "c": "Keep to my usual loop and note where to turn on the way back",
+            "d": "Add my hand to the sign's shadow and turn it into an animal"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "toripaitan",
+            "secondaryType": "tonkotsu"
+          },
+          "b": {
+            "mainType": "shio",
+            "secondaryType": "shoyu"
+          },
+          "c": {
+            "mainType": "miso",
+            "secondaryType": "aburasoba"
+          },
+          "d": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          }
+        },
+        "ja": {
+          "text": "友だちに本を貸す。しおりに添えるとしたら？",
+          "choices": {
+            "a": "「返すのはいつでも」。忙しそうな週だし",
+            "b": "好きなページ番号を一つだけ",
+            "c": "みんなで書き足せる「推し場面」欄",
+            "d": "読み終わったら二人で話したい秘密の質問"
+          }
+        },
+        "en": {
+          "text": "You're lending someone a book. What goes on the bookmark?",
+          "choices": {
+            "a": "“Whenever you're done.” They've got a lot on this week",
+            "b": "Just one page number I love",
+            "c": "A space for each reader to add their favorite scene",
+            "d": "A secret question for just us to discuss after the last page"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "b": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "c": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "d": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          }
+        },
+        "ja": {
+          "text": "机に色違いのマスキングテープが四つ。何に使う？",
+          "choices": {
+            "a": "空き箱を三秒でバスにする。窓は青で！",
+            "b": "自分の手紙だけに使う、封の目印を作る",
+            "c": "似た充電器に色をつけて、持ち主が迷わないように",
+            "d": "床にコースを作って「みんな、ここからスタート！」"
+          }
+        },
+        "en": {
+          "text": "Four rolls of colored tape on your desk. Any ideas?",
+          "choices": {
+            "a": "Turn an empty box into a bus. Blue tape for the windows!",
+            "b": "Invent a seal that only goes on my personal letters",
+            "c": "Color-code the identical chargers so nobody grabs the wrong one",
+            "d": "Mark a course on the floor and gather everyone at the starting line"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "b": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "c": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "d": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          }
+        },
+        "ja": {
+          "text": "久しぶりの休日、朝の一杯をどう飲む？",
+          "choices": {
+            "a": "いつものマグで。今日は席だけ窓際へ",
+            "b": "買ったままだった珍しい茶葉を開ける",
+            "c": "何も足さず、まずは一口ゆっくり",
+            "d": "前回より十秒短く蒸らして、香りを確かめる"
+          }
+        },
+        "en": {
+          "text": "It's your first free morning in ages. What's the plan for your first cup?",
+          "choices": {
+            "a": "My usual mug, with a change of scenery by the window",
+            "b": "Open that intriguing tea I've been saving",
+            "c": "Take one unhurried sip before adding anything",
+            "d": "Steep it ten seconds less than last time and see what changes"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "b": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "c": {
+            "mainType": "tantanmen",
+            "secondaryType": "miso"
+          },
+          "d": {
+            "mainType": "tsukemen",
+            "secondaryType": "tonkotsu"
+          }
+        },
+        "ja": {
+          "text": "文化祭で出す看板の文字が、あと少し入らない。",
+          "choices": {
+            "a": "言葉を一つ減らす。これで遠くからも読める",
+            "b": "最後の一文字を絵にして、看板の端に乗せる",
+            "c": "看板から飛び出す立体文字を作ってみる",
+            "d": "下書きを預かって、静かな所で字間を詰める"
+          }
+        },
+        "en": {
+          "text": "The lettering for a festival sign won't quite fit. What do you do?",
+          "choices": {
+            "a": "Cut one word. Now you can read it from across the room",
+            "b": "Turn the last word into a drawing perched on the edge",
+            "c": "Make the last letter stick right out of the sign",
+            "d": "Take the draft somewhere quiet and work on the spacing"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "miso",
+            "secondaryType": "aburasoba"
+          },
+          "b": {
+            "mainType": "tonkotsu",
+            "secondaryType": "tantanmen"
+          },
+          "c": {
+            "mainType": "shoyu",
+            "secondaryType": "tsukemen"
+          },
+          "d": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          }
+        },
+        "ja": {
+          "text": "大事にしていたカップが欠けてしまった。どうする？",
+          "choices": {
+            "a": "思い出を話しながら、みんなで飾る小物入れにする",
+            "b": "修復の方法を調べ、練習用の器から始める",
+            "c": "同じシリーズを探す。手に持った感覚が好きだから",
+            "d": "洗い物をした人に、まず「手は大丈夫？」"
+          }
+        },
+        "en": {
+          "text": "Your favorite cup has a chip. What do you do?",
+          "choices": {
+            "a": "Tell its story and turn it into a keepsake holder for the family",
+            "b": "Read up on repair and practice on a spare piece",
+            "c": "Find one from the same range. I love how it sits in my hand",
+            "d": "First ask the person washing up if their hands are okay"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "b": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "c": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "d": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          }
+        },
+        "ja": {
+          "text": "映画のあと、感想をどう伝える？",
+          "choices": {
+            "a": "帰り道、隣を歩く一人にだけ、あの場面の話をする",
+            "b": "泣いた人にティッシュを渡して「余韻あるね」",
+            "c": "「好きな瞬間、一人ずつ言おうよ」と輪を作る",
+            "d": "前作で好きだった小道具が映ったことを報告する"
+          }
+        },
+        "en": {
+          "text": "The movie's over. How do you share your thoughts?",
+          "choices": {
+            "a": "Talk about that one scene with the friend walking beside me",
+            "b": "Pass a tissue and give the ending a moment to land",
+            "c": "Get everyone together to name one moment they loved",
+            "d": "Point out the little prop that made it back from the first film"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "b": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "c": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "d": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          }
+        },
+        "ja": {
+          "text": "好きなバンドがアンコールに応えて出てきた！",
+          "choices": {
+            "a": "最初に立って拍手。両手がじんじんするまで",
+            "b": "スマホをしまって、一曲ぶん耳を澄ます",
+            "c": "ずっと練習していたリズムを膝で刻む",
+            "d": "さっきの曲とつながる部分を見つけてにやっとする"
+          }
+        },
+        "en": {
+          "text": "Your favorite band is back for an encore! What's your move?",
+          "choices": {
+            "a": "Get to my feet and clap until my hands tingle",
+            "b": "Put my phone away and just listen for one whole song",
+            "c": "Tap out the rhythm I've been practicing on my knees",
+            "d": "Grin when I hear how the encore fits with the last song"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "b": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "c": {
+            "mainType": "shio",
+            "secondaryType": "shoyu"
+          },
+          "d": {
+            "mainType": "toripaitan",
+            "secondaryType": "aburasoba"
+          }
+        },
+        "ja": {
+          "text": "一緒に作った寄せ植え。次の日から何をする？",
+          "choices": {
+            "a": "同じ角度から写真を撮って、変化を記録",
+            "b": "自分の担当の一鉢と、朝ちょっとだけ向き合う",
+            "c": "水やりの日だけ印をつけた表を置く",
+            "d": "留守にする人の分も、そっと水を見ておく"
+          }
+        },
+        "en": {
+          "text": "You've planted a container garden together. What happens next?",
+          "choices": {
+            "a": "Take a picture from the same angle to track what changes",
+            "b": "Spend a quiet moment with my own pot every morning",
+            "c": "Leave a simple chart showing just the watering days",
+            "d": "Check the soil for whoever's away that week"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "shoyu",
+            "secondaryType": "tsukemen"
+          },
+          "b": {
+            "mainType": "aburasoba",
+            "secondaryType": "shio"
+          },
+          "c": {
+            "mainType": "tantanmen",
+            "secondaryType": "toripaitan"
+          },
+          "d": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          }
+        },
+        "ja": {
+          "text": "参加した集まりで、急に自己紹介の順番がきた。",
+          "choices": {
+            "a": "名前と、毎週欠かさない楽しみを一つ",
+            "b": "名前の聞き間違いから生まれた、変なあだ名の話",
+            "c": "「いまから十秒で似顔絵描きます！」",
+            "d": "直前の人との共通点も添えて話をつなぐ"
+          }
+        },
+        "en": {
+          "text": "It's suddenly your turn to introduce yourself. What do you say?",
+          "choices": {
+            "a": "My name and the one thing I do every single week",
+            "b": "The odd nickname I got when somebody misheard my name",
+            "c": "“Give me ten seconds and I'll draw you!”",
+            "d": "Mention something I share with the last speaker"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "b": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "c": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "d": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          }
+        },
+        "ja": {
+          "text": "小さなライブの受付をお手伝い。どこに立つ？",
+          "choices": {
+            "a": "入口の少し手前。立ち止まった人に声をかけたい",
+            "b": "客席の近く。空いている席へ案内する係",
+            "c": "去年と同じ受付台。常連さんが見つけやすい",
+            "d": "通りまで出て、手作りの看板を持つ"
+          }
+        },
+        "en": {
+          "text": "You're helping out at a small gig. Where do you stand?",
+          "choices": {
+            "a": "Just outside the entrance, to help anyone who hesitates",
+            "b": "Near the seats so I can help people sit together",
+            "c": "At last year's desk, where the regulars will look for me",
+            "d": "On the street with our handmade sign"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          },
+          "b": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "c": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "d": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          }
+        },
+        "ja": {
+          "text": "あまった布で何か作れるらしい。どれにする？",
+          "choices": {
+            "a": "よく使う鍵に付ける、無地の小さな目印",
+            "b": "縫い目をそろえたいから、小さい巾着から",
+            "c": "柄の違う端切れを合わせて、世界に一つのポケット",
+            "d": "大切な人だけに分かる柄で、本のカバーを作る"
+          }
+        },
+        "en": {
+          "text": "There's a pile of fabric scraps you can use. What will you make?",
+          "choices": {
+            "a": "One plain little tag for the key I use most",
+            "b": "A little drawstring bag so I can practice even stitches",
+            "c": "A one-of-a-kind pocket from two wildly different prints",
+            "d": "A book cover with a pattern only a close friend would recognize"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "b": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          },
+          "c": {
+            "mainType": "tonkotsu",
+            "secondaryType": "tantanmen"
+          },
+          "d": {
+            "mainType": "miso",
+            "secondaryType": "tsukemen"
+          }
+        },
+        "ja": {
+          "text": "公園に白い石がいくつか落ちている。何を思う？",
+          "choices": {
+            "a": "葉っぱを足せば、小さなおにぎり屋さんが開けそう",
+            "b": "道の真ん中のひとつ、誰かがつまずく前によけよう",
+            "c": "水でぬらすと色はどう変わる？　一つずつ見てみたい",
+            "d": "友だちと一つずつ選んで、似た形を探したい"
+          }
+        },
+        "en": {
+          "text": "You spot a handful of white pebbles in the park. What crosses your mind?",
+          "choices": {
+            "a": "Add a leaf and I've got a tiny rice-ball shop",
+            "b": "Better move that one off the path before someone trips",
+            "c": "I wonder how each one changes color when it's wet",
+            "d": "We could each pick one and hunt for its twin"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "tantanmen",
+            "secondaryType": "toripaitan"
+          },
+          "b": {
+            "mainType": "tsukemen",
+            "secondaryType": "tonkotsu"
+          },
+          "c": {
+            "mainType": "shio",
+            "secondaryType": "miso"
+          },
+          "d": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          }
+        },
+        "ja": {
+          "text": "待ち合わせより三十分早く着いた。どうしよう？",
+          "choices": {
+            "a": "駅前の体験コーナーに飛び入り参加",
+            "b": "ひとりで寄りたかった店へ。約束の時間には戻る",
+            "c": "出口と目印が一目で分かる写真を一枚送る",
+            "d": "いつもの場所で待ちながら、帰りの時刻も見ておく"
+          }
+        },
+        "en": {
+          "text": "You're half an hour early to meet a friend. What now?",
+          "choices": {
+            "a": "Join the drop-in workshop outside the station",
+            "b": "Visit the shop I've wanted to try solo and be back on time",
+            "c": "Send one clear photo of the exit and meeting spot",
+            "d": "Wait at our usual spot and check the timetable for later"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "b": {
+            "mainType": "shoyu",
+            "secondaryType": "aburasoba"
+          },
+          "c": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          },
+          "d": {
+            "mainType": "shio",
+            "secondaryType": "toripaitan"
+          }
+        },
+        "ja": {
+          "text": "空っぽの冷蔵庫で、仲間と夜食を作ることに。",
+          "choices": {
+            "a": "全員の分のごはん茶碗を出して「何人前いける？」",
+            "b": "常備してある乾物で、いつもの一品を作る",
+            "c": "見たことのない缶詰を開ける役に立候補",
+            "d": "おいしそうな材料を二つだけ選ぶ"
+          }
+        },
+        "en": {
+          "text": "You and a few friends are making a late snack from a nearly empty fridge.",
+          "choices": {
+            "a": "Set out a bowl for everyone. “How many servings can we make?”",
+            "b": "Make my trusty standby with what's in the pantry",
+            "c": "Volunteer to open the mystery can",
+            "d": "Pick the two ingredients that would taste best together"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "tonkotsu",
+            "secondaryType": "miso"
+          },
+          "b": {
+            "mainType": "aburasoba",
+            "secondaryType": "shoyu"
+          },
+          "c": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "d": {
+            "mainType": "toripaitan",
+            "secondaryType": "shio"
+          }
+        },
+        "ja": {
+          "text": "お店でもらったスタンプカード、どう使う？",
+          "choices": {
+            "a": "日付の並びを眺めながら、最後の一マスまでためる",
+            "b": "満杯になったら、裏に脚を描いて謎の生き物にする",
+            "c": "お気に入りのお店の一枚だけ、財布の奥にしまう",
+            "d": "ためている友だちと一緒のとき、会計をまとめてあげる"
+          }
+        },
+        "en": {
+          "text": "A shop hands you a stamp card. What's your style?",
+          "choices": {
+            "a": "Fill it to the last square and enjoy the little trail of dates",
+            "b": "When it's full, draw legs on the back and turn it into a creature",
+            "c": "Keep just the one from my favorite shop in a special pocket",
+            "d": "Help a friend who's collecting stamps by ordering together"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "tsukemen",
+            "secondaryType": "tantanmen"
+          },
+          "b": {
+            "mainType": "miso",
+            "secondaryType": "tonkotsu"
+          },
+          "c": {
+            "mainType": "aburasoba",
+            "secondaryType": "shio"
+          },
+          "d": {
+            "mainType": "shoyu",
+            "secondaryType": "toripaitan"
+          }
+        },
+        "ja": {
+          "text": "誕生日のお祝い、してもらうならどんな形がうれしい？",
+          "choices": {
+            "a": "二人でゆっくり食べて、普段できない話をする",
+            "b": "みんなで鍋を囲んで、締めまでだらだら過ごす",
+            "c": "宝探しでプレゼントの場所を当てる",
+            "d": "毎年恒例のケーキ。いつもの箱を見ただけでうれしい"
+          }
+        },
+        "en": {
+          "text": "What kind of birthday celebration would make your day?",
+          "choices": {
+            "a": "Dinner for two with time for a proper conversation",
+            "b": "A tableful of friends lingering over the last bites of hot pot",
+            "c": "A treasure hunt that leads me to the present",
+            "d": "Our yearly cake. Even the familiar box makes me happy"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "shio",
+            "secondaryType": "miso"
+          },
+          "b": {
+            "mainType": "toripaitan",
+            "secondaryType": "aburasoba"
+          },
+          "c": {
+            "mainType": "tonkotsu",
+            "secondaryType": "shoyu"
+          },
+          "d": {
+            "mainType": "tantanmen",
+            "secondaryType": "tsukemen"
+          }
+        },
+        "ja": {
+          "text": "お出かけが終わり、グループに送る最後の一通は？",
+          "choices": {
+            "a": "「集合写真ここです」リンクを一つ、分かりやすく",
+            "b": "「足、平気だった？」歩き疲れてた人にひと言",
+            "c": "「次に備えて、今日うまくいった段取りをメモしたよ」",
+            "d": "「来月の面白そうなイベント見つけた！」"
+          }
+        },
+        "en": {
+          "text": "The outing is over. What's your last message to the group?",
+          "choices": {
+            "a": "“Group photo here,” with one easy-to-find link",
+            "b": "“How's your foot?” to the friend who looked tired",
+            "c": "“I wrote down what worked so we're set for next time.”",
+            "d": "“I just found something fun for next month!”"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "shoyu": {
+        "displayName": "醤油ラーメン",
+        "visualKey": "ramen-shoyu",
+        "variations": {
+          "a": {
+            "body": "友だちが久しぶりに遊びに来た日、あなたは前と同じ湯のみにお茶を注ぎます。相手が「あ、これまだあるんだ」と笑う。その瞬間がちょっとうれしい。\n\n新しい話を安心して始められるのは、変わらず置いておけるものを、あなたが覚えているから。"
+          },
+          "b": {
+            "body": "お店を決めるグループチャットに、あなたが送るのは「あそこ、まだやってるよ」。予約の電話をしたら店主さんに声まで覚えられていました。\n\nいつもの場所がみんなの場所になっている。あなたの好きなものには、そんなふうに人が集まります。"
+          },
+          "c": {
+            "body": "毎年同じ場所で写真を撮るあなた。見返して笑うのは、背の順がひっくり返った年や、一人だけ長靴で来た年。同じ構図だから、ちいさな変化がちゃんと見えます。\n\n今年も撮影係を引き受けたら、一枚は自分も入ってね。"
+          }
+        },
+        "mottos": [
+          "いつもの席で、新しい話を。",
+          "ただいまに合う味でいたい。",
+          "定番にも、うちの味がある。"
+        ],
+        "good": {
+          "typeId": "aburasoba",
+          "reason": "油そばが思いついた新しい遊びを、来年もやろうと覚えているのがあなた。二人の思いつきが恒例行事になります。"
+        },
+        "bad": {
+          "typeId": "tantanmen",
+          "reason": "いつものお店に向かうあなたの横で、担々麺はもう新店の列。今日はどっちの日か、出発前に決めれば迷子はゼロ。"
+        }
+      },
+      "shio": {
+        "displayName": "塩ラーメン",
+        "visualKey": "ramen-shio",
+        "variations": {
+          "a": {
+            "body": "集合の案内が長文で流れてきたとき、あなたが返したのは「つまり西口に十時だね」。遅れそうな人が、その一行だけスクショして走っていきます。\n\n何を残せば伝わるかを見つけるのが得意。すっきりしたひと言には、ちゃんと人への親切が溶けています。"
+          },
+          "b": {
+            "body": "机のうえにあるのは、よく書けるペン一本。貸してと言われたら、迷わずそれを渡せます。あれこれ試して最後に残った一本だから。\n\nあなたの「これでいいよ」を、周りはだんだん信用するようになります。"
+          },
+          "c": {
+            "body": "写真を撮る前に、画面の端に映った紙袋をそっとどけるあなた。撮れた一枚では、湯気の形までよく見えます。\n\n目立たせたいもののために、余白をひとつ作れる人。あなたと話すと頭の中にも少し空きができます。"
+          }
+        },
+        "mottos": [
+          "ひとつ減らして、ちょうどいい。",
+          "用件は一行、気持ちはたっぷり。",
+          "空いてる棚も、いい棚だ。"
+        ],
+        "good": {
+          "typeId": "toripaitan",
+          "reason": "鶏白湯が見つけた小さな困りごとに、あなたが分かりやすい解決策をひとつ。押しつけない気配りが二人の得意技です。"
+        },
+        "bad": {
+          "typeId": "aburasoba",
+          "reason": "「もう一つ足そう」と言う油そばと、「一つ引こう」と言うあなた。元の案を一枚残して試すと、どちらの発見も楽しめます。"
+        }
+      },
+      "miso": {
+        "displayName": "味噌ラーメン",
+        "visualKey": "ramen-miso",
+        "variations": {
+          "a": {
+            "body": "予定より一人多く来た夕ごはん。あなたは「お皿は違う柄でもいいよね」と、楽しそうに戸棚を開けます。おかげでその人は、遅れて来た言い訳をしなくて済みました。\n\n一緒に食べる人が増えると、自分の一杯までおいしくなる人です。"
+          },
+          "b": {
+            "body": "話の輪に入りそびれている人がいたら、「そういえば、あのとき何があったんだっけ？」と、その人がよく知っている話を振ります。\n\n気づけばその人がいちばん笑ってしゃべっている。あなたの名司会ぶりには、普段だれも気づきません。"
+          },
+          "c": {
+            "body": "旅の思い出を聞くと、名所より先に「全員で座れたあのベンチ」が出てきます。ぎゅうぎゅうで開けたお弁当、最後の卵焼きをめぐるじゃんけん。\n\nあなたが覚えているのは、人数ぶんのぬくもりまで入った風景です。"
+          }
+        },
+        "mottos": [
+          "席、つめたらもう一人。",
+          "鍋は大きめにしとこう。",
+          "おかわりの分も、あります。"
+        ],
+        "good": {
+          "typeId": "tsukemen",
+          "reason": "つけ麺は輪の外で見ている人の気分が分かる相手。あなたが席を作り、相手が誘うタイミングを見てくれます。"
+        },
+        "bad": {
+          "typeId": "tonkotsu",
+          "reason": "せっかくみんな揃ったのに、豚骨ラーメンは仕上げの真っ最中。「何時に食べようか」を先に共有すると、熱々で会えます。"
+        }
+      },
+      "tonkotsu": {
+        "displayName": "豚骨ラーメン",
+        "visualKey": "ramen-tonkotsu",
+        "variations": {
+          "a": {
+            "body": "「どうやったの？」と聞かれて、あなたは昨日と今日の二枚の写真を見せます。ほとんど同じに見えるけれど、今日は角まできれいに折れている。\n\nその差を見つけてちょっとうれしくなるから、何度だって続けられます。積み重ねた時間が、いつの間にか味になる人です。"
+          },
+          "b": {
+            "body": "上手になった手品を披露するのは十秒。その十秒のために、何度カードを床から拾ったかは、あなたと机の下だけの秘密です。\n\n「もう一回！」の声に、思わず口角が上がります。よし、拾ったかいがあった。"
+          },
+          "c": {
+            "body": "初挑戦がうまくいかなかった夜、あなたは片づけながら「次は火を少し弱く」とメモ。翌日、台所へ戻る足取りは軽い。\n\n失敗が続きのある話になるのが、あなたのよさ。出来上がったら、最初の一口はぜひ自分に。"
+          }
+        },
+        "mottos": [
+          "昨日より、ひと煮立ち。",
+          "できた、の先にもう一回。",
+          "近道にも、下ごしらえがある。"
+        ],
+        "good": {
+          "typeId": "tantanmen",
+          "reason": "担々麺が勢いよく始めた企画を、あなたが繰り返せる形に仕上げます。初回の熱と二回目のうまさが両方そろう組み合わせ。"
+        },
+        "bad": {
+          "typeId": "miso",
+          "reason": "もう少し詰めたいあなたと、温かいうちに集まりたい味噌ラーメン。まず試作品を一緒に囲むと、感想まで次の材料に。"
+        }
+      },
+      "tantanmen": {
+        "displayName": "担々麺",
+        "visualKey": "ramen-tantanmen",
+        "variations": {
+          "a": {
+            "body": "「やってみたい人？」に、ほぼ反射で手が上がります。実はそのあと、手を上げたまま説明を聞いている。\n\nでもあなたが先に失敗して笑えると、二人目が安心して手を上げます。一歩目にちょうどいい辛さを足せる人です。"
+          },
+          "b": {
+            "body": "帰り道に新しい階段を見つけて、気づけばもう三段目。上にあったのは普通の駐輪場。でも夕焼けがよく見えたので、今日の探検は大成功。\n\nあなたが面白がると、通い慣れた道にもまだ続きができます。"
+          },
+          "c": {
+            "body": "誰も使い方を知らない楽器が一つ。あなたが鳴らした第一声は、妙に渋い「ボン」。空気がほぐれて、そこから全員の即興演奏が始まります。\n\n勇気が必要なのは、上手に弾くことより、最初の音を出すことだと知っています。"
+          }
+        },
+        "mottos": [
+          "最初のひと口、私いきます。",
+          "気になる角は、曲がってみる。",
+          "一歩目は、ちょっと辛口。"
+        ],
+        "good": {
+          "typeId": "tonkotsu",
+          "reason": "あなたの「やってみよう」を、豚骨ラーメンは翌日も覚えています。勢いで始めた趣味がちゃんと続く相手です。"
+        },
+        "bad": {
+          "typeId": "shoyu",
+          "reason": "今すぐ別の道へ行きたいあなたと、いつもの道も楽しみたい醤油ラーメン。寄り道のあと合流する場所を決めると、両方の話を持ち寄れます。"
+        }
+      },
+      "tsukemen": {
+        "displayName": "つけ麺",
+        "visualKey": "ramen-tsukemen",
+        "variations": {
+          "a": {
+            "body": "仲よくなるまで、ちょっと時間をかける人。でも一度打ち解けた相手には、かなり濃い。大勢の前で言えなかった冗談が、帰りの駅までの二人きりの道でぽんぽん出てきます。\n\nあなたと仲よくなる楽しみは、その帰り道を知ることかもしれません。"
+          },
+          "b": {
+            "body": "友だちと出かけても、本屋の入口でいったん解散。三十分後には、相手に見せたい本を二冊も抱えています。\n\nそれぞれの時間がある方が、合流してからの話はおいしくなる。あなたはその配分をよく知っています。"
+          },
+          "c": {
+            "body": "メッセージの返事は短め。でも、数週間前に相手が好きだと言った映画が再上映されると、上映時間つきで知らせます。\n\nいつも隣にいなくても、相手の言葉はしっかり持って帰っている。ほどよい距離にいる、頼もしい味方です。"
+          }
+        },
+        "mottos": [
+          "距離感も、味のうち。",
+          "ひとり分の時間、ふたり分の話。",
+          "つける深さは、自分で決める。"
+        ],
+        "good": {
+          "typeId": "miso",
+          "reason": "味噌ラーメンは、遅れても戻れる席を作ってくれる人。自分のタイミングで輪に入れるから、あなたの冗談もよく出ます。"
+        },
+        "bad": {
+          "typeId": "toripaitan",
+          "reason": "ひとりで考えたいときほど鶏白湯は心配しがち。「夕方には話したい」と伝えれば、その時間にぴったりお茶が出てきます。"
+        }
+      },
+      "aburasoba": {
+        "displayName": "油そば",
+        "visualKey": "ramen-aburasoba",
+        "variations": {
+          "a": {
+            "body": "空き箱と輪ゴムがあったら、あなたにはもう楽器に見えています。最初の曲が一音しかなくても、二本目の輪ゴムをかければ続きが作れる。\n\n手もとにあるもの同士を引き合わせて、どちらも知らなかった使い道を見つける人です。"
+          },
+          "b": {
+            "body": "冷蔵庫のはんぱな具材が、あなたの前では「あと一品」の主役になります。うまくいった日は家族から名前を聞かれて困ります。今生まれた料理だから。\n\n次も同じ味になるかは謎。でも冷蔵庫を開けるたび、また発明できるのが楽しい。"
+          },
+          "c": {
+            "body": "会議で離れた席から出た二つの意見を、気づけば一枚の絵にしています。犬の散歩と商店街の地図から、犬目線のお店案内ができあがり。\n\n面白いところだけ拾って混ぜたら、思いついた本人たちまで驚いています。"
+          }
+        },
+        "mottos": [
+          "混ぜた先で会いましょう。",
+          "たぶん合う。まず一口。",
+          "余りものは、発明の種。"
+        ],
+        "good": {
+          "typeId": "shoyu",
+          "reason": "どんなに混ぜても、醤油ラーメンが戻れる基本を覚えてくれています。思いきった新作を試せる、頼れる味見係です。"
+        },
+        "bad": {
+          "typeId": "shio",
+          "reason": "足してみたいあなたと、引き算が得意な塩ラーメン。最後の一口を相手にまかせると、楽しい発明がすっきりまとまります。"
+        }
+      },
+      "toripaitan": {
+        "displayName": "鶏白湯ラーメン",
+        "visualKey": "ramen-toripaitan",
+        "variations": {
+          "a": {
+            "body": "話の途中で友だちの声が少しかすれたら、次にテーブルに戻るときにはお水を二つ持っています。「自分のついで」と言うけれど、そのついでが絶妙です。\n\n空気を大きく変えずに、誰かの居心地だけをそっとよくできます。"
+          },
+          "b": {
+            "body": "元気のない人に「どうしたの」と何度も聞くかわりに、あなたは面白い形のパンの写真を一枚送ります。返事はスタンプ一個。それだけで、今日は少し通じたと分かります。\n\nいつものやり取りを、相手が乗れる温度にして渡すのが上手です。"
+          },
+          "c": {
+            "body": "帰る人が玄関で靴を履いているあいだに、あなたは濡れた傘をさっと袋に入れて渡します。お礼を言おうと振り向く頃には、もう後ろの人の靴べらを探しています。\n\n誰かの小さな「困った」によく気づく人。自分の靴べらも、お忘れなく。"
+          }
+        },
+        "mottos": [
+          "気づいたら、お茶をもう一杯。",
+          "気配りは、小声くらいがいい。",
+          "温め直せば、まだおいしい。"
+        ],
+        "good": {
+          "typeId": "shio",
+          "reason": "あなたの小さな合図に、塩ラーメンはひと言で応えてくれます。二人で動くと、みんなが楽なのにとても静か。"
+        },
+        "bad": {
+          "typeId": "tsukemen",
+          "reason": "心配で二度目の連絡をしそうなとき、つけ麺は大事な返事をゆっくり考え中かも。一杯ぶん待ってみると、濃い返事が届きます。"
+        }
+      }
+    },
+    "en": {
+      "shoyu": {
+        "displayName": "Shoyu Ramen",
+        "visualKey": "ramen-shoyu",
+        "variations": {
+          "a": {
+            "body": "An old friend visits. You pour tea into the mug they used last time. “You still have this!” they say, and that's the moment you were hoping for.\n\nYou remember which little things to keep the same so that even a brand-new story has somewhere familiar to begin."
+          },
+          "b": {
+            "body": "You suggest the old place in the group chat. When you call to book, the owner recognizes your voice.\n\nSomewhere along the way, your favorite spot became everybody's favorite spot. That's the sort of regular you are."
+          },
+          "c": {
+            "body": "You take the same group photo every year. One year the shortest kid overtakes everybody. Another year one person turns up in rain boots. The familiar framing makes every change stand out.\n\nSet the timer for one shot this year. You belong in the picture too."
+          }
+        },
+        "mottos": [
+          "Same table, new stories.",
+          "Something that tastes like coming home.",
+          "Even a classic has a house recipe."
+        ],
+        "good": {
+          "typeId": "aburasoba",
+          "reason": "Aburasoba invents the game. You're the one who remembers to bring it back next year. Together you start traditions."
+        },
+        "bad": {
+          "typeId": "tantanmen",
+          "reason": "You're already heading for the usual place when Tantanmen joins the line at the new one. Pick whose turn it is before setting off."
+        }
+      },
+      "shio": {
+        "displayName": "Shio Ramen",
+        "visualKey": "ramen-shio",
+        "variations": {
+          "a": {
+            "body": "A long message about tomorrow's outing lands in the chat. You reply, “West exit at ten, then.” Someone running late screenshots just that line and catches their train.\n\nYou know what a person needs to carry with them, and how much lighter you can make it."
+          },
+          "b": {
+            "body": "There's one pen on your desk. Somebody needs to borrow one, and you hand it over without hesitation. You've tried a drawerful. This is the one that stayed.\n\nPeople learn to take your “this one works” as a rather good recommendation."
+          },
+          "c": {
+            "body": "Before taking the picture, you slide a paper bag out of the corner of the frame. Now you can see the curls of steam above the cup.\n\nYou make room for the thing worth noticing. Conversations with you can clear a little space in a busy head, too."
+          }
+        },
+        "mottos": [
+          "One less thing. Just right.",
+          "One line can say plenty.",
+          "An empty shelf earns its keep."
+        ],
+        "good": {
+          "typeId": "toripaitan",
+          "reason": "Tori Paitan spots the small difficulty. You have one clear fix. Together you can help without making a fuss."
+        },
+        "bad": {
+          "typeId": "aburasoba",
+          "reason": "Aburasoba wants one more ingredient just as you're taking one away. Save a copy of the original and try both versions."
+        }
+      },
+      "miso": {
+        "displayName": "Miso Ramen",
+        "visualKey": "ramen-miso",
+        "variations": {
+          "a": {
+            "body": "Dinner has one more guest than planned. “You don't mind a mismatched plate, do you?” you say, already reaching into the cupboard. The newcomer never has to explain why they're late.\n\nAn extra person at the table actually makes your own dinner taste better."
+          },
+          "b": {
+            "body": "When someone's hovering outside the conversation, you ask about something you know they know by heart. A minute later they're telling the story and laughing the loudest.\n\nNobody notices who's hosting. That's how good you are at it."
+          },
+          "c": {
+            "body": "Ask about the trip and you'll bring up that bench everyone managed to squeeze onto before mentioning any landmarks. You still remember playing rock-paper-scissors for the last bit of omelet.\n\nYou measure a good day by who got to share it."
+          }
+        },
+        "mottos": [
+          "Scoot over. There's room for one more.",
+          "Better get the bigger pot.",
+          "There's enough for seconds."
+        ],
+        "good": {
+          "typeId": "tsukemen",
+          "reason": "Tsukemen knows what it feels like to watch from the edge. You make room, and they know just when to extend the invitation."
+        },
+        "bad": {
+          "typeId": "tonkotsu",
+          "reason": "Everybody's here while Tonkotsu is still perfecting the last detail. Agree on dinner time early and you can all catch it piping hot."
+        }
+      },
+      "tonkotsu": {
+        "displayName": "Tonkotsu Ramen",
+        "visualKey": "ramen-tonkotsu",
+        "variations": {
+          "a": {
+            "body": "“How did you do that?” You show yesterday's photo and today's. They look almost identical, except this time the corner folds perfectly flat.\n\nSpotting that tiny difference gives you the itch to try again. Hours of practice have a way of turning into something you can taste."
+          },
+          "b": {
+            "body": "The card trick takes ten seconds. Only you and the floor under your desk know how often you dropped the deck to get there.\n\nThen someone calls out, “Again!” and you grin. Worth every single trip to the floor."
+          },
+          "c": {
+            "body": "The first batch goes wrong. As you wash up, you jot down “lower heat next time.” By tomorrow you're eager to get back to the kitchen.\n\nIn your hands a flop becomes an unfinished story. When it comes out right, save the first taste for yourself."
+          }
+        },
+        "mottos": [
+          "One simmer better than yesterday.",
+          "Got it. Now for one more try.",
+          "Even a shortcut takes prep."
+        ],
+        "good": {
+          "typeId": "tantanmen",
+          "reason": "Tantanmen gets the first event off the ground. You make it good enough to run a second time. A great opening night gets a sequel."
+        },
+        "bad": {
+          "typeId": "miso",
+          "reason": "You want one more tweak while Miso wants everyone around the table. Share a test batch and let their reactions inform the next one."
+        }
+      },
+      "tantanmen": {
+        "displayName": "Tantanmen",
+        "visualKey": "ramen-tantanmen",
+        "variations": {
+          "a": {
+            "body": "Your hand shoots up at “Who wants to try?” The rest of the instructions arrive while it's still in the air.\n\nIf the first attempt goes sideways, you can laugh. That's usually all the person behind you needs to raise a hand, too."
+          },
+          "b": {
+            "body": "You spot a new flight of steps on the way home. You're three steps up before you've decided to climb. The top is just a bike rack, but the sunset is fantastic.\n\nWith you along, even the regular route home can have a bonus level."
+          },
+          "c": {
+            "body": "Nobody knows how to play the instrument. You coax out a surprisingly dignified bonk. The room relaxes, and a minute later everybody's improvising.\n\nIt's the first sound that takes nerve. You've got that bit covered."
+          }
+        },
+        "mottos": [
+          "First bite? That's me.",
+          "Interesting corner? Turn it.",
+          "First steps like a little heat."
+        ],
+        "good": {
+          "typeId": "tonkotsu",
+          "reason": "Tonkotsu remembers your enthusiastic “Let's do it!” the next morning. With them, a whim can turn into an actual hobby."
+        },
+        "bad": {
+          "typeId": "shoyu",
+          "reason": "You want the side street while Shoyu is enjoying the familiar walk. Pick a meeting spot and you'll both have a story when you get there."
+        }
+      },
+      "tsukemen": {
+        "displayName": "Tsukemen",
+        "visualKey": "ramen-tsukemen",
+        "variations": {
+          "a": {
+            "body": "You take a little while to warm up. Once you do, there's real depth. All the jokes you kept to yourself at the party come tumbling out on the walk to the station with one friend.\n\nGetting to know you means getting invited on that walk."
+          },
+          "b": {
+            "body": "You and a friend split up at the bookshop door. Half an hour later, you're back with two books you can't wait to show them.\n\nA bit of time apart gives you more to share when you meet again. You've got the proportions just right."
+          },
+          "c": {
+            "body": "Your replies tend to be short. Yet when a friend's favorite film gets a revival, you're the one who sends the showtimes. They mentioned it once, weeks ago.\n\nYou don't have to stay beside someone all day to carry their words home."
+          }
+        },
+        "mottos": [
+          "A little space is part of the flavor.",
+          "Time alone, stories for two.",
+          "I'll decide how deep to dip."
+        ],
+        "good": {
+          "typeId": "miso",
+          "reason": "Miso saves you a seat even when you turn up late. Joining in on your own terms brings out your funniest material."
+        },
+        "bad": {
+          "typeId": "toripaitan",
+          "reason": "Tori Paitan may worry just when you need quiet. Say you'd love to talk later, and there's likely to be tea ready on the dot."
+        }
+      },
+      "aburasoba": {
+        "displayName": "Abura Soba",
+        "visualKey": "ramen-aburasoba",
+        "variations": {
+          "a": {
+            "body": "Give you a box and a rubber band and you've already got an instrument. The first song might have one note, but a second rubber band fixes that.\n\nYou're good at introducing ordinary objects to each other and discovering a job neither knew it could do."
+          },
+          "b": {
+            "body": "The odds and ends in the fridge turn into a side dish at your hands. When someone asks its name, you're stumped. It didn't exist five minutes ago.\n\nCan you make it exactly the same next time? Who knows. Opening the fridge is half the fun."
+          },
+          "c": {
+            "body": "Two ideas come from opposite ends of the table. You sketch them together. A dog walk and a shopping map become a dog's-eye guide to the neighborhood.\n\nEven the two people who made the suggestions want to know what happens next."
+          }
+        },
+        "mottos": [
+          "Meet you after the mix.",
+          "Might work. Let's taste it.",
+          "Leftovers are inventions in waiting."
+        ],
+        "good": {
+          "typeId": "shoyu",
+          "reason": "Shoyu remembers the original recipe no matter how much you remix it. With a taste tester like that, you can afford to experiment."
+        },
+        "bad": {
+          "typeId": "shio",
+          "reason": "You love adding one last thing. Shio knows what to leave out. Give them the final taste and your wild idea can find its balance."
+        }
+      },
+      "toripaitan": {
+        "displayName": "Tori Paitan Ramen",
+        "visualKey": "ramen-toripaitan",
+        "variations": {
+          "a": {
+            "body": "A friend's voice catches in the middle of a story. Next time you come back to the table, you've brought two waters. “I was getting one anyway.” Somehow your timing is always just right.\n\nYou can make one person more comfortable without making the whole room turn and look."
+          },
+          "b": {
+            "body": "A friend seems low. You send a photo of a bread roll shaped like a slipper. One little sticker comes back. For today that's a whole conversation.\n\nYou have a knack for making ordinary contact easy to accept, whatever sort of day someone's having."
+          },
+          "c": {
+            "body": "While a guest ties their shoes, you slip their wet umbrella into a bag. By the time they turn to say thanks, you're looking for a shoehorn for the next person.\n\nSmall snags rarely get past you. Remember to leave a shoehorn for yourself, too."
+          }
+        },
+        "mottos": [
+          "Noticed your cup was empty.",
+          "Kindness has an indoor voice.",
+          "A little warmth goes a long way."
+        ],
+        "good": {
+          "typeId": "shio",
+          "reason": "Shio picks up your tiny signal and answers in a word. Working together, you can make things easier for everybody in near silence."
+        },
+        "bad": {
+          "typeId": "tsukemen",
+          "reason": "While you're considering a second message, Tsukemen may be composing a thoughtful first reply. Give them a cup of tea's worth of time."
+        }
+      }
+    }
+  }
+}

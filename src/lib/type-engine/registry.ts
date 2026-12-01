@@ -1,3 +1,7 @@
+import { RAMEN_QUIZ_ID } from "@/data/quizzes/ramen/definition";
+import { ramenQuizJa } from "@/data/quizzes/ramen/ja";
+import { ramenQuizEn } from "@/data/quizzes/ramen/en";
+import { getRamenResultContent } from "@/data/quizzes/ramen/results";
 import { GEM_QUIZ_ID } from "@/data/quizzes/gem/definition";
 import { gemQuizJa } from "@/data/quizzes/gem/ja";
 import { gemQuizEn } from "@/data/quizzes/gem/en";
@@ -68,6 +72,7 @@ const QUIZZES: Record<string, Partial<Record<Locale, Quiz>>> = {
   [HOUSE_CAT_QUIZ_ID]: { ja: houseCatQuizJa, en: houseCatQuizEn },
   [DOG_QUIZ_ID]: { ja: dogQuizJa, en: dogQuizEn },
   [CAR_QUIZ_ID]: { ja: carQuizJa, en: carQuizEn },
+  [RAMEN_QUIZ_ID]: { ja: ramenQuizJa, en: ramenQuizEn },
   [GEM_QUIZ_ID]: { ja: gemQuizJa, en: gemQuizEn },
 };
 
@@ -91,6 +96,7 @@ const RESULT_CONTENT: Record<
   [HOUSE_CAT_QUIZ_ID]: { ja: getHouseCatResultContent("ja"), en: getHouseCatResultContent("en") },
   [DOG_QUIZ_ID]: { ja: getDogResultContent("ja"), en: getDogResultContent("en") },
   [CAR_QUIZ_ID]: { ja: getCarResultContent("ja"), en: getCarResultContent("en") },
+  [RAMEN_QUIZ_ID]: { ja: getRamenResultContent("ja"), en: getRamenResultContent("en") },
   [GEM_QUIZ_ID]: { ja: getGemResultContent("ja"), en: getGemResultContent("en") },
 };
 
