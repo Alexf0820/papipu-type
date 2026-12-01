@@ -18,9 +18,9 @@
     "test:scaffold": "node --test scripts/create-quiz.test.mjs"
   },
   "dependencies": {
-    "next": "16.3.0",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
   },
   "devDependencies": {
     "@expo-google-fonts/zen-maru-gothic": "0.4.2",
@@ -29,10 +29,18 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.3.0",
-    "sharp": "0.35.3",
+    "eslint-config-next": "16.4.6",
+    "sharp": "0.35.6",
     "tailwindcss": "^4.3.3",
     "typescript": "^5",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.10"
+    },
+    "minimatch@3": {
+      "brace-expansion": "1.1.21"
+    }
   }
 }
