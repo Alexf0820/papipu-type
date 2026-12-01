@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const dogResultContentJa: QuizResultContent = {
   "shiba": {
-    "displayName": "帰り道だけ聞こえない柴犬",
+    "displayName": "柴犬",
     "visualKey": "dog-shiba",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "golden": {
-    "displayName": "来客を全員親友だと思っているゴールデン",
+    "displayName": "ゴールデン・レトリーバー",
     "visualKey": "dog-golden",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "chihuahua": {
-    "displayName": "毛布から鼻だけ出すチワワ",
+    "displayName": "チワワ",
     "visualKey": "dog-chihuahua",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "beagle": {
-    "displayName": "落ち葉を尾行するビーグル",
+    "displayName": "ビーグル",
     "visualKey": "dog-beagle",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "collie": {
-    "displayName": "ボール整列係のボーダーコリー",
+    "displayName": "ボーダー・コリー",
     "visualKey": "dog-collie",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "papillon": {
-    "displayName": "拍手でもう一芸のパピヨン",
+    "displayName": "パピヨン",
     "visualKey": "dog-papillon",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "shihtzu": {
-    "displayName": "あごのせ昼寝のシーズー",
+    "displayName": "シーズー",
     "visualKey": "dog-shihtzu",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const dogResultContentJa: QuizResultContent = {
     }
   },
   "dachshund": {
-    "displayName": "すきま救出隊のダックス",
+    "displayName": "ダックスフンド",
     "visualKey": "dog-dachshund",
     "variations": {
       "a": {

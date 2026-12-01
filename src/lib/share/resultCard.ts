@@ -33,7 +33,7 @@ export function resultCardMotto(locale: Locale, motto: string) {
 }
 
 export function resultCardPaths(locale: Locale, quizId: string, card: string) {
-  const imageVersion = quizId === "car" || quizId === "gem" ? 3 : 2;
+  const imageVersion = ["house-cat", "dog", "car", "gem"].includes(quizId) ? 3 : 2;
   return {
     result: `/${locale}/${quizId}/r/${card}`,
     image: `/share/${quizId}/${locale}/${card}.jpg?v=${imageVersion}`,

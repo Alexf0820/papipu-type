@@ -144,6 +144,8 @@ and choice text, Main/Secondary assignments, and JA/EN result content. Each
 result includes its display name, visual key, variations `a/b/c`, three
 mottos, and GOOD/BAD compatibility entries.
 
+In both languages, use the plain type name for `displayName` (e.g. 三毛猫 / Calico, 柴犬 / Shiba Inu). Describe gestures, habits and personality in the result story. Use the same type name on results, compatibility headings and share cards.
+
 ```bash
 npm run import-quiz-content -- sushi
 ```

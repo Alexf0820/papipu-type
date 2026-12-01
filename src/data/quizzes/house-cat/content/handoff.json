@@ -1308,7 +1308,7 @@
   "results": {
     "ja": {
       "keyboard": {
-        "displayName": "キーボード占領猫",
+        "displayName": "茶トラ",
         "visualKey": "house-cat-keyboard",
         "variations": {
           "a": {
@@ -1328,15 +1328,15 @@
         ],
         "good": {
           "typeId": "greeter",
-          "reason": "前足で変な文字を打っても、玄関お見送り猫だけは「おかえり！」の返事をくれます。会話の始め方を選ばない二匹。"
+          "reason": "前足で変な文字を打っても、白黒ハチワレだけは「おかえり！」の返事をくれます。会話の始め方を選ばない二匹。"
         },
         "bad": {
           "typeId": "lookout",
-          "reason": "窓辺の観察猫が鳥を数えている目の前に、ごろん。あなたを一羽に数えるかどうかで、調査が止まりました。"
+          "reason": "サバトラが鳥を数えている目の前に、ごろん。あなたを一羽に数えるかどうかで、調査が止まりました。"
         }
       },
       "greeter": {
-        "displayName": "玄関お見送り猫",
+        "displayName": "白黒ハチワレ",
         "visualKey": "house-cat-greeter",
         "variations": {
           "a": {
@@ -1356,15 +1356,15 @@
         ],
         "good": {
           "typeId": "keyboard",
-          "reason": "キーボード占領猫の派手なお出迎えに、あなたのしっぽがそっと続きます。帰宅した人は二回うれしい。"
+          "reason": "茶トラの派手なお出迎えに、あなたのしっぽがそっと続きます。帰宅した人は二回うれしい。"
         },
         "bad": {
           "typeId": "kneader",
-          "reason": "あなたは靴が見えたら出発の合図。毛布ふみふみ猫は、ちょうど座り心地が仕上がったところ。玄関とソファで別々の式典が始まります。"
+          "reason": "あなたは靴が見えたら出発の合図。グレー白猫は、ちょうど座り心地が仕上がったところ。玄関とソファで別々の式典が始まります。"
         }
       },
       "box": {
-        "displayName": "段ボール即入居猫",
+        "displayName": "三毛猫",
         "visualKey": "house-cat-box",
         "variations": {
           "a": {
@@ -1384,15 +1384,15 @@
         ],
         "good": {
           "typeId": "sprinter",
-          "reason": "あなたが新居に裏口を作れば、深夜の運動会猫が試走を担当。段ボール一個で、秘密のサーキットが開通します。"
+          "reason": "あなたが新居に裏口を作れば、黒猫が試走を担当。段ボール一個で、秘密のサーキットが開通します。"
         },
         "bad": {
           "typeId": "courier",
-          "reason": "あなたが入居した箱は、おみやげ配達猫がちょうど贈り物を詰める予定でした。ふたを開けた相手は、中からお辞儀されます。"
+          "reason": "あなたが入居した箱は、キジトラがちょうど贈り物を詰める予定でした。ふたを開けた相手は、中からお辞儀されます。"
         }
       },
       "lookout": {
-        "displayName": "窓辺の観察猫",
+        "displayName": "サバトラ",
         "visualKey": "house-cat-lookout",
         "variations": {
           "a": {
@@ -1412,15 +1412,15 @@
         ],
         "good": {
           "typeId": "courier",
-          "reason": "窓辺から見つけたきれいな葉っぱを教えると、おみやげ配達猫が拾いに行きます。見つける係と届ける係の名コンビ。"
+          "reason": "窓辺から見つけたきれいな葉っぱを教えると、キジトラが拾いに行きます。見つける係と届ける係の名コンビ。"
         },
         "bad": {
           "typeId": "keyboard",
-          "reason": "せっかくの観察時間にキーボード占領猫が視界の真ん中でポーズ。今日の記録には、鳥より長い「猫」の欄ができます。"
+          "reason": "せっかくの観察時間に茶トラが視界の真ん中でポーズ。今日の記録には、鳥より長い「猫」の欄ができます。"
         }
       },
       "sunbeam": {
-        "displayName": "日なた追いかけ猫",
+        "displayName": "シャム柄",
         "visualKey": "house-cat-sunbeam",
         "variations": {
           "a": {
@@ -1440,15 +1440,15 @@
         ],
         "good": {
           "typeId": "kneader",
-          "reason": "毛布ふみふみ猫が整えた場所に、あなたが午後いちばんの日差しを案内。目を開けていられないほど快適です。"
+          "reason": "グレー白猫が整えた場所に、あなたが午後いちばんの日差しを案内。目を開けていられないほど快適です。"
         },
         "bad": {
           "typeId": "sprinter",
-          "reason": "あなたの昼寝場所が、深夜の運動会猫の第3コーナーと重なりました。いつもの静けさに、時々ドドドが混じります。"
+          "reason": "あなたの昼寝場所が、黒猫の第3コーナーと重なりました。いつもの静けさに、時々ドドドが混じります。"
         }
       },
       "sprinter": {
-        "displayName": "深夜の運動会猫",
+        "displayName": "黒猫",
         "visualKey": "house-cat-sprinter",
         "variations": {
           "a": {
@@ -1468,15 +1468,15 @@
         ],
         "good": {
           "typeId": "box",
-          "reason": "段ボール即入居猫が箱にトンネルを開けた瞬間、あなたはもう反対側にいます。コース設計者も納得の試運転。"
+          "reason": "三毛猫が箱にトンネルを開けた瞬間、あなたはもう反対側にいます。コース設計者も納得の試運転。"
         },
         "bad": {
           "typeId": "sunbeam",
-          "reason": "日なた追いかけ猫がベストな寝床に着いた瞬間、あなたのスタート時間。二匹の時計、どうやら時差があります。"
+          "reason": "シャム柄がベストな寝床に着いた瞬間、あなたのスタート時間。二匹の時計、どうやら時差があります。"
         }
       },
       "kneader": {
-        "displayName": "毛布ふみふみ猫",
+        "displayName": "グレー白猫",
         "visualKey": "house-cat-kneader",
         "variations": {
           "a": {
@@ -1496,15 +1496,15 @@
         ],
         "good": {
           "typeId": "sunbeam",
-          "reason": "日なた追いかけ猫が見つけた特等席に、あなたの毛布を一枚。席がよすぎて、二匹とも予約の延長を希望しています。"
+          "reason": "シャム柄が見つけた特等席に、あなたの毛布を一枚。席がよすぎて、二匹とも予約の延長を希望しています。"
         },
         "bad": {
           "typeId": "greeter",
-          "reason": "あと三回で毛布が仕上がるところへ、玄関お見送り猫から集合のお知らせ。いい仕事をしたい気持ちは同じでも、締切が少し違います。"
+          "reason": "あと三回で毛布が仕上がるところへ、白黒ハチワレから集合のお知らせ。いい仕事をしたい気持ちは同じでも、締切が少し違います。"
         }
       },
       "courier": {
-        "displayName": "おみやげ配達猫",
+        "displayName": "キジトラ",
         "visualKey": "house-cat-courier",
         "variations": {
           "a": {
@@ -1524,17 +1524,17 @@
         ],
         "good": {
           "typeId": "lookout",
-          "reason": "窓辺の観察猫は、誰がどのおもちゃを好きか知っています。あなたが届ければ、宛先ぴったりの贈り物になります。"
+          "reason": "サバトラは、誰がどのおもちゃを好きか知っています。あなたが届ければ、宛先ぴったりの贈り物になります。"
         },
         "bad": {
           "typeId": "box",
-          "reason": "贈り物の箱を探して戻ってきたら、段ボール即入居猫がもうくつろいでいます。発送までに、まず家賃の交渉が必要です。"
+          "reason": "贈り物の箱を探して戻ってきたら、三毛猫がもうくつろいでいます。発送までに、まず家賃の交渉が必要です。"
         }
       }
     },
     "en": {
       "keyboard": {
-        "displayName": "Keyboard Cat",
+        "displayName": "Ginger Tabby",
         "visualKey": "house-cat-keyboard",
         "variations": {
           "a": {
@@ -1554,15 +1554,15 @@
         ],
         "good": {
           "typeId": "greeter",
-          "reason": "Even if your paws type pure gibberish, the Doorstep Greeter replies with a warm hello. Neither of you needs the perfect opening line."
+          "reason": "Even if your paws type pure gibberish, the tuxedo cat replies with a warm hello. Neither of you needs the perfect opening line."
         },
         "bad": {
           "typeId": "lookout",
-          "reason": "The Windowsill Lookout is counting birds when you roll into view. The survey pauses while they decide whether you count as one."
+          "reason": "The silver tabby is counting birds when you roll into view. The survey pauses while they decide whether you count as one."
         }
       },
       "greeter": {
-        "displayName": "Doorstep Greeter",
+        "displayName": "Tuxedo Cat",
         "visualKey": "house-cat-greeter",
         "variations": {
           "a": {
@@ -1582,15 +1582,15 @@
         ],
         "good": {
           "typeId": "keyboard",
-          "reason": "The Keyboard Cat makes a big show of saying hello. Your tail curls around an ankle afterward. It's a lovely double welcome."
+          "reason": "The ginger tabby makes a big show of saying hello. Your tail curls around an ankle afterward. It's a lovely double welcome."
         },
         "bad": {
           "typeId": "kneader",
-          "reason": "Shoes mean it's time for your send-off. The Blanket Baker has just finished preparing a seat. Two ceremonies begin at opposite ends of the hall."
+          "reason": "Shoes mean it's time for your send-off. The gray-and-white cat has just finished preparing a seat. Two ceremonies begin at opposite ends of the hall."
         }
       },
       "box": {
-        "displayName": "Box Inspector",
+        "displayName": "Calico",
         "visualKey": "house-cat-box",
         "variations": {
           "a": {
@@ -1610,15 +1610,15 @@
         ],
         "good": {
           "typeId": "sprinter",
-          "reason": "You put a back door in the box. The Midnight Sprinter takes the first lap. That's a whole secret racetrack for the price of a parcel."
+          "reason": "You put a back door in the box. The black cat takes the first lap. That's a whole secret racetrack for the price of a parcel."
         },
         "bad": {
           "typeId": "courier",
-          "reason": "The Toy Courier was about to wrap your new home as a gift. Whoever opens it will be greeted by a small, very polite tenant."
+          "reason": "The brown tabby was about to wrap your new home as a gift. Whoever opens it will be greeted by a small, very polite tenant."
         }
       },
       "lookout": {
-        "displayName": "Windowsill Lookout",
+        "displayName": "Silver Tabby",
         "visualKey": "house-cat-lookout",
         "variations": {
           "a": {
@@ -1638,15 +1638,15 @@
         ],
         "good": {
           "typeId": "courier",
-          "reason": "You spot the prettiest leaf from the window. The Toy Courier goes to fetch it. One excellent scout, one delighted delivery service."
+          "reason": "You spot the prettiest leaf from the window. The brown tabby goes to fetch it. One excellent scout, one delighted delivery service."
         },
         "bad": {
           "typeId": "keyboard",
-          "reason": "The Keyboard Cat poses in the middle of your view. Today's field notes end up with a longer entry for “cat” than for “birds.”"
+          "reason": "The ginger tabby poses in the middle of your view. Today's field notes end up with a longer entry for “cat” than for “birds.”"
         }
       },
       "sunbeam": {
-        "displayName": "Sunbeam Seeker",
+        "displayName": "Colorpoint Cat",
         "visualKey": "house-cat-sunbeam",
         "variations": {
           "a": {
@@ -1666,15 +1666,15 @@
         ],
         "good": {
           "typeId": "kneader",
-          "reason": "The Blanket Baker fluffs the bedding. You find the afternoon light. The result is so comfortable that neither of you can keep your eyes open."
+          "reason": "The gray-and-white cat fluffs the bedding. You find the afternoon light. The result is so comfortable that neither of you can keep your eyes open."
         },
         "bad": {
           "typeId": "sprinter",
-          "reason": "Your nap spot overlaps with turn three of the Midnight Sprinter's racetrack. The afternoon soundtrack now includes the occasional thundering lap."
+          "reason": "Your nap spot overlaps with turn three of the black cat's racetrack. The afternoon soundtrack now includes the occasional thundering lap."
         }
       },
       "sprinter": {
-        "displayName": "Midnight Sprinter",
+        "displayName": "Black Cat",
         "visualKey": "house-cat-sprinter",
         "variations": {
           "a": {
@@ -1694,15 +1694,15 @@
         ],
         "good": {
           "typeId": "box",
-          "reason": "The Box Inspector cuts a tunnel through the carton and you're already out the other side. Even the course designer approves of that test run."
+          "reason": "The calico cuts a tunnel through the carton and you're already out the other side. Even the course designer approves of that test run."
         },
         "bad": {
           "typeId": "sunbeam",
-          "reason": "The Sunbeam Seeker reaches peak napping conditions just as your race begins. Your body clocks appear to live in different time zones."
+          "reason": "The colorpoint cat reaches peak napping conditions just as your race begins. Your body clocks appear to live in different time zones."
         }
       },
       "kneader": {
-        "displayName": "Blanket Baker",
+        "displayName": "Gray-and-White Cat",
         "visualKey": "house-cat-kneader",
         "variations": {
           "a": {
@@ -1722,15 +1722,15 @@
         ],
         "good": {
           "typeId": "sunbeam",
-          "reason": "The Sunbeam Seeker finds the prime spot and you supply the blanket. Both cats would like to extend their booking."
+          "reason": "The colorpoint cat finds the prime spot and you supply the blanket. Both cats would like to extend their booking."
         },
         "bad": {
           "typeId": "greeter",
-          "reason": "Three more presses and the blanket will be perfect. Then the Doorstep Greeter calls everyone to the hall. You're both dedicated. Your deadlines differ."
+          "reason": "Three more presses and the blanket will be perfect. Then the tuxedo cat calls everyone to the hall. You're both dedicated. Your deadlines differ."
         }
       },
       "courier": {
-        "displayName": "Toy Courier",
+        "displayName": "Brown Tabby",
         "visualKey": "house-cat-courier",
         "variations": {
           "a": {
@@ -1750,11 +1750,11 @@
         ],
         "good": {
           "typeId": "lookout",
-          "reason": "The Windowsill Lookout knows who likes which toy. With you on delivery duty, every mouse finds the right doorstep."
+          "reason": "The silver tabby knows who likes which toy. With you on delivery duty, every mouse finds the right doorstep."
         },
         "bad": {
           "typeId": "box",
-          "reason": "You find the perfect gift box. The Box Inspector has already made themself comfortable inside. Shipping will have to wait for a tenancy discussion."
+          "reason": "You find the perfect gift box. The calico has already made themself comfortable inside. Shipping will have to wait for a tenancy discussion."
         }
       }
     }
