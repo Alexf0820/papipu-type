@@ -6,7 +6,7 @@ import { hasIllustratedExpression, resultCardPaths, resultCardSlug, supportsResu
 
 export function listResultCards(quizId: string, locale: Locale) {
   if (!supportsResultCards(quizId)) return [];
-  const category = HOME_QUIZZES.find((quiz) => quiz.id === quizId)?.cardTitle[locale].line1;
+  const category = HOME_QUIZZES.find((quiz) => quiz.id === quizId)?.name[locale];
   const entries = getQuizResultContent(quizId, locale);
   if (!category || !entries) return [];
 

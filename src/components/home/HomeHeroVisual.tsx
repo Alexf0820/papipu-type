@@ -5,7 +5,7 @@ const MASCOT_WIDTH = 928;
 const MASCOT_HEIGHT = 1066;
 
 const MASCOT_CLASS =
-  "mx-auto block h-auto w-full max-w-[160px] object-contain lg:max-w-[280px] lg:max-h-[300px]";
+  "mx-auto block h-auto w-full max-w-[160px] object-contain sm:max-w-[195px]";
 
 export function HomeHeroVisual() {
   return (
@@ -16,7 +16,7 @@ export function HomeHeroVisual() {
         width={MASCOT_WIDTH}
         height={MASCOT_HEIGHT}
         priority
-        sizes="(min-width: 1024px) 280px, 160px"
+        sizes="(min-width: 640px) 195px, 32vw"
         className={MASCOT_CLASS}
       />
     </div>

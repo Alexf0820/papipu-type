@@ -3,7 +3,7 @@
   "quiz": {
     "id": "ice-cream",
     "title": {
-      "ja": "アイスクリームタイプ診断",
+      "ja": "アイスクリームタイプ",
       "en": "Ice Cream Type"
     },
     "resultTypeIds": [

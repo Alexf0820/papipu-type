@@ -1,7 +1,7 @@
 import { createDonutQuiz, type DonutText } from "./definition";
 
 const DONUT_TEXT_JA: DonutText = {
-  "title": "ドーナツタイプ診断",
+  "title": "ドーナツタイプ",
   "questions": {
     "q01": {
       "text": "予定が急に空いたら？",

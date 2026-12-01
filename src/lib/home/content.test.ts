@@ -1,3 +1,6 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
 import { describe, expect, it } from "vitest";
 
 import { CAMP_GEAR_QUIZ_ID } from "@/data/quizzes/camp-gear/definition";
@@ -27,53 +30,30 @@ describe("home page content", () => {
       const quiz = getQuiz(CAMP_GEAR_QUIZ_ID, locale);
       expect(quiz?.title).toBeTruthy();
       expect(HOME_QUIZZES[0]?.description[locale]).toBeTruthy();
-      expect(HOME_QUIZZES[0]?.cardTitle[locale].line1).toBeTruthy();
-      expect(HOME_QUIZZES[0]?.cardTitle[locale].line2).toBeTruthy();
-      expect(HOME_COPY[locale].heroTitle).toBeTruthy();
       expect(HOME_COPY[locale].heroMainCta).toBeTruthy();
-      expect(HOME_COPY[locale].takeQuiz).toBeTruthy();
-      expect(HOME_COPY[locale].comingSoonLabel).toBeTruthy();
-      expect(HOME_COPY[locale].comingSoonDescription).toBeTruthy();
+      for (const entry of HOME_QUIZZES) {
+        expect(entry.name[locale]).toBeTruthy();
+        expect(entry.description[locale]).toBeTruthy();
+        expect(HOME_COPY[locale].genres[entry.genre]).toBeTruthy();
+        expect(existsSync(join(process.cwd(), "public", entry.artwork))).toBe(true);
+      }
     }
   });
 
-  it("uses the approved Spaghetti card copy and accessible labels", () => {
-    const spaghetti = HOME_QUIZZES.find((entry) => entry.id === SPAGHETTI_QUIZ_ID);
-    expect(spaghetti?.cardTitle.ja).toEqual({ line1: "スパゲッティ", line2: "タイプ診断" });
-    expect(spaghetti?.cardTitle.en).toEqual({ line1: "Spaghetti", line2: "Type" });
-    expect(spaghetti?.description.ja).toBe("もしあなたがスパゲッティだったら？");
-    expect(spaghetti?.description.en).toBe("What if you were spaghetti?");
-    expect(spaghetti?.accessibleLabel).toEqual({
-      ja: "スパゲッティタイプ診断を始める",
-      en: "Start the Spaghetti Type quiz",
-    });
+  it.each([
+    [SPAGHETTI_QUIZ_ID, "スパゲッティ", "Spaghetti", "もしあなたがスパゲッティだったら？", "What if you were spaghetti?"],
+    [SUSHI_QUIZ_ID, "お寿司", "Sushi", "もしあなたがお寿司だったら？", "What if you were sushi?"],
+    [ICE_CREAM_QUIZ_ID, "アイスクリーム", "Ice Cream", "もしあなたがアイスクリームだったら？", "What if you were ice cream?"],
+    [DONUT_QUIZ_ID, "ドーナツ", "Donut", "もしあなたがドーナツだったら？", "What if you were a donut?"],
+  ])("keeps the approved names and descriptions for %s", (id, ja, en, jaPrompt, enPrompt) => {
+    const quiz = HOME_QUIZZES.find((entry) => entry.id === id);
+    expect(quiz?.name).toEqual({ ja, en });
+    expect(quiz?.description).toEqual({ ja: jaPrompt, en: enPrompt });
   });
 
-  it("uses the approved Sushi card copy and accessible labels", () => {
-    const sushi = HOME_QUIZZES.find((entry) => entry.id === SUSHI_QUIZ_ID);
-    expect(sushi?.cardTitle.ja).toEqual({ line1: "お寿司", line2: "タイプ診断" });
-    expect(sushi?.cardTitle.en).toEqual({ line1: "Sushi", line2: "Type" });
-    expect(sushi?.description.ja).toBe("もしあなたがお寿司だったら？");
-    expect(sushi?.description.en).toBe("What if you were sushi?");
-    expect(sushi?.accessibleLabel).toEqual({ ja: "お寿司タイプ診断を始める", en: "Start the Sushi Type quiz" });
-  });
-
-  it("uses the approved Ice Cream card copy and accessible labels", () => {
-    const iceCream = HOME_QUIZZES.find((entry) => entry.id === ICE_CREAM_QUIZ_ID);
-    expect(iceCream?.cardTitle.ja).toEqual({ line1: "アイスクリーム", line2: "タイプ診断" });
-    expect(iceCream?.cardTitle.en).toEqual({ line1: "Ice Cream", line2: "Type" });
-    expect(iceCream?.description.ja).toBe("もしあなたがアイスクリームだったら？");
-    expect(iceCream?.description.en).toBe("What if you were ice cream?");
-    expect(iceCream?.accessibleLabel).toEqual({ ja: "アイスクリームタイプ診断を始める", en: "Start the Ice Cream Type quiz" });
-  });
-
-  it("uses the approved Donut card copy and accessible labels", () => {
-    const donut = HOME_QUIZZES.find((entry) => entry.id === DONUT_QUIZ_ID);
-    expect(donut?.cardTitle.ja).toEqual({ line1: "ドーナツ", line2: "タイプ診断" });
-    expect(donut?.cardTitle.en).toEqual({ line1: "Donut", line2: "Type" });
-    expect(donut?.description.ja).toBe("もしあなたがドーナツだったら？");
-    expect(donut?.description.en).toBe("What if you were a donut?");
-    expect(donut?.accessibleLabel).toEqual({ ja: "ドーナツタイプ診断を始める", en: "Start the Donut Type quiz" });
+  it("uses the branded action on every Japanese home entry point", () => {
+    expect(HOME_COPY.ja.heroMainCta).toBe("🍿 パヒプる！");
+    expect(HOME_COPY.ja.takeQuiz).toBe("パヒプる！");
   });
 
   it("uses the approved locale-specific home share copy", () => {

@@ -3,7 +3,7 @@
   "quiz": {
     "id": "donut",
     "title": {
-      "ja": "ドーナツタイプ診断",
+      "ja": "ドーナツタイプ",
       "en": "Donut Type"
     },
     "resultTypeIds": [

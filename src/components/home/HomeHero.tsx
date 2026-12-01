@@ -1,9 +1,6 @@
 import Link from "next/link";
 
-import { ParentProjectLink } from "@/components/ParentProjectLink";
 import { HomeHeroVisual } from "@/components/home/HomeHeroVisual";
-import { HomeShareAction } from "@/components/home/HomeShareAction";
-import { BRAND_WORDS } from "@/lib/brand/labels";
 import { HOME_COPY, HOME_PRIMARY_QUIZ_ID } from "@/lib/home/content";
 import type { Locale } from "@/lib/locale";
 
@@ -18,40 +15,23 @@ export function HomeHero({ locale }: HomeHeroProps) {
   const copy = HOME_COPY[locale];
 
   return (
-    <section className="relative pb-2 lg:grid lg:grid-cols-[1fr_auto] lg:items-center lg:gap-8 lg:pb-2">
-      <div className="space-y-5 text-center lg:text-left">
-        <p className="text-[11px] font-bold tracking-[0.12em] text-orange-400">
-          <ParentProjectLink className="transition hover:text-orange-500 hover:underline" />
-        </p>
-
-        <h1 className="text-balance text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-          <span className="text-[#FF4785]">{BRAND_WORDS.first}</span>{" "}
-          <span className="text-teal-600">{BRAND_WORDS.second}</span>
+    <section className="grid grid-cols-[minmax(0,1fr)_32%] items-center gap-x-2 gap-y-4 sm:gap-x-8 sm:pr-8">
+      <div>
+        <h1 className="text-[clamp(1.9rem,7vw,4rem)] font-extrabold leading-[1.09] tracking-tight text-slate-800">
+          {copy.heroTitle[0]}<br />
+          <span className="text-teal-600">{copy.heroTitle[1]}</span>
         </h1>
-
-        <div className="space-y-2">
-          <p className="text-balance text-2xl font-extrabold leading-snug text-slate-800 sm:text-3xl">
-            {copy.heroTitle}
-          </p>
-          <p className="mx-auto max-w-lg whitespace-pre-line text-[15px] leading-relaxed text-slate-600 sm:text-base lg:mx-0">
-            {copy.heroSubtitle}
-          </p>
-        </div>
-
-        <div className="flex flex-col items-center gap-3 lg:items-start">
-          <Link href={`/${locale}/${HOME_PRIMARY_QUIZ_ID}`} className={MAIN_CTA_CLASS}>
-            {copy.heroMainCta}
-          </Link>
-          <HomeShareAction locale={locale} />
-        </div>
-
-        <div className="flex justify-center pt-2 lg:hidden">
-          <HomeHeroVisual />
-        </div>
+        <p className="mt-3 max-w-lg text-sm leading-relaxed text-slate-600 sm:text-base">
+          {copy.heroSubtitle}
+        </p>
       </div>
-
-      <div className="hidden shrink-0 lg:block lg:pl-2 lg:pr-8">
+      <div className="relative isolate justify-self-center before:absolute before:inset-x-0 before:top-[18%] before:bottom-[2%] before:-z-10 before:-rotate-12 before:rounded-[46%_54%_43%_57%] before:bg-[#ffe6bd] sm:row-span-2 sm:col-start-2">
         <HomeHeroVisual />
+      </div>
+      <div className="col-span-2 sm:col-span-1 sm:col-start-1">
+        <Link href={`/${locale}/${HOME_PRIMARY_QUIZ_ID}`} className={MAIN_CTA_CLASS}>
+          {copy.heroMainCta}
+        </Link>
       </div>
     </section>
   );

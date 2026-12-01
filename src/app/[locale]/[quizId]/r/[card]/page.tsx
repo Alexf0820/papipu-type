@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { SiteHeader } from "@/components/SiteHeader";
+import { PAPIPU_ACTION } from "@/lib/brand/labels";
 import { isValidLocale } from "@/lib/locale";
 import { SITE_ORIGIN } from "@/lib/seo";
 import { resultCardMotto } from "@/lib/share/resultCard";
@@ -54,7 +55,7 @@ export default async function SharedResult({ params }: Props) {
         <Image src={image} width={1200} height={630} alt={`${name} — ${resultCardMotto(locale, motto)}`}
           unoptimized className="h-auto w-full rounded-2xl" />
         <Link href={`/${locale}/${quizId}`} className="inline-block rounded-full bg-[#FF4785] px-8 py-4 font-bold text-white">
-          {locale === "ja" ? `自分の${category}タイプも診断する` : `Find my ${category.toLowerCase()} type`}
+          {locale === "ja" ? `${category}で${PAPIPU_ACTION.ja}！` : `${PAPIPU_ACTION.en} with ${category}`}
         </Link>
       </main>
     </div>

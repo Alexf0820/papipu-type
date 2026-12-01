@@ -3,7 +3,7 @@
   "quiz": {
     "id": "pizza",
     "title": {
-      "ja": "ピザタイプ診断",
+      "ja": "ピザタイプ",
       "en": "Pizza Type"
     },
     "resultTypeIds": [

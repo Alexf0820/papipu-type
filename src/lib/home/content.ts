@@ -3,38 +3,31 @@ import { SPAGHETTI_QUIZ_ID } from "@/data/quizzes/spaghetti/definition";
 import { SUSHI_QUIZ_ID } from "@/data/quizzes/sushi/definition";
 import { ICE_CREAM_QUIZ_ID } from "@/data/quizzes/ice-cream/definition";
 import { DONUT_QUIZ_ID } from "@/data/quizzes/donut/definition";
+import { PAPIPU_ACTION } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
 
-/** Home page hero and CTA copy — separate from quiz in-flow labels. */
-export const HOME_COPY: Record<
-  Locale,
-  {
-    heroTitle: string;
-    heroSubtitle: string;
-    heroMainCta: string;
-    takeQuiz: string;
-    comingSoonLabel: string;
-    comingSoonDescription: string;
-  }
-> = {
+export const HOME_COPY = {
   ja: {
-    heroTitle: "あなたは、何タイプ？",
-    heroSubtitle:
-      "いろんなモノにたとえて、\nあなたのタイプをゆるく診断します。",
-    heroMainCta: "🍿 パピプってみる！",
-    takeQuiz: "パピプる！ →",
-    comingSoonLabel: "COMING SOON",
-    comingSoonDescription: "次のパピプを準備中！",
+    heroTitle: ["あなたは、", "何タイプ？"],
+    heroSubtitle: "8つの質問で、自分を身近なモノにたとえてみよう。",
+    heroMainCta: `🍿 ${PAPIPU_ACTION.ja}！`,
+    takeQuiz: `${PAPIPU_ACTION.ja}！`,
+    featured: "新着テーマ",
+    explore: "テーマをえらぶ",
+    all: "すべて",
+    genres: { food: "食べもの", sweets: "スイーツ", animals: "どうぶつ", objects: "モノ・道具" },
   },
   en: {
-    heroTitle: "What type are you?",
-    heroSubtitle: "Discover your type\nthrough everyday things.",
-    heroMainCta: "🍿 Let's Papipu!",
-    takeQuiz: "Your Papipu →",
-    comingSoonLabel: "COMING SOON",
-    comingSoonDescription: "More Papipu types are on the way!",
+    heroTitle: ["What type", "are you?"],
+    heroSubtitle: "Eight questions to find your type in everyday things.",
+    heroMainCta: `🍿 Let's ${PAPIPU_ACTION.en}!`,
+    takeQuiz: `Let's ${PAPIPU_ACTION.en}!`,
+    featured: "Newest theme",
+    explore: "Explore themes",
+    all: "All",
+    genres: { food: "Food", sweets: "Sweets", animals: "Animals", objects: "Objects" },
   },
-};
+} as const;
 
 export const HOME_SHARE_COPY: Record<
   Locale,
@@ -59,161 +52,73 @@ export const HOME_SHARE_COPY: Record<
   },
 };
 
-export type HomeQuizGenreIcon = {
-  /** Genre emoji shown on the home quiz card. */
-  emoji: string;
-  /** Accessible label for the genre icon. */
-  label: Record<Locale, string>;
-};
-
-export type HomeQuizCardTitle = {
-  line1: string;
-  line2: string;
-};
+export type HomeGenre = keyof typeof HOME_COPY.ja.genres;
 
 export type HomeQuizEntry = {
   id: string;
-  icon: HomeQuizGenreIcon;
-  /** Two-line card title — line1 sits beside the genre icon. */
-  cardTitle: Record<Locale, HomeQuizCardTitle>;
+  genre: HomeGenre;
+  artwork: string;
+  name: Record<Locale, string>;
   description: Record<Locale, string>;
-  /** Optional accessible action label when a quiz needs a specific CTA name. */
-  accessibleLabel?: Record<Locale, string>;
 };
 
-/** Quizzes listed on the home page — append new entries here later. */
+/** Append releases in order. The latest available in each locale is featured. */
 export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
   {
-    id: CAMP_GEAR_QUIZ_ID,
-    icon: {
-      emoji: "⛺",
-      label: {
-        ja: "キャンプ",
-        en: "Camping",
-      },
-    },
-    cardTitle: {
-      ja: {
-        line1: "キャンプ道具",
-        line2: "タイプ診断",
-      },
-      en: {
-        line1: "Camping Gear",
-        line2: "Type Quiz",
-      },
-    },
-    description: {
-      ja: "もしあなたがキャンプ道具だったら？",
-      en: "If you were a piece of camping gear, what would you be?",
-    },
+    id: CAMP_GEAR_QUIZ_ID, genre: "objects", artwork: "/characters/tent-body.jpg",
+    name: { ja: "キャンプ道具", en: "Camping Gear" },
+    description: { ja: "もしあなたがキャンプ道具だったら？", en: "If you were a piece of camping gear, what would you be?" },
   },
   {
-    id: SPAGHETTI_QUIZ_ID,
-    icon: { emoji: "🍝", label: { ja: "スパゲッティ", en: "Spaghetti" } },
-    cardTitle: {
-      ja: { line1: "スパゲッティ", line2: "タイプ診断" },
-      en: { line1: "Spaghetti", line2: "Type" },
-    },
-    description: {
-      ja: "もしあなたがスパゲッティだったら？",
-      en: "What if you were spaghetti?",
-    },
-    accessibleLabel: {
-      ja: "スパゲッティタイプ診断を始める",
-      en: "Start the Spaghetti Type quiz",
-    },
+    id: SPAGHETTI_QUIZ_ID, genre: "food", artwork: "/characters/spaghetti-bolognese.png",
+    name: { ja: "スパゲッティ", en: "Spaghetti" },
+    description: { ja: "もしあなたがスパゲッティだったら？", en: "What if you were spaghetti?" },
   },
   {
-    id: SUSHI_QUIZ_ID,
-    icon: { emoji: "🍣", label: { ja: "お寿司", en: "Sushi" } },
-    cardTitle: { ja: { line1: "お寿司", line2: "タイプ診断" }, en: { line1: "Sushi", line2: "Type" } },
+    id: SUSHI_QUIZ_ID, genre: "food", artwork: "/characters/sushi-salmon.png",
+    name: { ja: "お寿司", en: "Sushi" },
     description: { ja: "もしあなたがお寿司だったら？", en: "What if you were sushi?" },
-    accessibleLabel: { ja: "お寿司タイプ診断を始める", en: "Start the Sushi Type quiz" },
   },
   {
-    id: ICE_CREAM_QUIZ_ID,
-    icon: { emoji: "🍨", label: { ja: "アイスクリーム", en: "Ice cream" } },
-    cardTitle: { ja: { line1: "アイスクリーム", line2: "タイプ診断" }, en: { line1: "Ice Cream", line2: "Type" } },
+    id: ICE_CREAM_QUIZ_ID, genre: "sweets", artwork: "/characters/ice-cream-strawberry.png",
+    name: { ja: "アイスクリーム", en: "Ice Cream" },
     description: { ja: "もしあなたがアイスクリームだったら？", en: "What if you were ice cream?" },
-    accessibleLabel: { ja: "アイスクリームタイプ診断を始める", en: "Start the Ice Cream Type quiz" },
   },
   {
-    id: DONUT_QUIZ_ID,
-    icon: { emoji: "🍩", label: { ja: "ドーナツ", en: "Donut" } },
-    cardTitle: { ja: { line1: "ドーナツ", line2: "タイプ診断" }, en: { line1: "Donut", line2: "Type" } },
+    id: DONUT_QUIZ_ID, genre: "sweets", artwork: "/characters/donut-strawberry.png",
+    name: { ja: "ドーナツ", en: "Donut" },
     description: { ja: "もしあなたがドーナツだったら？", en: "What if you were a donut?" },
-    accessibleLabel: { ja: "ドーナツタイプ診断を始める", en: "Start the Donut Type quiz" },
   },
   {
-    "id": "pizza",
-    "icon": {
-      "emoji": "🍕",
-      "label": {
-        "ja": "ピザ",
-        "en": "Pizza"
-      }
-    },
-    "cardTitle": {
-      "ja": {
-        "line1": "ピザ",
-        "line2": "タイプ診断"
-      },
-      "en": {
-        "line1": "Pizza",
-        "line2": "Type"
-      }
-    },
-    "description": {
-      "ja": "もしあなたがピザだったら？",
-      "en": "What if you were a pizza?"
-    },
-    "accessibleLabel": {
-      "ja": "ピザタイプ診断を始める",
-      "en": "Start the Pizza Type quiz"
-    }
+    id: "pizza", genre: "food", artwork: "/characters/pizza-margherita.png",
+    name: { ja: "ピザ", en: "Pizza" },
+    description: { ja: "もしあなたがピザだったら？", en: "What if you were a pizza?" },
   },
   {
-    id: "stationery",
-    icon: { emoji: "✏️", label: { ja: "文房具", en: "Stationery" } },
-    cardTitle: { ja: { line1: "文房具", line2: "タイプ診断" }, en: { line1: "Stationery", line2: "Type" } },
+    id: "stationery", genre: "objects", artwork: "/characters/stationery-pencil.png",
+    name: { ja: "文房具", en: "Stationery" },
     description: { ja: "もしあなたが文房具だったら？", en: "Which piece of stationery would you be?" },
-    accessibleLabel: { ja: "文房具タイプ診断を始める", en: "Start the Stationery Type quiz" },
   },
   {
-    id: "house-cat",
-    icon: { emoji: "🐈", label: { ja: "家猫", en: "House cat" } },
-    cardTitle: { ja: { line1: "家猫", line2: "タイプ診断" }, en: { line1: "House Cat", line2: "Type" } },
+    id: "house-cat", genre: "animals", artwork: "/characters/house-cat/box.webp",
+    name: { ja: "家猫", en: "House Cat" },
     description: { ja: "もしもあなたが家猫だったら？", en: "If you were a house cat, what would your coat look like?" },
-    accessibleLabel: { ja: "家猫タイプ診断を始める", en: "Start the House Cat Type quiz" },
   },
   {
-    id: "dog",
-    icon: { emoji: "🐶", label: { ja: "犬", en: "Dog" } },
-    cardTitle: { ja: { line1: "犬", line2: "タイプ診断" }, en: { line1: "Dog", line2: "Type" } },
+    id: "dog", genre: "animals", artwork: "/characters/dog/shiba.webp",
+    name: { ja: "犬", en: "Dog" },
     description: { ja: "もしもあなたが犬だったら、何犬？", en: "If you were a dog, which breed would you be?" },
-    accessibleLabel: { ja: "犬タイプ診断を始める", en: "Start the Dog Type quiz" },
   },
   {
-    id: "car",
-    icon: { emoji: "🚗", label: { ja: "車", en: "Car" } },
-    cardTitle: { ja: { line1: "車", line2: "タイプ診断" }, en: { line1: "Car", line2: "Type" } },
-    description: {ja: "もしもあなたが車だったら、どの車種？", en: "If you were a car, what kind would you be?"},
-    accessibleLabel: { ja: "車タイプ診断を始める", en: "Start the Car Type quiz" },
+    id: "car", genre: "objects", artwork: "/characters/car/sports.webp",
+    name: { ja: "車", en: "Car" },
+    description: { ja: "もしもあなたが車だったら、どの車種？", en: "If you were a car, what kind would you be?" },
   },
   {
-    id: "gem",
-    icon: { emoji: "💎", label: { ja: "宝石", en: "Gem" } },
-    cardTitle: { ja: { line1: "宝石", line2: "タイプ診断" }, en: { line1: "Gem", line2: "Type" } },
-    description: {
-      ja: "もしもあなたが宝石だったら、どの宝石？",
-      en: "If you were a gem, which one would you be?",
-    },
-    accessibleLabel: { ja: "宝石タイプ診断を始める", en: "Start the Gem Type quiz" },
+    id: "gem", genre: "objects", artwork: "/characters/gem/diamond.webp",
+    name: { ja: "宝石", en: "Gem" },
+    description: { ja: "もしもあなたが宝石だったら、どの宝石？", en: "If you were a gem, which one would you be?" },
   },
 ];
 
-/** Primary quiz linked from the hero main CTA. */
-export const HOME_PRIMARY_QUIZ_ID = HOME_QUIZZES[0]?.id ?? CAMP_GEAR_QUIZ_ID;
-
-/** Placeholder cards shown on the home quiz grid before launch. */
-export const HOME_COMING_SOON_CARD_COUNT = 7;
+export const HOME_PRIMARY_QUIZ_ID = CAMP_GEAR_QUIZ_ID;

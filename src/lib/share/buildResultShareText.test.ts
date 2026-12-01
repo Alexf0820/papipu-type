@@ -9,7 +9,7 @@ import {
 describe("buildCampGearResultShareText", () => {
   it("builds Japanese share copy with type name", () => {
     expect(buildCampGearResultShareText("ja", "ナイフ")).toBe(
-      "私のパピプは「ナイフタイプ」でした！🍿\nあなたもパピプってみる？",
+      "私のパピプは「ナイフタイプ」でした！🍿\nあなたもパヒプる？",
     );
   });
 

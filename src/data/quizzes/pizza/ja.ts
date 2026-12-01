@@ -1,7 +1,7 @@
 import { createPizzaQuiz, type PizzaText } from "./definition";
 
 const PIZZA_TEXT_JA: PizzaText = {
-  "title": "ピザタイプ診断",
+  "title": "ピザタイプ",
   "questions": {
     "q01": {
       "text": "友だちとの予定が白紙に。まず何をする？",

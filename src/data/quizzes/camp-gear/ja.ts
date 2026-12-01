@@ -2,7 +2,7 @@ import { createCampGearQuiz, type CampGearText } from "./definition";
 
 /** Display text only — judgement data lives in CAMP_GEAR_SCORING. */
 const CAMP_GEAR_TEXT_JA: CampGearText = {
-  title: "キャンプ道具タイプ診断",
+  title: "キャンプ道具タイプ",
   questions: {
     q01: {
       text: "キャンプ場に到着！まず何する？",

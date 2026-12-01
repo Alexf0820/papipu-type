@@ -5,6 +5,8 @@ import { PARENT_PROJECT_URL } from "./externalUrls";
 /** Site-wide brand — header, SEO suffix. */
 export const BRAND_NAME = "PAPIPU TYPE";
 
+export const PAPIPU_ACTION = { ja: "パヒプる", en: "Papipu" } as const;
+
 /** Header renders the brand as two coloured words. */
 export const BRAND_WORDS = {
   first: "PAPIPU",
@@ -44,7 +46,7 @@ export const UI_LABELS: Record<
     compatibilityReason: "理由",
     mottoHeading: "座右の銘",
     shareResult: "結果をシェア",
-    tryAgain: "もう一度診断する",
+    tryAgain: `もう一度${PAPIPU_ACTION.ja}`,
     shareCopied: "リンクをコピーしました！",
     artworkLoading: "準備中",
     artworkUnavailable: "画像を表示できません",
@@ -57,7 +59,7 @@ export const UI_LABELS: Record<
     compatibilityReason: "Reason",
     mottoHeading: "MY PHILOSOPHY",
     shareResult: "Share My Result",
-    tryAgain: "Try Again",
+    tryAgain: `${PAPIPU_ACTION.en} again`,
     shareCopied: "Link copied!",
     artworkLoading: "Loading",
     artworkUnavailable: "Image unavailable",

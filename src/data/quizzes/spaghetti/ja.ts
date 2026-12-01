@@ -2,7 +2,7 @@ import { createSpaghettiQuiz, type SpaghettiText } from "./definition";
 
 /** Display text only — judgement data lives in SPAGHETTI_SCORING. */
 const SPAGHETTI_TEXT_JA: SpaghettiText = {
-  title: "スパゲッティタイプ診断",
+  title: "スパゲッティタイプ",
   questions: {
     q01: { text: "初対面の人が多い集まり。あなたは？", choices: { a: "話しかけられたら普通に話す。無理には広げない", b: "近くの人に自然に話しかけて、気づけば輪にいる", c: "まず周りを見て、話しやすそうな人を探す", d: "一人くらい「なんか気になる人」を見つけたい" } },
     q02: { text: "友達から突然「今日会わない？」と連絡が来た。", choices: { a: "予定がなければ行く。急なのもけっこう好き", b: "行きたいと思ったら即「行く！」", c: "家でのんびりの予定。でもちょっと気になって「どうしたの？」と返す", d: "今日は今日の予定がある。たとえ予定が「何もしない」でも" } },
