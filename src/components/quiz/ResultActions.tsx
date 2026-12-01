@@ -1,5 +1,6 @@
 "use client";
 
+import { HouseCatShareButton } from "./HouseCatShareButton";
 import { trackRetryClick, trackShareClick } from "@/lib/analytics/events";
 import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
@@ -15,6 +16,7 @@ type ResultActionsProps = {
   quizTitle: string;
   quizId: string;
   resultType: string;
+  mottoIndex: number;
   onRetry: () => void;
 };
 
@@ -29,6 +31,7 @@ export function ResultActions({
   quizTitle,
   quizId,
   resultType,
+  mottoIndex,
   onRetry,
 }: ResultActionsProps) {
   const labels = UI_LABELS[locale];
@@ -66,9 +69,14 @@ export function ResultActions({
 
   return (
     <section className="flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4">
-      <button type="button" onClick={handleShare} className={SHARE_BUTTON_CLASS}>
-        {copied ? copiedLabel : labels.shareResult}
-      </button>
+      {quizId === "house-cat" ? (
+        <HouseCatShareButton locale={locale} resultType={resultType} displayName={displayName}
+          mottoIndex={mottoIndex} className={SHARE_BUTTON_CLASS} />
+      ) : (
+        <button type="button" onClick={handleShare} className={SHARE_BUTTON_CLASS}>
+          {copied ? copiedLabel : labels.shareResult}
+        </button>
+      )}
       <button type="button" onClick={handleRetry} className={RETRY_BUTTON_CLASS}>
         {labels.tryAgain}
       </button>
