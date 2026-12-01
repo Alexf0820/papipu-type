@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": 1,
+  "quiz": {
+    "id": "house-cat",
+    "title": {
+      "ja": "もしもあなたが家猫だったら？",
+      "en": "What Kind of House Cat Would You Be?"
+    },
+    "resultTypeIds": [
+      "keyboard",
+      "greeter",
+      "box",
+      "lookout",
+      "sunbeam",
+      "sprinter",
+      "kneader",
+      "courier"
+    ],
+    "traitIds": [
+      "playfulness",
+      "hospitality",
+      "curiosity",
+      "observation",
+      "ease",
+      "momentum",
+      "steadiness",
+      "generosity"
+    ],
+    "typeTraitMap": {
+      "keyboard": "playfulness",
+      "greeter": "hospitality",
+      "box": "curiosity",
+      "lookout": "observation",
+      "sunbeam": "ease",
+      "sprinter": "momentum",
+      "kneader": "steadiness",
+      "courier": "generosity"
+    },
+    "categories": [
+      [
+        "q01",
+        "q02",
+        "q03",
+        "q04"
+      ],
+      [
+        "q05",
+        "q06",
+        "q07",
+        "q08"
+      ],
+      [
+        "q09",
+        "q10",
+        "q11",
+        "q12"
+      ],
+      [
+        "q13",
+        "q14",
+        "q15",
+        "q16"
+      ],
+      [
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ],
+      [
+        "q21",
+        "q22",
+        "q23",
+        "q24"
+      ],
+      [
+        "q25",
+        "q26",
+        "q27",
+        "q28"
+      ],
+      [
+        "q29",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    ],
+    "questions": {
+      "q01": {
+        "scoring": {
+          "a": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "b": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "c": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "d": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          }
+        },
+        "ja": {
+          "text": "友だちと朝ごはん。全員、黙ってパンをかじってる。",
+          "choices": {
+            "a": "ジャムでパンに眉毛を描いて、向かいの人に見せる",
+            "b": "眠そうな子に「よく寝た？」と声をかける",
+            "c": "見たことのない瓶を開けて、ひと口試す",
+            "d": "誰が何を塗るのか、それとなく見てる"
+          }
+        },
+        "en": {
+          "text": "Your friends are eating breakfast in total silence. What do you do?",
+          "choices": {
+            "a": "Draw eyebrows on my toast in jam and hold it up",
+            "b": "Ask the sleepiest face at the table how they slept",
+            "c": "Open the mystery jar and try a little",
+            "d": "Watch everyone build their very different pieces of toast"
+          }
+        }
+      },
+      "q02": {
+        "scoring": {
+          "a": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "b": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "c": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "d": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          }
+        },
+        "ja": {
+          "text": "目覚ましを止めたら、出かけるまでまだ20分。",
+          "choices": {
+            "a": "布団の冷たいところへ足を伸ばす",
+            "b": "なぜか今なら行けそう。パン屋までひとっ走り",
+            "c": "お茶をいれて、湯気が落ち着くまで待つ",
+            "d": "今日会う人が好きな飴を、かばんに忍ばせる"
+          }
+        },
+        "en": {
+          "text": "The alarm goes off. You have twenty minutes to spare.",
+          "choices": {
+            "a": "Stretch my feet into the cool side of the bed",
+            "b": "Suddenly I need a bakery run. Shoes on!",
+            "c": "Make tea and sit with it until the steam settles",
+            "d": "Tuck a friend's favorite sweets into my bag"
+          }
+        }
+      },
+      "q03": {
+        "scoring": {
+          "a": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "b": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "c": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "d": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          }
+        },
+        "ja": {
+          "text": "朝、グループチャットに「起きてる人いる？」。",
+          "choices": {
+            "a": "「いるよー、どうした？」とすぐ返す",
+            "b": "「いる！ 何か始まるの？」と身を乗り出す",
+            "c": "いつもの起床時間より早いな、と気づく",
+            "d": "寝ぐせの写真を一枚。これで起きてる証拠"
+          }
+        },
+        "en": {
+          "text": "Someone texts the group, “Anyone awake?”",
+          "choices": {
+            "a": "Text right back. “I'm here. What's up?”",
+            "b": "Ask if there's a scheme afoot and how to join",
+            "c": "Notice they're up a whole hour earlier than usual",
+            "d": "Send a photo of my bedhead as proof of life"
+          }
+        }
+      },
+      "q04": {
+        "scoring": {
+          "a": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "b": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "c": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "d": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          }
+        },
+        "ja": {
+          "text": "予定のない休日。朝の光が床に差してきた。",
+          "choices": {
+            "a": "靴だけ履いて、曲がる道は外で決める",
+            "b": "昨日の洗濯物を畳みながらラジオを聴く",
+            "c": "朝の光がきれいなうちに、花の写真を誰かに送る",
+            "d": "クッションをその日なたまで運ぶ"
+          }
+        },
+        "en": {
+          "text": "It's a free morning. The sun has just reached the floor.",
+          "choices": {
+            "a": "Put on shoes and pick a direction once I'm outside",
+            "b": "Fold yesterday's laundry with the radio on",
+            "c": "Send someone a photo of the flowers in the morning light",
+            "d": "Drag a cushion straight into the sunny patch"
+          }
+        }
+      },
+      "q05": {
+        "scoring": {
+          "a": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "b": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "c": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "d": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          }
+        },
+        "ja": {
+          "text": "待ち合わせに一番乗り。次の人が見えた！",
+          "choices": {
+            "a": "相手にもすぐ分かるように大きく手を振る",
+            "b": "合流したら、さっき見つけた路地へ誘う",
+            "c": "歩き方だけで誰か当ててから手を上げる",
+            "d": "柱から顔だけ出して、見つかるまで待つ"
+          }
+        },
+        "en": {
+          "text": "You're first to the meeting spot. A friend comes into view!",
+          "choices": {
+            "a": "Wave high enough for them to spot me at once",
+            "b": "Beckon them over to a little lane I just discovered",
+            "c": "Guess who it is from their walk, then wave",
+            "d": "Peek around a pillar and wait to be spotted"
+          }
+        }
+      },
+      "q06": {
+        "scoring": {
+          "a": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "b": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "c": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "d": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          }
+        },
+        "ja": {
+          "text": "久しぶりの友だちから「近くにいるよ」。",
+          "choices": {
+            "a": "上着を片腕だけ通して飛び出す",
+            "b": "座って話せるよう、いつものお茶を用意する",
+            "c": "前に貸すと約束した本を持って迎えに行く",
+            "d": "「うちのベンチ、今ちょうど日なた！」"
+          }
+        },
+        "en": {
+          "text": "An old friend texts, “I'm in your neighborhood.”",
+          "choices": {
+            "a": "Bolt out with one arm still halfway into my jacket",
+            "b": "Put the kettle on so we can settle in for a chat",
+            "c": "Grab the book I promised to lend them and head out",
+            "d": "Tell them the bench outside is in the sun"
+          }
+        }
+      },
+      "q07": {
+        "scoring": {
+          "a": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "b": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "c": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "d": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          }
+        },
+        "ja": {
+          "text": "新しいメンバーが昼ごはんに加わった。最初のひと言は？",
+          "choices": {
+            "a": "「購買の裏メニュー、一緒に試さない？」",
+            "b": "「そのキーホルダー、駅前のお店の？」",
+            "c": "「このおにぎり、開け方を間違えるとこうなります」",
+            "d": "「ここ空いてるよ。何て呼んだらいい？」"
+          }
+        },
+        "en": {
+          "text": "Someone new joins your lunch table. What's your opening line?",
+          "choices": {
+            "a": "“Want to try the canteen's secret menu with me?”",
+            "b": "“Is that key ring from the little shop by the station?”",
+            "c": "“Let me show you how not to unwrap a rice ball.”",
+            "d": "“There's a seat here. What do you like to be called?”"
+          }
+        }
+      },
+      "q08": {
+        "scoring": {
+          "a": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "b": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "c": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "d": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          }
+        },
+        "ja": {
+          "text": "友だちが傘を忘れた。雨はあと少しで上がりそう。",
+          "choices": {
+            "a": "タオルを出して、濡れた肩を拭けるようにする",
+            "b": "折り畳み傘を渡す。返すのは次のランチで",
+            "c": "「雨宿りしよ」と軒先の椅子に座る",
+            "d": "水たまりの間を縫うルートで二人ダッシュ"
+          }
+        },
+        "en": {
+          "text": "A friend forgot their umbrella. The rain should let up soon.",
+          "choices": {
+            "a": "Find a towel so they can dry their shoulders",
+            "b": "Lend them my spare umbrella. I'll get it back over lunch",
+            "c": "Suggest waiting it out on the seats under the awning",
+            "d": "Plot a puddle-free route and make a run for it together"
+          }
+        }
+      },
+      "q09": {
+        "scoring": {
+          "a": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "b": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "c": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "d": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          }
+        },
+        "ja": {
+          "text": "週末、初めての商店街に来た。どこから入る？",
+          "choices": {
+            "a": "細い路地に「この奥」とだけ書いてある店",
+            "b": "店先の古い看板を端から読んでみる",
+            "c": "顔をはめる看板。とりあえず穴に顔を出す",
+            "d": "店先で手を振ってくれた八百屋さん"
+          }
+        },
+        "en": {
+          "text": "It's your first visit to a little market street. First stop?",
+          "choices": {
+            "a": "The alley with a little arrow that just says “this way”",
+            "b": "Walk slowly and read the old signs above the shops",
+            "c": "The photo board. My head is already through the hole",
+            "d": "The greengrocer who waved from the door"
+          }
+        }
+      },
+      "q10": {
+        "scoring": {
+          "a": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "b": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "c": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "d": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          }
+        },
+        "ja": {
+          "text": "お店のくじで、小さな自由帳が当たった。最初のページは？",
+          "choices": {
+            "a": "いつものペンで、落ち着く模様を端に描く",
+            "b": "友だちの似顔絵を描いて、一枚切り離して渡す",
+            "c": "しばらく白いまま。いい手触りだなあと撫でる",
+            "d": "制限時間10秒で自分の似顔絵を描く"
+          }
+        },
+        "en": {
+          "text": "You win a little blank notebook. What goes on page one?",
+          "choices": {
+            "a": "Fill one corner with a familiar doodle in my favorite pen",
+            "b": "Sketch a friend, tear out the page and give it to them",
+            "c": "Nothing yet. I like running my hand over the paper",
+            "d": "Give myself ten seconds to draw a self-portrait"
+          }
+        }
+      },
+      "q11": {
+        "scoring": {
+          "a": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "b": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "c": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "d": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          }
+        },
+        "ja": {
+          "text": "届いた荷物を開けたら、緩衝材が山ほど出てきた。",
+          "choices": {
+            "a": "どんな折り方で荷物を守っていたか広げてみる",
+            "b": "頭に載せて「新作の帽子です」と登場",
+            "c": "「開いたよー」と、待っていた人を呼ぶ",
+            "d": "箱と紙で小さな秘密基地ができるか試す"
+          }
+        },
+        "en": {
+          "text": "A delivery arrives with a ridiculous amount of packing paper.",
+          "choices": {
+            "a": "Unfold the paper to see how it held everything in place",
+            "b": "Put it on my head and debut my new hat",
+            "c": "Call over the person who's been waiting for the parcel",
+            "d": "See if I can build a tiny fort out of the box and paper"
+          }
+        }
+      },
+      "q12": {
+        "scoring": {
+          "a": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "b": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "c": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "d": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          }
+        },
+        "ja": {
+          "text": "カフェで頼んだことのない飲み物が出てきた。",
+          "choices": {
+            "a": "一緒に来た子にも味見用のスプーンを頼む",
+            "b": "いい香り。まずは両手でカップを温める",
+            "c": "泡のひげがつくほど、勢いよくひと口",
+            "d": "よく混ぜて、ちょうどいい温度まで待つ"
+          }
+        },
+        "en": {
+          "text": "Your café drink arrives. You've never tried it before.",
+          "choices": {
+            "a": "Ask for a tasting spoon so my friend can try some too",
+            "b": "Enjoy the scent and warm my hands around the cup",
+            "c": "Go straight in and come up with a foam mustache",
+            "d": "Give it a slow stir until the temperature feels right"
+          }
+        }
+      },
+      "q13": {
+        "scoring": {
+          "a": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "b": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "c": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "d": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          }
+        },
+        "ja": {
+          "text": "作業会でみんなの手が止まった。あなたなら？",
+          "choices": {
+            "a": "止まる直前に何が起きたか、手順を見直す",
+            "b": "余った紙で「休憩大臣」の名札を作ってつける",
+            "c": "「飲み物いる人？」と一人ずつ聞く",
+            "d": "余り材料だけで別の試作品を作ってみる"
+          }
+        },
+        "en": {
+          "text": "At a group work session, everyone hits a wall. What now?",
+          "choices": {
+            "a": "Retrace our steps to see where things stopped working",
+            "b": "Make myself a paper badge that says “Minister of Breaks”",
+            "c": "Go around the table taking drink orders",
+            "d": "Build a different prototype out of the scraps"
+          }
+        }
+      },
+      "q14": {
+        "scoring": {
+          "a": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "b": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "c": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "d": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          }
+        },
+        "ja": {
+          "text": "映画を見終わった帰り道。最初にしたいことは？",
+          "choices": {
+            "a": "好きそうな友だちに、ネタバレなしでひと言送る",
+            "b": "余韻にひたりながら、少し遠回りする",
+            "c": "広い歩道で主人公の走り方をまねる",
+            "d": "いつもの喫茶店に入って、ゆっくり話す"
+          }
+        },
+        "en": {
+          "text": "You've just come out of a movie. First impulse?",
+          "choices": {
+            "a": "Send a spoiler-free recommendation to a friend",
+            "b": "Take the scenic route and let the ending sink in",
+            "c": "Try the hero's running style on a wide stretch of pavement",
+            "d": "Settle into our usual café to talk it over"
+          }
+        }
+      },
+      "q15": {
+        "scoring": {
+          "a": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "b": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "c": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "d": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          }
+        },
+        "ja": {
+          "text": "友だちと写真を撮るとき、気づくと何をしてる？",
+          "choices": {
+            "a": "なぜか一人だけ証明写真みたいな真顔",
+            "b": "端っこの人を「こっちおいで」と呼ぶ",
+            "c": "鏡や水たまりにみんなが映る角度を試す",
+            "d": "後ろの看板が誰かの頭から生えてるのに気づく"
+          }
+        },
+        "en": {
+          "text": "When it's time for a group photo, what do you catch yourself doing?",
+          "choices": {
+            "a": "Putting on my most solemn passport face",
+            "b": "Waving the person on the edge into the group",
+            "c": "Trying to get us all into the reflection in a puddle",
+            "d": "Spotting the sign that looks like it's growing out of someone's head"
+          }
+        }
+      },
+      "q16": {
+        "scoring": {
+          "a": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "b": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "c": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "d": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          }
+        },
+        "ja": {
+          "text": "大掃除で昔の箱を発見。ふたを開けたら？",
+          "choices": {
+            "a": "床に座って、時間を気にせず一枚ずつ眺める",
+            "b": "昔の曲を見つけて、その場で踊り出す",
+            "c": "なくしそうなものを小袋に分けて戻す",
+            "d": "友だちと写っている一枚を見つけて送る"
+          }
+        },
+        "en": {
+          "text": "You open a long-forgotten box while clearing out a room.",
+          "choices": {
+            "a": "Sit on the floor and take my time with each photo",
+            "b": "Find an old song and try the dance on the spot",
+            "c": "Slip the easily lost bits into little envelopes",
+            "d": "Send an old snapshot to the friend who's in it with me"
+          }
+        }
+      },
+      "q17": {
+        "scoring": {
+          "a": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "b": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "c": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "d": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          }
+        },
+        "ja": {
+          "text": "楽しみにしていたピクニックが雨。集合場所で何をする？",
+          "choices": {
+            "a": "傘をマイクにして、お天気中継を始める",
+            "b": "あとから来る人が迷わないよう入口で待つ",
+            "c": "近くの屋根つき広場を探しに行く",
+            "d": "空の切れ目と雲の流れを見比べる"
+          }
+        },
+        "en": {
+          "text": "It's raining on your picnic. Everyone's at the meeting spot.",
+          "choices": {
+            "a": "Use my umbrella as a microphone for a weather report",
+            "b": "Wait by the entrance for anyone still on the way",
+            "c": "Go looking for a covered spot where we could picnic",
+            "d": "Look at the gaps in the clouds and which way they're moving"
+          }
+        }
+      },
+      "q18": {
+        "scoring": {
+          "a": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "b": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "c": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "d": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          }
+        },
+        "ja": {
+          "text": "いつもの電車を一本逃した。あと10分。",
+          "choices": {
+            "a": "ホームの端のベンチで足を伸ばす",
+            "b": "駅ナカを一周。発車時刻との勝負！",
+            "c": "次の乗り換えを確認して、いつもの曲をかける",
+            "d": "駅限定のお菓子を買って、帰ったら分ける"
+          }
+        },
+        "en": {
+          "text": "You miss your usual train. Ten minutes until the next one.",
+          "choices": {
+            "a": "Stretch my legs on the bench at the end of the platform",
+            "b": "Do one lap of the station shops against the clock",
+            "c": "Check the next connection and put on a familiar song",
+            "d": "Pick up a station-only snack to share back home"
+          }
+        }
+      },
+      "q19": {
+        "scoring": {
+          "a": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "b": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "c": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "d": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          }
+        },
+        "ja": {
+          "text": "ゲームのルールを読み違えて、全員一回休み。",
+          "choices": {
+            "a": "初参加の人に「私も間違えた」と笑って言う",
+            "b": "その勘違いルールで遊ぶ別バージョンを考える",
+            "c": "どの一文でみんなが間違えたのか探す",
+            "d": "「休み方のお手本です」と全力で寝たふり"
+          }
+        },
+        "en": {
+          "text": "A mix-up with the rules means everyone misses a turn.",
+          "choices": {
+            "a": "Tell the newcomer I got it wrong too",
+            "b": "Dream up a spin-off using the accidental rule",
+            "c": "Find the exact line that tripped everyone up",
+            "d": "Demonstrate the proper way to miss a turn by pretending to snore"
+          }
+        }
+      },
+      "q20": {
+        "scoring": {
+          "a": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "b": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "c": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "d": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          }
+        },
+        "ja": {
+          "text": "好きなお店が今日は臨時休業。さて、お昼は？",
+          "choices": {
+            "a": "信号が青になった方向へ歩いて決める",
+            "b": "もう一軒の行き慣れた店でほっとする",
+            "c": "一緒の人が前に行きたがっていた店を提案",
+            "d": "風の気持ちいい所で、おにぎりでも"
+          }
+        },
+        "en": {
+          "text": "Your favorite lunch spot is unexpectedly closed. Now what?",
+          "choices": {
+            "a": "Follow the first green light and see where it takes me",
+            "b": "Head to my reliable second favorite and settle in",
+            "c": "Suggest the place my friend mentioned wanting to try",
+            "d": "Grab a rice ball and sit somewhere breezy"
+          }
+        }
+      },
+      "q21": {
+        "scoring": {
+          "a": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "b": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "c": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "d": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          }
+        },
+        "ja": {
+          "text": "ちょっと元気がない友だちの隣が空いてる。",
+          "choices": {
+            "a": "「ここ座っていい？」と聞いて、隣で待つ",
+            "b": "気分転換に知らない道を一本だけ散歩しようと誘う",
+            "c": "イヤホンをしているので、目が合ったら軽くうなずく",
+            "d": "席に着いて、そっと変顔が見える角度を探す"
+          }
+        },
+        "en": {
+          "text": "A friend looks down. There's a free seat beside them.",
+          "choices": {
+            "a": "Ask to sit with them and let them start the conversation",
+            "b": "Invite them to explore one unfamiliar street with me",
+            "c": "Notice their earbuds and give a small nod when our eyes meet",
+            "d": "Sit down and angle my funniest face into their line of sight"
+          }
+        }
+      },
+      "q22": {
+        "scoring": {
+          "a": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "b": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "c": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "d": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          }
+        },
+        "ja": {
+          "text": "家で誰かが大きなため息をついた。",
+          "choices": {
+            "a": "「一曲だけ！」とその人の好きなダンスを踊る",
+            "b": "ひざ掛けを持ってきて、手が届く所に置く",
+            "c": "冷蔵庫のとっておきのプリンを出す",
+            "d": "窓を少し開けて、自分も隣で深呼吸"
+          }
+        },
+        "en": {
+          "text": "Someone at home lets out a very long sigh.",
+          "choices": {
+            "a": "Give them a one-song performance of their favorite dance",
+            "b": "Set a soft blanket within reach",
+            "c": "Fetch the pudding I've been saving for a special occasion",
+            "d": "Crack the window and take a deep breath beside them"
+          }
+        }
+      },
+      "q23": {
+        "scoring": {
+          "a": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "b": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "c": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "d": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          }
+        },
+        "ja": {
+          "text": "初めて顔を合わせる二人を引き合わせる役になった。",
+          "choices": {
+            "a": "三人で試せる謎のボードゲームを広げる",
+            "b": "二人とも同じ小説を読んでいたのを思い出す",
+            "c": "自分の失敗談を短く一つ。笑ったところで紹介",
+            "d": "二人の名前を呼んで、それぞれに椅子を引く"
+          }
+        },
+        "en": {
+          "text": "You're introducing two people who have never met. How?",
+          "choices": {
+            "a": "Unpack a strange board game the three of us can try",
+            "b": "Remember they've both read the same novel and bring it up",
+            "c": "Open with one of my misadventures and introduce them mid-laugh",
+            "d": "Greet each by name and pull up chairs"
+          }
+        }
+      },
+      "q24": {
+        "scoring": {
+          "a": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "b": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "c": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "d": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          }
+        },
+        "ja": {
+          "text": "お疲れさま会を開くなら、何を用意したい？",
+          "choices": {
+            "a": "人数分の温かい飲み物と、予備のマグ",
+            "b": "それぞれの好きなお菓子を一つずつ",
+            "c": "寝転がっても怒られない大きい敷物",
+            "d": "急に始められる一分間ゲーム"
+          }
+        },
+        "en": {
+          "text": "You're planning a little end-of-project celebration. What do you bring?",
+          "choices": {
+            "a": "Hot drinks for everyone and one spare mug",
+            "b": "One personally chosen treat for each person",
+            "c": "A picnic rug big enough for anyone to flop on",
+            "d": "A one-minute game we can launch at a moment's notice"
+          }
+        }
+      },
+      "q25": {
+        "scoring": {
+          "a": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "b": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "c": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "d": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          }
+        },
+        "ja": {
+          "text": "旅先で自由時間が30分。地図のどこに印をつける？",
+          "choices": {
+            "a": "道がくねくねして、奥が見えない一角",
+            "b": "町を一望できる、小さな展望所",
+            "c": "記念写真がどうしても妙なポーズになる巨大オブジェ",
+            "d": "お店の人が「またおいで」と言ってくれた店"
+          }
+        },
+        "en": {
+          "text": "You've got thirty free minutes on a trip. What gets circled on the map?",
+          "choices": {
+            "a": "That tangle of lanes where I can't see what's at the end",
+            "b": "The little lookout with a view of the whole town",
+            "c": "The giant sculpture that practically demands a silly pose",
+            "d": "The shop whose owner told us to come back"
+          }
+        }
+      },
+      "q26": {
+        "scoring": {
+          "a": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "b": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "c": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "d": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          }
+        },
+        "ja": {
+          "text": "宿に着いて荷物を置いた。最初に向かうのは？",
+          "choices": {
+            "a": "お茶の道具を並べられる小さな台所",
+            "b": "同行者に見せたい景色があるベランダ",
+            "c": "いちばん座り心地のよさそうな窓辺の椅子",
+            "d": "外。日が暮れる前に坂の上まで行きたい"
+          }
+        },
+        "en": {
+          "text": "Bags down. Where do you go first at your holiday rental?",
+          "choices": {
+            "a": "The little kitchen to get the tea things set up",
+            "b": "The balcony so I can show someone the view",
+            "c": "The comfiest-looking window seat",
+            "d": "Outside. I want to reach the hilltop before dusk"
+          }
+        }
+      },
+      "q27": {
+        "scoring": {
+          "a": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "b": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "c": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "d": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          }
+        },
+        "ja": {
+          "text": "お祭りの屋台を一軒だけ手伝えるなら？",
+          "choices": {
+            "a": "人の流れを見て看板を動かす係",
+            "b": "呼び込み係。せりふを一つ試したい",
+            "c": "迷ってるお客さんの案内係",
+            "d": "謎味の新作をつくる試作係"
+          }
+        },
+        "en": {
+          "text": "You can help at one festival stall. Which job do you claim?",
+          "choices": {
+            "a": "Watching the crowds and moving the sign to a better spot",
+            "b": "Calling people over. I've got a line I'd like to try out",
+            "c": "Giving directions to visitors who look a bit lost",
+            "d": "Inventing a mystery flavor for the menu"
+          }
+        }
+      },
+      "q28": {
+        "scoring": {
+          "a": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "b": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "c": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "d": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          }
+        },
+        "ja": {
+          "text": "川沿いを散歩中、小さな広場に出た。",
+          "choices": {
+            "a": "きれいな落ち葉を一枚、しおり用に選んで渡す",
+            "b": "芝生に座って、水の音を聴く",
+            "c": "白線を見つけて、即席の幅跳び大会",
+            "d": "みんなが休めるようにシートの角を伸ばす"
+          }
+        },
+        "en": {
+          "text": "A riverside walk opens out into a little clearing. What now?",
+          "choices": {
+            "a": "Choose a fallen leaf and give someone a new bookmark",
+            "b": "Sit on the grass and listen to the water",
+            "c": "Turn a painted line into a long-jump contest",
+            "d": "Spread out the rug and smooth the corners for everyone"
+          }
+        }
+      },
+      "q29": {
+        "scoring": {
+          "a": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          },
+          "b": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "c": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "d": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          }
+        },
+        "ja": {
+          "text": "一日の最後に「今日の一枚」を共有するなら？",
+          "choices": {
+            "a": "同じ窓から朝と違って見えた夕方の景色",
+            "b": "自分の顔にちょうど重なった変な影",
+            "c": "みんなが集まった瞬間の一枚",
+            "d": "たまたま入った店で見つけた正体不明の道具"
+          }
+        },
+        "en": {
+          "text": "Which photo makes your end-of-day group chat?",
+          "choices": {
+            "a": "The evening view that looked so different from the same window this morning",
+            "b": "A ridiculous shadow that landed right across my face",
+            "c": "The instant everyone finally arrived",
+            "d": "An unidentified gadget I found in a shop I stumbled into"
+          }
+        }
+      },
+      "q30": {
+        "scoring": {
+          "a": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          },
+          "b": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "c": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "d": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          }
+        },
+        "ja": {
+          "text": "寝る前、あと五分だけ起きているなら？",
+          "choices": {
+            "a": "明日が本番の友だちに、短い応援メッセージを書く",
+            "b": "枕のいちばんいい位置を探して、目を閉じる",
+            "c": "急に思い立って、一曲分だけストレッチ",
+            "d": "毛布の端をそろえて、いつもの順で明かりを消す"
+          }
+        },
+        "en": {
+          "text": "Five more minutes before bed. How do you spend them?",
+          "choices": {
+            "a": "Send a little good-luck message to a friend with a big day tomorrow",
+            "b": "Find the perfect spot on the pillow and let my eyes close",
+            "c": "Put on one song for a spontaneous stretch session",
+            "d": "Straighten the blanket and switch the lights off in my usual order"
+          }
+        }
+      },
+      "q31": {
+        "scoring": {
+          "a": {
+            "mainType": "keyboard",
+            "secondaryType": "kneader"
+          },
+          "b": {
+            "mainType": "greeter",
+            "secondaryType": "sprinter"
+          },
+          "c": {
+            "mainType": "box",
+            "secondaryType": "keyboard"
+          },
+          "d": {
+            "mainType": "lookout",
+            "secondaryType": "box"
+          }
+        },
+        "ja": {
+          "text": "みんなで使う部屋に、ひとつ物を足せる。何を選ぶ？",
+          "choices": {
+            "a": "押すと拍手が鳴るボタン。自分用にも押したい",
+            "b": "入ってきた人がすぐ腰かけられる椅子",
+            "c": "中身が週替わりの「開けてみて」箱",
+            "d": "窓辺に置く小さな双眼鏡"
+          }
+        },
+        "en": {
+          "text": "You get to add one thing to a shared room. What is it?",
+          "choices": {
+            "a": "An applause button. I'll be pressing it for myself too",
+            "b": "A chair by the door for whoever comes in next",
+            "c": "An “open me” box with a different surprise every week",
+            "d": "A little pair of binoculars for the window"
+          }
+        }
+      },
+      "q32": {
+        "scoring": {
+          "a": {
+            "mainType": "sunbeam",
+            "secondaryType": "greeter"
+          },
+          "b": {
+            "mainType": "sprinter",
+            "secondaryType": "courier"
+          },
+          "c": {
+            "mainType": "kneader",
+            "secondaryType": "sunbeam"
+          },
+          "d": {
+            "mainType": "courier",
+            "secondaryType": "lookout"
+          }
+        },
+        "ja": {
+          "text": "とてもいい一日だった。明日の自分に残すなら？",
+          "choices": {
+            "a": "予定表の午後に、何も書かない一時間",
+            "b": "思いついた遊びを玄関のメモに大きく書く",
+            "c": "朝すぐ使えるよう、いつものマグを出しておく",
+            "d": "好きなおやつを一個隠す。明日の私へのお土産"
+          }
+        },
+        "en": {
+          "text": "It's been a lovely day. What do you leave for tomorrow?",
+          "choices": {
+            "a": "An hour of lovely empty space in my afternoon calendar",
+            "b": "A big note by the door with the game I just dreamed up",
+            "c": "My usual mug on the counter, ready for breakfast",
+            "d": "A favorite snack tucked away as a gift to tomorrow's me"
+          }
+        }
+      }
+    }
+  },
+  "results": {
+    "ja": {
+      "keyboard": {
+        "displayName": "キーボード占領猫",
+        "visualKey": "house-cat-keyboard",
+        "variations": {
+          "a": {
+            "body": "カタカタ音が急に止まったら、そこにいるのはあなた。\n\n長いメールの途中でも、おなかを上にして「ここ、空いてますよ」と見上げます。気まずかった会議で最初に誰かを笑わせたのも、たぶんあなたです。"
+          },
+          "b": {
+            "body": "みんなが画面に夢中になると、いちばんよく見えるキーに前足を一つ。送信されたのは「っっっ」。\n\n返ってきたのは久しぶりの笑顔。用件はちゃんと伝わっています。"
+          },
+          "c": {
+            "body": "「もうちょっと待ってね」と言われたので、ちょっとだけ待ちました。次は手首にあごを載せます。\n\n甘えたいときにちゃんと甘えられるから、周りも少し素直になれます。"
+          }
+        },
+        "mottos": [
+          "用件は、なでて。",
+          "保存してから、かまって。",
+          "ここにいます。主にEnterの上に。"
+        ],
+        "good": {
+          "typeId": "greeter",
+          "reason": "前足で変な文字を打っても、玄関お見送り猫だけは「おかえり！」の返事をくれます。会話の始め方を選ばない二匹。"
+        },
+        "bad": {
+          "typeId": "lookout",
+          "reason": "窓辺の観察猫が鳥を数えている目の前に、ごろん。あなたを一羽に数えるかどうかで、調査が止まりました。"
+        }
+      },
+      "greeter": {
+        "displayName": "玄関お見送り猫",
+        "visualKey": "house-cat-greeter",
+        "variations": {
+          "a": {
+            "body": "家族の靴ひもが結ばれるまで、玄関マットの係はあなたです。\n\n最後にしっぽをひと振り。それだけなのに、忘れ物を取りに戻った人にも二回目の「いってらっしゃい」があります。"
+          },
+          "b": {
+            "body": "鍵の音を聞き分けて、扉が開くころには定位置に。\n\n特別な言葉より「帰ってくるの、分かってたよ」が得意です。ただし隣の家の鍵だった日は、ひとりで毛づくろいを始めます。"
+          },
+          "c": {
+            "body": "遊びに来た人が緊張していると、すっと片方のスリッパを空けてあげます。\n\n「どうぞ」の大きさがちょうどいい人。もう片方は、さっきまで温めていたので少々お待ちを。"
+          }
+        },
+        "mottos": [
+          "いってらっしゃいは何度でも。",
+          "鍵の音で分かります。",
+          "おかえりの席、空いてるよ。"
+        ],
+        "good": {
+          "typeId": "keyboard",
+          "reason": "キーボード占領猫の派手なお出迎えに、あなたのしっぽがそっと続きます。帰宅した人は二回うれしい。"
+        },
+        "bad": {
+          "typeId": "kneader",
+          "reason": "あなたは靴が見えたら出発の合図。毛布ふみふみ猫は、ちょうど座り心地が仕上がったところ。玄関とソファで別々の式典が始まります。"
+        }
+      },
+      "box": {
+        "displayName": "段ボール即入居猫",
+        "visualKey": "house-cat-box",
+        "variations": {
+          "a": {
+            "body": "中身を出した瞬間、もう入居済み。\n\n間取りは一部屋、窓は持ち手の穴が二つ。足りないものより、ここで何ができるかを先に考えます。引っ越し代は、またたび払いで。"
+          },
+          "b": {
+            "body": "ちょっと小さい箱ほど、あなたの目が光ります。\n\n片足を入れて、向きを変えて、しっぽだけ外に出す。収まったことにして満足できる、その発想の広さが持ち味です。"
+          },
+          "c": {
+            "body": "周りが新しいおもちゃの説明書を読んでいる間に、あなたはその箱に横穴を発見。\n\n数分後にはみんなが穴から手を振っています。遊びの入口を見つけるのがうまいんです。"
+          }
+        },
+        "mottos": [
+          "内見は一秒。",
+          "しっぽは別室。",
+          "空き箱ありますか。"
+        ],
+        "good": {
+          "typeId": "sprinter",
+          "reason": "あなたが新居に裏口を作れば、深夜の運動会猫が試走を担当。段ボール一個で、秘密のサーキットが開通します。"
+        },
+        "bad": {
+          "typeId": "courier",
+          "reason": "あなたが入居した箱は、おみやげ配達猫がちょうど贈り物を詰める予定でした。ふたを開けた相手は、中からお辞儀されます。"
+        }
+      },
+      "lookout": {
+        "displayName": "窓辺の観察猫",
+        "visualKey": "house-cat-lookout",
+        "variations": {
+          "a": {
+            "body": "電線の鳥は三羽。いつもの赤い自転車は今日はまだ。\n\nぼんやり外を見ているようで、小さな変化をよく覚えています。鳥が四羽になった瞬間だけ、しっぽの先が速報を出します。"
+          },
+          "b": {
+            "body": "みんなが「静かな午後だね」と言うころ、向かいの窓に初めて黄色い花が咲いたのを知っている。\n\n話し始めるまで少しかかるけれど、あなたの話には景色があります。"
+          },
+          "c": {
+            "body": "鳥の鳴き声が止まり、耳だけが先に振り返ります。\n\n慌てて駆け寄る前に、何が変わったかを確かめる派。探し物をしている人に「あの棚の下」と言えるのは、たいていあなたです。"
+          }
+        },
+        "mottos": [
+          "本日の鳥、三羽。",
+          "あと一分だけ観察。",
+          "耳は起きています。"
+        ],
+        "good": {
+          "typeId": "courier",
+          "reason": "窓辺から見つけたきれいな葉っぱを教えると、おみやげ配達猫が拾いに行きます。見つける係と届ける係の名コンビ。"
+        },
+        "bad": {
+          "typeId": "keyboard",
+          "reason": "せっかくの観察時間にキーボード占領猫が視界の真ん中でポーズ。今日の記録には、鳥より長い「猫」の欄ができます。"
+        }
+      },
+      "sunbeam": {
+        "displayName": "日なた追いかけ猫",
+        "visualKey": "house-cat-sunbeam",
+        "variations": {
+          "a": {
+            "body": "午後になると、床の日なたが少しずつ移動します。あなたも少しずつ移動します。\n\n何もしていないようで、部屋でいちばん気持ちのいい場所を一日じゅう外さない達人です。"
+          },
+          "b": {
+            "body": "予定が一つ空いたら、空いたまま受け取れる人。\n\n日なたにおなかを向けてひっくり返ると、隣の人まで肩の力を抜き始めます。休憩係に任命されました。就任式は昼寝のあとです。"
+          },
+          "c": {
+            "body": "昨日のお気に入りの場所が日陰なら、今日は椅子の脚の間へ。\n\n心地よさの探し方を知っているから、昨日と同じ場所にこだわらなくていい。しっぽ一本ぶん、席も空けてあります。"
+          }
+        },
+        "mottos": [
+          "日なた集合。",
+          "急用は雲が来てから。",
+          "一匹ぶん、詰めます。"
+        ],
+        "good": {
+          "typeId": "kneader",
+          "reason": "毛布ふみふみ猫が整えた場所に、あなたが午後いちばんの日差しを案内。目を開けていられないほど快適です。"
+        },
+        "bad": {
+          "typeId": "sprinter",
+          "reason": "あなたの昼寝場所が、深夜の運動会猫の第3コーナーと重なりました。いつもの静けさに、時々ドドドが混じります。"
+        }
+      },
+      "sprinter": {
+        "displayName": "深夜の運動会猫",
+        "visualKey": "house-cat-sprinter",
+        "variations": {
+          "a": {
+            "body": "夜中に突然、廊下が直線コースに見えました。\n\n合図も観客もいりません。やりたいと思った瞬間の一歩が軽い人です。ゴールで何をする予定だったかは、走ってから思い出します。"
+          },
+          "b": {
+            "body": "「五分だけ遊ぶ？」の「五」で、もうソファの向こう。\n\n始める勢いがすごいので、見ていた人までつられて立ち上がります。五分後、言い出した人だけが息を切らしています。"
+          },
+          "c": {
+            "body": "丸めた紙が床を転がった。それだけで今夜の予定が決まります。\n\n準備が足りなくても、とりあえず楽しく始められるのが得意技。表彰台には洗濯かごを借りました。"
+          }
+        },
+        "mottos": [
+          "廊下、空いてる？",
+          "本番は二周目。",
+          "位置について、もういない。"
+        ],
+        "good": {
+          "typeId": "box",
+          "reason": "段ボール即入居猫が箱にトンネルを開けた瞬間、あなたはもう反対側にいます。コース設計者も納得の試運転。"
+        },
+        "bad": {
+          "typeId": "sunbeam",
+          "reason": "日なた追いかけ猫がベストな寝床に着いた瞬間、あなたのスタート時間。二匹の時計、どうやら時差があります。"
+        }
+      },
+      "kneader": {
+        "displayName": "毛布ふみふみ猫",
+        "visualKey": "house-cat-kneader",
+        "variations": {
+          "a": {
+            "body": "右、左、右、左。毛布の手触りがちょうどよくなるまで、今夜も仕込み中です。\n\nせかされている人の隣で、いつもの調子を取り戻せる小さな時間をつくります。パンは焼けませんが、眠気は焼きたて。"
+          },
+          "b": {
+            "body": "昨日と同じマグ、同じ椅子、少しだけふっくらした毛布。\n\nあなたのひと手間は目立たないけれど、座った人が「あ、いいな」と気づくものです。職人はそのころ、端っこで丸くなっています。"
+          },
+          "c": {
+            "body": "悩みを聞くとき、答えを急いで出すより、相手のペースに合わせて隣にいます。\n\nふみふみのリズムがひと区切りつくころには、話す人の声も少し柔らかくなっています。"
+          }
+        },
+        "mottos": [
+          "ただいま仕込み中。",
+          "右、左、ひと休み。",
+          "ふっくらしたら呼びます。"
+        ],
+        "good": {
+          "typeId": "sunbeam",
+          "reason": "日なた追いかけ猫が見つけた特等席に、あなたの毛布を一枚。席がよすぎて、二匹とも予約の延長を希望しています。"
+        },
+        "bad": {
+          "typeId": "greeter",
+          "reason": "あと三回で毛布が仕上がるところへ、玄関お見送り猫から集合のお知らせ。いい仕事をしたい気持ちは同じでも、締切が少し違います。"
+        }
+      },
+      "courier": {
+        "displayName": "おみやげ配達猫",
+        "visualKey": "house-cat-courier",
+        "variations": {
+          "a": {
+            "body": "朝スリッパを履こうとした人が、小さなねずみのおもちゃを見つけます。\n\nあなたが夜中に選んだ、とっておきの一匹。「これ好きそう」が浮かぶと、その人の手に届くところまでが楽しみです。"
+          },
+          "b": {
+            "body": "散歩の途中できれいな葉っぱを見つけたら、形を覚えるより先に、渡したい相手の顔が浮かびます。\n\nときどきおみやげのほうが大きくて、後ろ向きの配達になります。"
+          },
+          "c": {
+            "body": "言いたかったお礼を、翌朝まで覚えている人です。\n\n枕元にそっと置かれたおもちゃが、あなたなりのお手紙。お返事は、その場で一回投げてくれれば大丈夫です。"
+          }
+        },
+        "mottos": [
+          "これ、きみのぶん。",
+          "配達先は覚えてます。",
+          "受領印はなでて一回。"
+        ],
+        "good": {
+          "typeId": "lookout",
+          "reason": "窓辺の観察猫は、誰がどのおもちゃを好きか知っています。あなたが届ければ、宛先ぴったりの贈り物になります。"
+        },
+        "bad": {
+          "typeId": "box",
+          "reason": "贈り物の箱を探して戻ってきたら、段ボール即入居猫がもうくつろいでいます。発送までに、まず家賃の交渉が必要です。"
+        }
+      }
+    },
+    "en": {
+      "keyboard": {
+        "displayName": "Keyboard Cat",
+        "visualKey": "house-cat-keyboard",
+        "variations": {
+          "a": {
+            "body": "The typing stops halfway through an important email.\n\nThere you are, belly up across the keys, offering a perfectly good place to put those hands. When a meeting gets awkward, you're usually the one who gets the first laugh."
+          },
+          "b": {
+            "body": "When everyone's eyes are on the screen, you put one paw on the most visible key. The message says “fffff.”\n\nThe person reading it smiles for the first time all afternoon. Message received."
+          },
+          "c": {
+            "body": "They asked for one more minute. You gave them a minute. Now your chin is resting on their wrist.\n\nYou're good at asking for company, which makes it easier for everyone else to admit they'd like some too."
+          }
+        },
+        "mottos": [
+          "My message? Pet me.",
+          "Save your work. Then scritches.",
+          "Available for comment on the Enter key."
+        ],
+        "good": {
+          "typeId": "greeter",
+          "reason": "Even if your paws type pure gibberish, the Doorstep Greeter replies with a warm hello. Neither of you needs the perfect opening line."
+        },
+        "bad": {
+          "typeId": "lookout",
+          "reason": "The Windowsill Lookout is counting birds when you roll into view. The survey pauses while they decide whether you count as one."
+        }
+      },
+      "greeter": {
+        "displayName": "Doorstep Greeter",
+        "visualKey": "house-cat-greeter",
+        "variations": {
+          "a": {
+            "body": "You're on doormat duty until the last shoelace is tied.\n\nOne flick of your tail sends everyone on their way. Someone comes back for their keys and gets a whole second send-off."
+          },
+          "b": {
+            "body": "You know the jingle of familiar keys and you're in position before the door opens.\n\nBeing expected is a lovely thing to come home to. When it's the neighbor's keys, you turn the whole operation into a very convincing grooming session."
+          },
+          "c": {
+            "body": "When a nervous visitor arrives, you free up a slipper for them.\n\nYour welcome is just the right size. The other slipper is still warming under your belly and will be along shortly."
+          }
+        },
+        "mottos": [
+          "Every goodbye counts.",
+          "I know that jingle.",
+          "There's a spot for you here."
+        ],
+        "good": {
+          "typeId": "keyboard",
+          "reason": "The Keyboard Cat makes a big show of saying hello. Your tail curls around an ankle afterward. It's a lovely double welcome."
+        },
+        "bad": {
+          "typeId": "kneader",
+          "reason": "Shoes mean it's time for your send-off. The Blanket Baker has just finished preparing a seat. Two ceremonies begin at opposite ends of the hall."
+        }
+      },
+      "box": {
+        "displayName": "Box Inspector",
+        "visualKey": "house-cat-box",
+        "variations": {
+          "a": {
+            "body": "The parcel is barely unpacked and you've moved in.\n\nOne room, two handle-hole windows. You see what a place could become before you see what's missing. Rent is payable in catnip."
+          },
+          "b": {
+            "body": "The smaller the box, the brighter your eyes.\n\nOne paw in, turn sideways, tail through the flap. It fits by your definition, which has always had more room than the box."
+          },
+          "c": {
+            "body": "While everyone studies the instructions for the new toy, you've discovered a side opening in the carton.\n\nMinutes later everyone's waving through it. You have an eye for where the fun gets in."
+          }
+        },
+        "mottos": [
+          "Viewing time: one second.",
+          "The tail has its own annex.",
+          "Any vacancies in cardboard?"
+        ],
+        "good": {
+          "typeId": "sprinter",
+          "reason": "You put a back door in the box. The Midnight Sprinter takes the first lap. That's a whole secret racetrack for the price of a parcel."
+        },
+        "bad": {
+          "typeId": "courier",
+          "reason": "The Toy Courier was about to wrap your new home as a gift. Whoever opens it will be greeted by a small, very polite tenant."
+        }
+      },
+      "lookout": {
+        "displayName": "Windowsill Lookout",
+        "visualKey": "house-cat-lookout",
+        "variations": {
+          "a": {
+            "body": "Three birds on the wire. The usual red bike hasn't passed yet.\n\nYou might look miles away, but you're keeping track of the tiniest changes. A fourth bird lands and the tip of your tail delivers the bulletin."
+          },
+          "b": {
+            "body": "Everyone calls it a quiet afternoon. You know the yellow flower in the opposite window opened for the first time today.\n\nYou take a moment to tell a story, but there's always a view in it."
+          },
+          "c": {
+            "body": "The birds fall quiet and your ears turn before the rest of you.\n\nYou like to work out what changed before leaping up. When someone loses something, you're usually the one who says, “Under that shelf.”"
+          }
+        },
+        "mottos": [
+          "Three birds so far.",
+          "One more minute of fieldwork.",
+          "My ears are on duty."
+        ],
+        "good": {
+          "typeId": "courier",
+          "reason": "You spot the prettiest leaf from the window. The Toy Courier goes to fetch it. One excellent scout, one delighted delivery service."
+        },
+        "bad": {
+          "typeId": "keyboard",
+          "reason": "The Keyboard Cat poses in the middle of your view. Today's field notes end up with a longer entry for “cat” than for “birds.”"
+        }
+      },
+      "sunbeam": {
+        "displayName": "Sunbeam Seeker",
+        "visualKey": "house-cat-sunbeam",
+        "variations": {
+          "a": {
+            "body": "All afternoon the patch of sunlight inches across the floor. So do you.\n\nIt looks like a day spent doing very little, but you haven't missed the best seat in the house by so much as a whisker."
+          },
+          "b": {
+            "body": "When a slot opens in your calendar, you let it stay open.\n\nYou roll over in the sunlight and even the person next to you drops their shoulders. You've been elected Head of Breaks. The ceremony is after your nap."
+          },
+          "c": {
+            "body": "Yesterday's favorite spot is in the shade, so today you're between two chair legs.\n\nYou know what feels good well enough to find it somewhere new. You've left a tail's width of room for company."
+          }
+        },
+        "mottos": [
+          "Meet me in the sunny patch.",
+          "Urgent business can wait for a cloud.",
+          "Room for one more."
+        ],
+        "good": {
+          "typeId": "kneader",
+          "reason": "The Blanket Baker fluffs the bedding. You find the afternoon light. The result is so comfortable that neither of you can keep your eyes open."
+        },
+        "bad": {
+          "typeId": "sprinter",
+          "reason": "Your nap spot overlaps with turn three of the Midnight Sprinter's racetrack. The afternoon soundtrack now includes the occasional thundering lap."
+        }
+      },
+      "sprinter": {
+        "displayName": "Midnight Sprinter",
+        "visualKey": "house-cat-sprinter",
+        "variations": {
+          "a": {
+            "body": "At midnight the hallway suddenly looks like a straightaway.\n\nWho needs a starting pistol? When an idea hits, your feet take it seriously. What you meant to do at the finish line may come back to you on lap two."
+          },
+          "b": {
+            "body": "Someone says, “Fancy a quick game?” and you're behind the sofa before they reach “game.”\n\nYour enthusiasm gets even the spectators on their feet. Five minutes later, the person who suggested it needs a breather."
+          },
+          "c": {
+            "body": "A paper ball rolls across the floor. Your evening is sorted.\n\nYou can get a good game going with almost nothing to hand. The laundry basket has kindly agreed to serve as the winner's podium."
+          }
+        },
+        "mottos": [
+          "Hallway clear?",
+          "Lap two is the real event.",
+          "Ready, set, already gone."
+        ],
+        "good": {
+          "typeId": "box",
+          "reason": "The Box Inspector cuts a tunnel through the carton and you're already out the other side. Even the course designer approves of that test run."
+        },
+        "bad": {
+          "typeId": "sunbeam",
+          "reason": "The Sunbeam Seeker reaches peak napping conditions just as your race begins. Your body clocks appear to live in different time zones."
+        }
+      },
+      "kneader": {
+        "displayName": "Blanket Baker",
+        "visualKey": "house-cat-kneader",
+        "variations": {
+          "a": {
+            "body": "Right paw, left paw. You're working the blanket until the texture is just so.\n\nAround a hurried friend, your steady little ritual makes the room feel slower. There's no actual bread, but the drowsiness is fresh from the oven."
+          },
+          "b": {
+            "body": "Same mug, same chair, slightly fluffier blanket.\n\nYour little touches are easy to miss until someone sits down and goes, “Oh, that's nice.” By then the craftsperson is curled up in a corner."
+          },
+          "c": {
+            "body": "When a friend is working through something, you settle beside them and let them set the pace.\n\nBy the end of a good kneading session, their voice has usually gone a little softer too."
+          }
+        },
+        "mottos": [
+          "A fresh batch is underway.",
+          "Right, left, rest.",
+          "I'll call you when it's fluffy."
+        ],
+        "good": {
+          "typeId": "sunbeam",
+          "reason": "The Sunbeam Seeker finds the prime spot and you supply the blanket. Both cats would like to extend their booking."
+        },
+        "bad": {
+          "typeId": "greeter",
+          "reason": "Three more presses and the blanket will be perfect. Then the Doorstep Greeter calls everyone to the hall. You're both dedicated. Your deadlines differ."
+        }
+      },
+      "courier": {
+        "displayName": "Toy Courier",
+        "visualKey": "house-cat-courier",
+        "variations": {
+          "a": {
+            "body": "Someone slips a foot into a slipper and discovers a tiny toy mouse.\n\nYou picked that one specially last night. The fun of spotting something a friend might love lasts all the way to their doorstep."
+          },
+          "b": {
+            "body": "Find a beautiful leaf and before you've even registered its shape, you know who should have it.\n\nOccasionally the souvenir is bigger than the courier. Those deliveries have to be made in reverse."
+          },
+          "c": {
+            "body": "You're the one who remembers the thank-you you meant to say yesterday.\n\nA toy beside the pillow is your handwritten note. To reply, the recipient need only throw it once."
+          }
+        },
+        "mottos": [
+          "This one's yours.",
+          "I know the address.",
+          "One head scratch counts as a signature."
+        ],
+        "good": {
+          "typeId": "lookout",
+          "reason": "The Windowsill Lookout knows who likes which toy. With you on delivery duty, every mouse finds the right doorstep."
+        },
+        "bad": {
+          "typeId": "box",
+          "reason": "You find the perfect gift box. The Box Inspector has already made themself comfortable inside. Shipping will have to wait for a tenancy discussion."
+        }
+      }
+    }
+  },
+  "home": {
+    "id": "house-cat",
+    "icon": {
+      "emoji": "🐈",
+      "label": {
+        "ja": "家猫",
+        "en": "House cat"
+      }
+    },
+    "cardTitle": {
+      "ja": {
+        "line1": "家猫",
+        "line2": "タイプ診断"
+      },
+      "en": {
+        "line1": "House Cat",
+        "line2": "Type"
+      }
+    },
+    "description": {
+      "ja": "もしもあなたが家猫だったら？",
+      "en": "Would you claim the keyboard or squeeze into the delivery box?"
+    },
+    "accessibleLabel": {
+      "ja": "家猫タイプ診断を始める",
+      "en": "Start the House Cat Type quiz"
+    }
+  }
+}

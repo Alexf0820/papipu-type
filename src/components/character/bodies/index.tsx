@@ -318,3 +318,10 @@ export function stationeryBody(asset: string, faceTransform: string) {
     );
   };
 }
+
+/** Complete illustrations carry the character's own expression. */
+export function illustratedBody(src: string) {
+  return function IllustratedBody() {
+    return <CharacterArtwork src={src} />;
+  };
+}

@@ -8,7 +8,10 @@ import { UI_LABELS } from "@/lib/brand/labels";
 
 import type { CharacterBodyProps } from "../types";
 
-type ArtworkProps = CharacterBodyProps & { src: string; faceTransform: string };
+type ArtworkProps = { src: string } & (
+  | (CharacterBodyProps & { faceTransform: string })
+  | { face?: never; faceTransform?: never }
+);
 type ImageOutcome = { src: string; status: "ready" | "error" };
 
 export function CharacterArtwork({ src, face, faceTransform }: ArtworkProps) {
@@ -54,9 +57,11 @@ export function CharacterArtwork({ src, face, faceTransform }: ArtworkProps) {
           }}
           onError={() => setOutcome({ src, status: "error" })}
         />
-        <svg viewBox="0 0 512 512" className="absolute inset-0 h-full w-full">
-          <g transform={faceTransform}>{face}</g>
-        </svg>
+        {face && (
+          <svg viewBox="0 0 512 512" className="absolute inset-0 h-full w-full">
+            <g transform={faceTransform}>{face}</g>
+          </svg>
+        )}
       </div>
     </div>
   );

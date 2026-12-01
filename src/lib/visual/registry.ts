@@ -1,4 +1,5 @@
 import {
+  illustratedBody,
   stationeryBody,
   PizzaMargheritaBody, PizzaPepperoniBody, PizzaQuattroFormaggiBody, PizzaMushroomBody, PizzaSeafoodBody, PizzaHawaiianBody, PizzaVeggieBody, PizzaMarinaraBody,
   ChairBody,
@@ -80,6 +81,14 @@ const VISUALS: Record<VisualKey, VisualDefinition> = {
   "stationery-pencil": { Body: stationeryBody("/characters/stationery-pencil.png", "translate(255 246) scale(0.78)") },
   "stationery-eraser": { Body: stationeryBody("/characters/stationery-eraser.png", "translate(318 253) scale(0.89)") },
   "stationery-highlighter": { Body: stationeryBody("/characters/stationery-highlighter.png", "translate(255 249) scale(0.85)") },
+  "house-cat-keyboard": { Body: illustratedBody("/characters/house-cat/keyboard.webp") },
+  "house-cat-greeter": { Body: illustratedBody("/characters/house-cat/greeter.webp") },
+  "house-cat-box": { Body: illustratedBody("/characters/house-cat/box.webp") },
+  "house-cat-lookout": { Body: illustratedBody("/characters/house-cat/lookout.webp") },
+  "house-cat-sunbeam": { Body: illustratedBody("/characters/house-cat/sunbeam.webp") },
+  "house-cat-sprinter": { Body: illustratedBody("/characters/house-cat/sprinter.webp") },
+  "house-cat-kneader": { Body: illustratedBody("/characters/house-cat/kneader.webp") },
+  "house-cat-courier": { Body: illustratedBody("/characters/house-cat/courier.webp") },
 };
 
 export function getVisual(key: string): VisualDefinition | undefined {

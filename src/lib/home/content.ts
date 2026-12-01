@@ -179,6 +179,13 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
     description: { ja: "もしあなたが文房具だったら？", en: "Which piece of stationery would you be?" },
     accessibleLabel: { ja: "文房具タイプ診断を始める", en: "Start the Stationery Type quiz" },
   },
+  {
+    id: "house-cat",
+    icon: { emoji: "🐈", label: { ja: "家猫", en: "House cat" } },
+    cardTitle: { ja: { line1: "家猫", line2: "タイプ診断" }, en: { line1: "House Cat", line2: "Type" } },
+    description: { ja: "もしもあなたが家猫だったら？", en: "Would you claim the keyboard or squeeze into the delivery box?" },
+    accessibleLabel: { ja: "家猫タイプ診断を始める", en: "Start the House Cat Type quiz" },
+  },
 ];
 
 /** Primary quiz linked from the hero main CTA. */
