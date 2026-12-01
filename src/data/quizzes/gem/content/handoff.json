@@ -1308,7 +1308,7 @@
   "results": {
     "ja": {
       "diamond": {
-        "displayName": "そこだけは譲れないダイヤモンド",
+        "displayName": "ダイヤモンド",
         "visualKey": "gem-diamond",
         "variations": {
           "a": {
@@ -1336,7 +1336,7 @@
         }
       },
       "ruby": {
-        "displayName": "一番に手が上がるルビー",
+        "displayName": "ルビー",
         "visualKey": "gem-ruby",
         "variations": {
           "a": {
@@ -1364,7 +1364,7 @@
         }
       },
       "sapphire": {
-        "displayName": "小さな違いに気づくサファイア",
+        "displayName": "サファイア",
         "visualKey": "gem-sapphire",
         "variations": {
           "a": {
@@ -1392,7 +1392,7 @@
         }
       },
       "emerald": {
-        "displayName": "芽が出るまで待てるエメラルド",
+        "displayName": "エメラルド",
         "visualKey": "gem-emerald",
         "variations": {
           "a": {
@@ -1420,7 +1420,7 @@
         }
       },
       "opal": {
-        "displayName": "横から見るとひらめくオパール",
+        "displayName": "オパール",
         "visualKey": "gem-opal",
         "variations": {
           "a": {
@@ -1448,7 +1448,7 @@
         }
       },
       "amethyst": {
-        "displayName": "あと一行だけのアメジスト",
+        "displayName": "アメジスト",
         "visualKey": "gem-amethyst",
         "variations": {
           "a": {
@@ -1476,7 +1476,7 @@
         }
       },
       "pearl": {
-        "displayName": "席をひとつ詰めるパール",
+        "displayName": "パール",
         "visualKey": "gem-pearl",
         "variations": {
           "a": {
@@ -1504,7 +1504,7 @@
         }
       },
       "citrine": {
-        "displayName": "おやつ係の太陽シトリン",
+        "displayName": "シトリン",
         "visualKey": "gem-citrine",
         "variations": {
           "a": {
@@ -1534,7 +1534,7 @@
     },
     "en": {
       "diamond": {
-        "displayName": "One-Rule Diamond",
+        "displayName": "Diamond",
         "visualKey": "gem-diamond",
         "variations": {
           "a": {
@@ -1562,7 +1562,7 @@
         }
       },
       "ruby": {
-        "displayName": "First-Hand-Up Ruby",
+        "displayName": "Ruby",
         "visualKey": "gem-ruby",
         "variations": {
           "a": {
@@ -1590,7 +1590,7 @@
         }
       },
       "sapphire": {
-        "displayName": "Spot-the-Detail Sapphire",
+        "displayName": "Sapphire",
         "visualKey": "gem-sapphire",
         "variations": {
           "a": {
@@ -1618,7 +1618,7 @@
         }
       },
       "emerald": {
-        "displayName": "Give-It-Time Emerald",
+        "displayName": "Emerald",
         "visualKey": "gem-emerald",
         "variations": {
           "a": {
@@ -1646,7 +1646,7 @@
         }
       },
       "opal": {
-        "displayName": "Look-Again Opal",
+        "displayName": "Opal",
         "visualKey": "gem-opal",
         "variations": {
           "a": {
@@ -1674,7 +1674,7 @@
         }
       },
       "amethyst": {
-        "displayName": "One-More-Line Amethyst",
+        "displayName": "Amethyst",
         "visualKey": "gem-amethyst",
         "variations": {
           "a": {
@@ -1702,7 +1702,7 @@
         }
       },
       "pearl": {
-        "displayName": "Scoot-Over Pearl",
+        "displayName": "Pearl",
         "visualKey": "gem-pearl",
         "variations": {
           "a": {
@@ -1730,7 +1730,7 @@
         }
       },
       "citrine": {
-        "displayName": "Snack-Break Sunshine Citrine",
+        "displayName": "Citrine",
         "visualKey": "gem-citrine",
         "variations": {
           "a": {

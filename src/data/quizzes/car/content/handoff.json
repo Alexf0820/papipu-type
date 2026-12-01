@@ -1308,7 +1308,7 @@
   "results": {
     "ja": {
       "sports": {
-        "displayName": "一番乗りのスポーツカー",
+        "displayName": "スポーツカー",
         "visualKey": "car-sports",
         "variations": {
           "a": {
@@ -1336,7 +1336,7 @@
         }
       },
       "suv": {
-        "displayName": "わき道探検SUV",
+        "displayName": "SUV",
         "visualKey": "car-suv",
         "variations": {
           "a": {
@@ -1364,7 +1364,7 @@
         }
       },
       "minivan": {
-        "displayName": "もう一人乗れるミニバン",
+        "displayName": "ミニバン",
         "visualKey": "car-minivan",
         "variations": {
           "a": {
@@ -1392,7 +1392,7 @@
         }
       },
       "compact": {
-        "displayName": "小回り上手なコンパクトカー",
+        "displayName": "コンパクトカー",
         "visualKey": "car-compact",
         "variations": {
           "a": {
@@ -1420,7 +1420,7 @@
         }
       },
       "sedan": {
-        "displayName": "五分前到着のセダン",
+        "displayName": "セダン",
         "visualKey": "car-sedan",
         "variations": {
           "a": {
@@ -1448,7 +1448,7 @@
         }
       },
       "convertible": {
-        "displayName": "風まかせのオープンカー",
+        "displayName": "オープンカー",
         "visualKey": "car-convertible",
         "variations": {
           "a": {
@@ -1476,7 +1476,7 @@
         }
       },
       "camper": {
-        "displayName": "お茶が沸くまでキャンピングカー",
+        "displayName": "キャンピングカー",
         "visualKey": "car-camper",
         "variations": {
           "a": {
@@ -1504,7 +1504,7 @@
         }
       },
       "truck": {
-        "displayName": "よろずお助け軽トラ",
+        "displayName": "軽トラ",
         "visualKey": "car-truck",
         "variations": {
           "a": {
@@ -1534,7 +1534,7 @@
     },
     "en": {
       "sports": {
-        "displayName": "First-Off-the-Line Sports Car",
+        "displayName": "Sports Car",
         "visualKey": "car-sports",
         "variations": {
           "a": {
@@ -1562,7 +1562,7 @@
         }
       },
       "suv": {
-        "displayName": "Detour Scout SUV",
+        "displayName": "SUV",
         "visualKey": "car-suv",
         "variations": {
           "a": {
@@ -1590,7 +1590,7 @@
         }
       },
       "minivan": {
-        "displayName": "Room-for-One-More Minivan",
+        "displayName": "Minivan",
         "visualKey": "car-minivan",
         "variations": {
           "a": {
@@ -1618,7 +1618,7 @@
         }
       },
       "compact": {
-        "displayName": "Small-Gap Hatchback",
+        "displayName": "Hatchback",
         "visualKey": "car-compact",
         "variations": {
           "a": {
@@ -1646,7 +1646,7 @@
         }
       },
       "sedan": {
-        "displayName": "Five-Minutes-Early Sedan",
+        "displayName": "Sedan",
         "visualKey": "car-sedan",
         "variations": {
           "a": {
@@ -1674,7 +1674,7 @@
         }
       },
       "convertible": {
-        "displayName": "Top-Down Convertible",
+        "displayName": "Convertible",
         "visualKey": "car-convertible",
         "variations": {
           "a": {
@@ -1702,7 +1702,7 @@
         }
       },
       "camper": {
-        "displayName": "Kettle-On Camper RV",
+        "displayName": "Camper RV",
         "visualKey": "car-camper",
         "variations": {
           "a": {
@@ -1730,7 +1730,7 @@
         }
       },
       "truck": {
-        "displayName": "Can-Do Kei Truck",
+        "displayName": "Kei Truck",
         "visualKey": "car-truck",
         "variations": {
           "a": {

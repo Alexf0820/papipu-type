@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const gemResultContentEn: QuizResultContent = {
   "diamond": {
-    "displayName": "One-Rule Diamond",
+    "displayName": "Diamond",
     "visualKey": "gem-diamond",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "ruby": {
-    "displayName": "First-Hand-Up Ruby",
+    "displayName": "Ruby",
     "visualKey": "gem-ruby",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "sapphire": {
-    "displayName": "Spot-the-Detail Sapphire",
+    "displayName": "Sapphire",
     "visualKey": "gem-sapphire",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "emerald": {
-    "displayName": "Give-It-Time Emerald",
+    "displayName": "Emerald",
     "visualKey": "gem-emerald",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "opal": {
-    "displayName": "Look-Again Opal",
+    "displayName": "Opal",
     "visualKey": "gem-opal",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "amethyst": {
-    "displayName": "One-More-Line Amethyst",
+    "displayName": "Amethyst",
     "visualKey": "gem-amethyst",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "pearl": {
-    "displayName": "Scoot-Over Pearl",
+    "displayName": "Pearl",
     "visualKey": "gem-pearl",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const gemResultContentEn: QuizResultContent = {
     }
   },
   "citrine": {
-    "displayName": "Snack-Break Sunshine Citrine",
+    "displayName": "Citrine",
     "visualKey": "gem-citrine",
     "variations": {
       "a": {
