@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const carResultContentJa: QuizResultContent = {
   "sports": {
-    "displayName": "一番乗りのスポーツカー",
+    "displayName": "スポーツカー",
     "visualKey": "car-sports",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "suv": {
-    "displayName": "わき道探検SUV",
+    "displayName": "SUV",
     "visualKey": "car-suv",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "minivan": {
-    "displayName": "もう一人乗れるミニバン",
+    "displayName": "ミニバン",
     "visualKey": "car-minivan",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "compact": {
-    "displayName": "小回り上手なコンパクトカー",
+    "displayName": "コンパクトカー",
     "visualKey": "car-compact",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "sedan": {
-    "displayName": "五分前到着のセダン",
+    "displayName": "セダン",
     "visualKey": "car-sedan",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "convertible": {
-    "displayName": "風まかせのオープンカー",
+    "displayName": "オープンカー",
     "visualKey": "car-convertible",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "camper": {
-    "displayName": "お茶が沸くまでキャンピングカー",
+    "displayName": "キャンピングカー",
     "visualKey": "car-camper",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const carResultContentJa: QuizResultContent = {
     }
   },
   "truck": {
-    "displayName": "よろずお助け軽トラ",
+    "displayName": "軽トラ",
     "visualKey": "car-truck",
     "variations": {
       "a": {

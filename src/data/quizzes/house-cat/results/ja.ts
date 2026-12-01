@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const houseCatResultContentJa: QuizResultContent = {
   "keyboard": {
-    "displayName": "キーボード占領猫",
+    "displayName": "茶トラ",
     "visualKey": "house-cat-keyboard",
     "variations": {
       "a": {
@@ -22,15 +22,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "greeter",
-      "reason": "前足で変な文字を打っても、玄関お見送り猫だけは「おかえり！」の返事をくれます。会話の始め方を選ばない二匹。"
+      "reason": "前足で変な文字を打っても、白黒ハチワレだけは「おかえり！」の返事をくれます。会話の始め方を選ばない二匹。"
     },
     "bad": {
       "typeId": "lookout",
-      "reason": "窓辺の観察猫が鳥を数えている目の前に、ごろん。あなたを一羽に数えるかどうかで、調査が止まりました。"
+      "reason": "サバトラが鳥を数えている目の前に、ごろん。あなたを一羽に数えるかどうかで、調査が止まりました。"
     }
   },
   "greeter": {
-    "displayName": "玄関お見送り猫",
+    "displayName": "白黒ハチワレ",
     "visualKey": "house-cat-greeter",
     "variations": {
       "a": {
@@ -50,15 +50,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "keyboard",
-      "reason": "キーボード占領猫の派手なお出迎えに、あなたのしっぽがそっと続きます。帰宅した人は二回うれしい。"
+      "reason": "茶トラの派手なお出迎えに、あなたのしっぽがそっと続きます。帰宅した人は二回うれしい。"
     },
     "bad": {
       "typeId": "kneader",
-      "reason": "あなたは靴が見えたら出発の合図。毛布ふみふみ猫は、ちょうど座り心地が仕上がったところ。玄関とソファで別々の式典が始まります。"
+      "reason": "あなたは靴が見えたら出発の合図。グレー白猫は、ちょうど座り心地が仕上がったところ。玄関とソファで別々の式典が始まります。"
     }
   },
   "box": {
-    "displayName": "段ボール即入居猫",
+    "displayName": "三毛猫",
     "visualKey": "house-cat-box",
     "variations": {
       "a": {
@@ -78,15 +78,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "sprinter",
-      "reason": "あなたが新居に裏口を作れば、深夜の運動会猫が試走を担当。段ボール一個で、秘密のサーキットが開通します。"
+      "reason": "あなたが新居に裏口を作れば、黒猫が試走を担当。段ボール一個で、秘密のサーキットが開通します。"
     },
     "bad": {
       "typeId": "courier",
-      "reason": "あなたが入居した箱は、おみやげ配達猫がちょうど贈り物を詰める予定でした。ふたを開けた相手は、中からお辞儀されます。"
+      "reason": "あなたが入居した箱は、キジトラがちょうど贈り物を詰める予定でした。ふたを開けた相手は、中からお辞儀されます。"
     }
   },
   "lookout": {
-    "displayName": "窓辺の観察猫",
+    "displayName": "サバトラ",
     "visualKey": "house-cat-lookout",
     "variations": {
       "a": {
@@ -106,15 +106,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "courier",
-      "reason": "窓辺から見つけたきれいな葉っぱを教えると、おみやげ配達猫が拾いに行きます。見つける係と届ける係の名コンビ。"
+      "reason": "窓辺から見つけたきれいな葉っぱを教えると、キジトラが拾いに行きます。見つける係と届ける係の名コンビ。"
     },
     "bad": {
       "typeId": "keyboard",
-      "reason": "せっかくの観察時間にキーボード占領猫が視界の真ん中でポーズ。今日の記録には、鳥より長い「猫」の欄ができます。"
+      "reason": "せっかくの観察時間に茶トラが視界の真ん中でポーズ。今日の記録には、鳥より長い「猫」の欄ができます。"
     }
   },
   "sunbeam": {
-    "displayName": "日なた追いかけ猫",
+    "displayName": "シャム柄",
     "visualKey": "house-cat-sunbeam",
     "variations": {
       "a": {
@@ -134,15 +134,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "kneader",
-      "reason": "毛布ふみふみ猫が整えた場所に、あなたが午後いちばんの日差しを案内。目を開けていられないほど快適です。"
+      "reason": "グレー白猫が整えた場所に、あなたが午後いちばんの日差しを案内。目を開けていられないほど快適です。"
     },
     "bad": {
       "typeId": "sprinter",
-      "reason": "あなたの昼寝場所が、深夜の運動会猫の第3コーナーと重なりました。いつもの静けさに、時々ドドドが混じります。"
+      "reason": "あなたの昼寝場所が、黒猫の第3コーナーと重なりました。いつもの静けさに、時々ドドドが混じります。"
     }
   },
   "sprinter": {
-    "displayName": "深夜の運動会猫",
+    "displayName": "黒猫",
     "visualKey": "house-cat-sprinter",
     "variations": {
       "a": {
@@ -162,15 +162,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "box",
-      "reason": "段ボール即入居猫が箱にトンネルを開けた瞬間、あなたはもう反対側にいます。コース設計者も納得の試運転。"
+      "reason": "三毛猫が箱にトンネルを開けた瞬間、あなたはもう反対側にいます。コース設計者も納得の試運転。"
     },
     "bad": {
       "typeId": "sunbeam",
-      "reason": "日なた追いかけ猫がベストな寝床に着いた瞬間、あなたのスタート時間。二匹の時計、どうやら時差があります。"
+      "reason": "シャム柄がベストな寝床に着いた瞬間、あなたのスタート時間。二匹の時計、どうやら時差があります。"
     }
   },
   "kneader": {
-    "displayName": "毛布ふみふみ猫",
+    "displayName": "グレー白猫",
     "visualKey": "house-cat-kneader",
     "variations": {
       "a": {
@@ -190,15 +190,15 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "sunbeam",
-      "reason": "日なた追いかけ猫が見つけた特等席に、あなたの毛布を一枚。席がよすぎて、二匹とも予約の延長を希望しています。"
+      "reason": "シャム柄が見つけた特等席に、あなたの毛布を一枚。席がよすぎて、二匹とも予約の延長を希望しています。"
     },
     "bad": {
       "typeId": "greeter",
-      "reason": "あと三回で毛布が仕上がるところへ、玄関お見送り猫から集合のお知らせ。いい仕事をしたい気持ちは同じでも、締切が少し違います。"
+      "reason": "あと三回で毛布が仕上がるところへ、白黒ハチワレから集合のお知らせ。いい仕事をしたい気持ちは同じでも、締切が少し違います。"
     }
   },
   "courier": {
-    "displayName": "おみやげ配達猫",
+    "displayName": "キジトラ",
     "visualKey": "house-cat-courier",
     "variations": {
       "a": {
@@ -218,11 +218,11 @@ export const houseCatResultContentJa: QuizResultContent = {
     ],
     "good": {
       "typeId": "lookout",
-      "reason": "窓辺の観察猫は、誰がどのおもちゃを好きか知っています。あなたが届ければ、宛先ぴったりの贈り物になります。"
+      "reason": "サバトラは、誰がどのおもちゃを好きか知っています。あなたが届ければ、宛先ぴったりの贈り物になります。"
     },
     "bad": {
       "typeId": "box",
-      "reason": "贈り物の箱を探して戻ってきたら、段ボール即入居猫がもうくつろいでいます。発送までに、まず家賃の交渉が必要です。"
+      "reason": "贈り物の箱を探して戻ってきたら、三毛猫がもうくつろいでいます。発送までに、まず家賃の交渉が必要です。"
     }
   }
 };

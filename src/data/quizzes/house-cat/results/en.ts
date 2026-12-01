@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const houseCatResultContentEn: QuizResultContent = {
   "keyboard": {
-    "displayName": "Keyboard Cat",
+    "displayName": "Ginger Tabby",
     "visualKey": "house-cat-keyboard",
     "variations": {
       "a": {
@@ -22,15 +22,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "greeter",
-      "reason": "Even if your paws type pure gibberish, the Doorstep Greeter replies with a warm hello. Neither of you needs the perfect opening line."
+      "reason": "Even if your paws type pure gibberish, the tuxedo cat replies with a warm hello. Neither of you needs the perfect opening line."
     },
     "bad": {
       "typeId": "lookout",
-      "reason": "The Windowsill Lookout is counting birds when you roll into view. The survey pauses while they decide whether you count as one."
+      "reason": "The silver tabby is counting birds when you roll into view. The survey pauses while they decide whether you count as one."
     }
   },
   "greeter": {
-    "displayName": "Doorstep Greeter",
+    "displayName": "Tuxedo Cat",
     "visualKey": "house-cat-greeter",
     "variations": {
       "a": {
@@ -50,15 +50,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "keyboard",
-      "reason": "The Keyboard Cat makes a big show of saying hello. Your tail curls around an ankle afterward. It's a lovely double welcome."
+      "reason": "The ginger tabby makes a big show of saying hello. Your tail curls around an ankle afterward. It's a lovely double welcome."
     },
     "bad": {
       "typeId": "kneader",
-      "reason": "Shoes mean it's time for your send-off. The Blanket Baker has just finished preparing a seat. Two ceremonies begin at opposite ends of the hall."
+      "reason": "Shoes mean it's time for your send-off. The gray-and-white cat has just finished preparing a seat. Two ceremonies begin at opposite ends of the hall."
     }
   },
   "box": {
-    "displayName": "Box Inspector",
+    "displayName": "Calico",
     "visualKey": "house-cat-box",
     "variations": {
       "a": {
@@ -78,15 +78,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "sprinter",
-      "reason": "You put a back door in the box. The Midnight Sprinter takes the first lap. That's a whole secret racetrack for the price of a parcel."
+      "reason": "You put a back door in the box. The black cat takes the first lap. That's a whole secret racetrack for the price of a parcel."
     },
     "bad": {
       "typeId": "courier",
-      "reason": "The Toy Courier was about to wrap your new home as a gift. Whoever opens it will be greeted by a small, very polite tenant."
+      "reason": "The brown tabby was about to wrap your new home as a gift. Whoever opens it will be greeted by a small, very polite tenant."
     }
   },
   "lookout": {
-    "displayName": "Windowsill Lookout",
+    "displayName": "Silver Tabby",
     "visualKey": "house-cat-lookout",
     "variations": {
       "a": {
@@ -106,15 +106,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "courier",
-      "reason": "You spot the prettiest leaf from the window. The Toy Courier goes to fetch it. One excellent scout, one delighted delivery service."
+      "reason": "You spot the prettiest leaf from the window. The brown tabby goes to fetch it. One excellent scout, one delighted delivery service."
     },
     "bad": {
       "typeId": "keyboard",
-      "reason": "The Keyboard Cat poses in the middle of your view. Today's field notes end up with a longer entry for “cat” than for “birds.”"
+      "reason": "The ginger tabby poses in the middle of your view. Today's field notes end up with a longer entry for “cat” than for “birds.”"
     }
   },
   "sunbeam": {
-    "displayName": "Sunbeam Seeker",
+    "displayName": "Colorpoint Cat",
     "visualKey": "house-cat-sunbeam",
     "variations": {
       "a": {
@@ -134,15 +134,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "kneader",
-      "reason": "The Blanket Baker fluffs the bedding. You find the afternoon light. The result is so comfortable that neither of you can keep your eyes open."
+      "reason": "The gray-and-white cat fluffs the bedding. You find the afternoon light. The result is so comfortable that neither of you can keep your eyes open."
     },
     "bad": {
       "typeId": "sprinter",
-      "reason": "Your nap spot overlaps with turn three of the Midnight Sprinter's racetrack. The afternoon soundtrack now includes the occasional thundering lap."
+      "reason": "Your nap spot overlaps with turn three of the black cat's racetrack. The afternoon soundtrack now includes the occasional thundering lap."
     }
   },
   "sprinter": {
-    "displayName": "Midnight Sprinter",
+    "displayName": "Black Cat",
     "visualKey": "house-cat-sprinter",
     "variations": {
       "a": {
@@ -162,15 +162,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "box",
-      "reason": "The Box Inspector cuts a tunnel through the carton and you're already out the other side. Even the course designer approves of that test run."
+      "reason": "The calico cuts a tunnel through the carton and you're already out the other side. Even the course designer approves of that test run."
     },
     "bad": {
       "typeId": "sunbeam",
-      "reason": "The Sunbeam Seeker reaches peak napping conditions just as your race begins. Your body clocks appear to live in different time zones."
+      "reason": "The colorpoint cat reaches peak napping conditions just as your race begins. Your body clocks appear to live in different time zones."
     }
   },
   "kneader": {
-    "displayName": "Blanket Baker",
+    "displayName": "Gray-and-White Cat",
     "visualKey": "house-cat-kneader",
     "variations": {
       "a": {
@@ -190,15 +190,15 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "sunbeam",
-      "reason": "The Sunbeam Seeker finds the prime spot and you supply the blanket. Both cats would like to extend their booking."
+      "reason": "The colorpoint cat finds the prime spot and you supply the blanket. Both cats would like to extend their booking."
     },
     "bad": {
       "typeId": "greeter",
-      "reason": "Three more presses and the blanket will be perfect. Then the Doorstep Greeter calls everyone to the hall. You're both dedicated. Your deadlines differ."
+      "reason": "Three more presses and the blanket will be perfect. Then the tuxedo cat calls everyone to the hall. You're both dedicated. Your deadlines differ."
     }
   },
   "courier": {
-    "displayName": "Toy Courier",
+    "displayName": "Brown Tabby",
     "visualKey": "house-cat-courier",
     "variations": {
       "a": {
@@ -218,11 +218,11 @@ export const houseCatResultContentEn: QuizResultContent = {
     ],
     "good": {
       "typeId": "lookout",
-      "reason": "The Windowsill Lookout knows who likes which toy. With you on delivery duty, every mouse finds the right doorstep."
+      "reason": "The silver tabby knows who likes which toy. With you on delivery duty, every mouse finds the right doorstep."
     },
     "bad": {
       "typeId": "box",
-      "reason": "You find the perfect gift box. The Box Inspector has already made themself comfortable inside. Shipping will have to wait for a tenancy discussion."
+      "reason": "You find the perfect gift box. The calico has already made themself comfortable inside. Shipping will have to wait for a tenancy discussion."
     }
   }
 };

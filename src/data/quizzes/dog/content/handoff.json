@@ -1308,7 +1308,7 @@
   "results": {
     "ja": {
       "shiba": {
-        "displayName": "帰り道だけ聞こえない柴犬",
+        "displayName": "柴犬",
         "visualKey": "dog-shiba",
         "variations": {
           "a": {
@@ -1336,7 +1336,7 @@
         }
       },
       "golden": {
-        "displayName": "来客を全員親友だと思っているゴールデン",
+        "displayName": "ゴールデン・レトリーバー",
         "visualKey": "dog-golden",
         "variations": {
           "a": {
@@ -1364,7 +1364,7 @@
         }
       },
       "chihuahua": {
-        "displayName": "毛布から鼻だけ出すチワワ",
+        "displayName": "チワワ",
         "visualKey": "dog-chihuahua",
         "variations": {
           "a": {
@@ -1392,7 +1392,7 @@
         }
       },
       "beagle": {
-        "displayName": "落ち葉を尾行するビーグル",
+        "displayName": "ビーグル",
         "visualKey": "dog-beagle",
         "variations": {
           "a": {
@@ -1420,7 +1420,7 @@
         }
       },
       "collie": {
-        "displayName": "ボール整列係のボーダーコリー",
+        "displayName": "ボーダー・コリー",
         "visualKey": "dog-collie",
         "variations": {
           "a": {
@@ -1448,7 +1448,7 @@
         }
       },
       "papillon": {
-        "displayName": "拍手でもう一芸のパピヨン",
+        "displayName": "パピヨン",
         "visualKey": "dog-papillon",
         "variations": {
           "a": {
@@ -1476,7 +1476,7 @@
         }
       },
       "shihtzu": {
-        "displayName": "あごのせ昼寝のシーズー",
+        "displayName": "シーズー",
         "visualKey": "dog-shihtzu",
         "variations": {
           "a": {
@@ -1504,7 +1504,7 @@
         }
       },
       "dachshund": {
-        "displayName": "すきま救出隊のダックス",
+        "displayName": "ダックスフンド",
         "visualKey": "dog-dachshund",
         "variations": {
           "a": {
@@ -1534,7 +1534,7 @@
     },
     "en": {
       "shiba": {
-        "displayName": "One More Block Shiba",
+        "displayName": "Shiba Inu",
         "visualKey": "dog-shiba",
         "variations": {
           "a": {
@@ -1562,7 +1562,7 @@
         }
       },
       "golden": {
-        "displayName": "Instant Bestie Golden Retriever",
+        "displayName": "Golden Retriever",
         "visualKey": "dog-golden",
         "variations": {
           "a": {
@@ -1590,7 +1590,7 @@
         }
       },
       "chihuahua": {
-        "displayName": "Blanket Burrito Chihuahua",
+        "displayName": "Chihuahua",
         "visualKey": "dog-chihuahua",
         "variations": {
           "a": {
@@ -1618,7 +1618,7 @@
         }
       },
       "beagle": {
-        "displayName": "Leaf Detective Beagle",
+        "displayName": "Beagle",
         "visualKey": "dog-beagle",
         "variations": {
           "a": {
@@ -1646,7 +1646,7 @@
         }
       },
       "collie": {
-        "displayName": "Ball Captain Border Collie",
+        "displayName": "Border Collie",
         "visualKey": "dog-collie",
         "variations": {
           "a": {
@@ -1674,7 +1674,7 @@
         }
       },
       "papillon": {
-        "displayName": "Encore Papillon",
+        "displayName": "Papillon",
         "visualKey": "dog-papillon",
         "variations": {
           "a": {
@@ -1702,7 +1702,7 @@
         }
       },
       "shihtzu": {
-        "displayName": "Chin-on-a-Cushion Shih Tzu",
+        "displayName": "Shih Tzu",
         "visualKey": "dog-shihtzu",
         "variations": {
           "a": {
@@ -1730,7 +1730,7 @@
         }
       },
       "dachshund": {
-        "displayName": "Under-the-Sofa Dachshund",
+        "displayName": "Dachshund",
         "visualKey": "dog-dachshund",
         "variations": {
           "a": {

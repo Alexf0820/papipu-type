@@ -69,8 +69,6 @@ async function character(visual, face) {
 let count = 0;
 for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
   const background = paper(tint);
-  // Longer character names can span two lines at a legible size.
-  const title = ["dog", "car", "gem"].includes(quizId) ? { y: 263, height: 101, minSize: 39 } : { y: 266, height: 81, minSize: 28 };
   const art = new Map();
   for (const locale of getQuizLocales(quizId)) {
     const cards = listResultCards(quizId, locale);
@@ -90,15 +88,11 @@ for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
         art.set(key, await character(visual, card.face));
       }
       const label = locale === "ja" ? `わたしの${card.category}タイプ` : `MY ${card.category.toUpperCase()} TYPE`;
-      // Give the Japanese gem name its own line after the personality phrase.
-      const cardName = quizId === "gem" && locale === "ja"
-        ? card.name.replace(/([ァ-ヺー]+)$/u, "\n$1")
-        : card.name;
       const layers = await Promise.all([
         cachedText("PAPIPU", "#BD325E", 588, 82, 115, 38, 33),
         cachedText("TYPE", "#137F78", 710, 82, 98, 38, 33),
         cachedText(label, ink, 588, 186, 550, 48, 30),
-        cachedText(cardName, "#2D2631", 586, title.y, 552, title.height, 64, title.minSize),
+        cachedText(card.name, "#2D2631", 586, 266, 552, 81, 64, 28),
         cachedText(UI_LABELS[locale].mottoHeading, ink, 612, 352, 502, 36, 28),
         cachedText(card.motto, "#2D2631", 612, 425, 502, 100, 34),
         cachedText("papiputype.com", ink, 588, 541, 540, 36, 26),

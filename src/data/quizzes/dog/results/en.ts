@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const dogResultContentEn: QuizResultContent = {
   "shiba": {
-    "displayName": "One More Block Shiba",
+    "displayName": "Shiba Inu",
     "visualKey": "dog-shiba",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "golden": {
-    "displayName": "Instant Bestie Golden Retriever",
+    "displayName": "Golden Retriever",
     "visualKey": "dog-golden",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "chihuahua": {
-    "displayName": "Blanket Burrito Chihuahua",
+    "displayName": "Chihuahua",
     "visualKey": "dog-chihuahua",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "beagle": {
-    "displayName": "Leaf Detective Beagle",
+    "displayName": "Beagle",
     "visualKey": "dog-beagle",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "collie": {
-    "displayName": "Ball Captain Border Collie",
+    "displayName": "Border Collie",
     "visualKey": "dog-collie",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "papillon": {
-    "displayName": "Encore Papillon",
+    "displayName": "Papillon",
     "visualKey": "dog-papillon",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "shihtzu": {
-    "displayName": "Chin-on-a-Cushion Shih Tzu",
+    "displayName": "Shih Tzu",
     "visualKey": "dog-shihtzu",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const dogResultContentEn: QuizResultContent = {
     }
   },
   "dachshund": {
-    "displayName": "Under-the-Sofa Dachshund",
+    "displayName": "Dachshund",
     "visualKey": "dog-dachshund",
     "variations": {
       "a": {

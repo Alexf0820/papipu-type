@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const carResultContentEn: QuizResultContent = {
   "sports": {
-    "displayName": "First-Off-the-Line Sports Car",
+    "displayName": "Sports Car",
     "visualKey": "car-sports",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "suv": {
-    "displayName": "Detour Scout SUV",
+    "displayName": "SUV",
     "visualKey": "car-suv",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "minivan": {
-    "displayName": "Room-for-One-More Minivan",
+    "displayName": "Minivan",
     "visualKey": "car-minivan",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "compact": {
-    "displayName": "Small-Gap Hatchback",
+    "displayName": "Hatchback",
     "visualKey": "car-compact",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "sedan": {
-    "displayName": "Five-Minutes-Early Sedan",
+    "displayName": "Sedan",
     "visualKey": "car-sedan",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "convertible": {
-    "displayName": "Top-Down Convertible",
+    "displayName": "Convertible",
     "visualKey": "car-convertible",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "camper": {
-    "displayName": "Kettle-On Camper RV",
+    "displayName": "Camper RV",
     "visualKey": "car-camper",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const carResultContentEn: QuizResultContent = {
     }
   },
   "truck": {
-    "displayName": "Can-Do Kei Truck",
+    "displayName": "Kei Truck",
     "visualKey": "car-truck",
     "variations": {
       "a": {

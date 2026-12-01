@@ -2,7 +2,7 @@ import type { QuizResultContent } from "@/lib/type-engine/resolveResult";
 
 export const gemResultContentJa: QuizResultContent = {
   "diamond": {
-    "displayName": "そこだけは譲れないダイヤモンド",
+    "displayName": "ダイヤモンド",
     "visualKey": "gem-diamond",
     "variations": {
       "a": {
@@ -30,7 +30,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "ruby": {
-    "displayName": "一番に手が上がるルビー",
+    "displayName": "ルビー",
     "visualKey": "gem-ruby",
     "variations": {
       "a": {
@@ -58,7 +58,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "sapphire": {
-    "displayName": "小さな違いに気づくサファイア",
+    "displayName": "サファイア",
     "visualKey": "gem-sapphire",
     "variations": {
       "a": {
@@ -86,7 +86,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "emerald": {
-    "displayName": "芽が出るまで待てるエメラルド",
+    "displayName": "エメラルド",
     "visualKey": "gem-emerald",
     "variations": {
       "a": {
@@ -114,7 +114,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "opal": {
-    "displayName": "横から見るとひらめくオパール",
+    "displayName": "オパール",
     "visualKey": "gem-opal",
     "variations": {
       "a": {
@@ -142,7 +142,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "amethyst": {
-    "displayName": "あと一行だけのアメジスト",
+    "displayName": "アメジスト",
     "visualKey": "gem-amethyst",
     "variations": {
       "a": {
@@ -170,7 +170,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "pearl": {
-    "displayName": "席をひとつ詰めるパール",
+    "displayName": "パール",
     "visualKey": "gem-pearl",
     "variations": {
       "a": {
@@ -198,7 +198,7 @@ export const gemResultContentJa: QuizResultContent = {
     }
   },
   "citrine": {
-    "displayName": "おやつ係の太陽シトリン",
+    "displayName": "シトリン",
     "visualKey": "gem-citrine",
     "variations": {
       "a": {
