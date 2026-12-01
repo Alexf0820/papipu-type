@@ -13,6 +13,7 @@ const require = createRequire(import.meta.url);
 const fontfile = require.resolve("@expo-google-fonts/zen-maru-gothic/700Bold/ZenMaruGothic_700Bold.ttf");
 const { load } = createTypeScriptModuleLoader(root);
 const { CharacterFace } = load(join(root, "src/components/character/CharacterFace.tsx"));
+const { UI_LABELS } = load(join(root, "src/lib/brand/labels.ts"));
 const { getVisual } = load(join(root, "src/lib/visual/registry.ts"));
 const { CARD_THEMES } = load(join(root, "src/lib/share/resultCard.ts"));
 const { listResultCards } = load(join(root, "src/lib/share/resultCardCatalog.ts"));
@@ -24,7 +25,7 @@ function paper(tint) {
     <rect x="18" y="18" width="1164" height="594" rx="30" fill="#FFFCF6"/>
     <rect x="45" y="45" width="490" height="540" rx="28" fill="white" stroke="${tint}" stroke-width="3"/>
     <path d="M588 120h550" stroke="${tint}" stroke-width="3"/>
-    <rect x="588" y="352" width="550" height="122" rx="20" fill="${tint}"/>
+    <rect x="588" y="320" width="550" height="169" rx="20" fill="${tint}"/>
   </svg>`);
 }
 
@@ -92,11 +93,12 @@ for (const [quizId, { tint, ink }] of Object.entries(CARD_THEMES)) {
         cachedText("TYPE", "#137F78", 710, 82, 98, 38, 33),
         cachedText(label, ink, 588, 186, 550, 48, 30),
         cachedText(card.name, "#2D2631", 586, 266, 552, 81, 64),
-        cachedText(card.motto, "#2D2631", 612, 413, 502, 100, 34),
+        cachedText(UI_LABELS[locale].mottoHeading, ink, 612, 352, 502, 36, 28),
+        cachedText(card.motto, "#2D2631", 612, 425, 502, 100, 34),
         cachedText("papiputype.com", ink, 588, 541, 540, 36, 26),
       ]);
       await sharp(background).composite([{ input: art.get(key), left: 58, top: 84 }, ...layers])
-        .jpeg({ quality: 86, chromaSubsampling: "4:4:4" }).toFile(join(root, "public", card.image));
+        .jpeg({ quality: 86, chromaSubsampling: "4:4:4" }).toFile(join(folder, `${card.card}.jpg`));
       count++;
     }
   }

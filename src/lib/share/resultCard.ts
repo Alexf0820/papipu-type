@@ -1,4 +1,5 @@
 import type { FaceExpression } from "@/components/character/types";
+import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
 
 export const CARD_THEMES = {
@@ -21,9 +22,13 @@ export function resultCardSlug(quizId: string, typeId: string, mottoIndex: numbe
   return quizId === "house-cat" ? base : `${base}-${face}`;
 }
 
+export function resultCardMotto(locale: Locale, motto: string) {
+  return UI_LABELS[locale].mottoHeading + (locale === "ja" ? "：" : ": ") + motto;
+}
+
 export function resultCardPaths(locale: Locale, quizId: string, card: string) {
   return {
     result: `/${locale}/${quizId}/r/${card}`,
-    image: `/share/${quizId}/${locale}/${card}.jpg`,
+    image: `/share/${quizId}/${locale}/${card}.jpg?v=2`,
   };
 }

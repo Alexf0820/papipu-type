@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { isValidLocale } from "@/lib/locale";
 import { SITE_ORIGIN } from "@/lib/seo";
+import { resultCardMotto } from "@/lib/share/resultCard";
 import { listResultCards } from "@/lib/share/resultCardCatalog";
 import { getQuizIds, getQuizLocales } from "@/lib/type-engine/registry";
 
@@ -32,13 +33,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const origin = process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL
     ? `https://${process.env.VERCEL_URL}` : SITE_ORIGIN;
   const title = `${card.name} | Papipu Type`;
-  const image = { url: origin + card.image, width: 1200, height: 630, alt: `${card.name} — ${card.motto}` };
+  const description = resultCardMotto(card.locale, card.motto);
+  const image = { url: origin + card.image, width: 1200, height: 630, alt: `${card.name} — ${description}` };
   return {
     title,
-    description: card.motto,
+    description,
     robots: { index: false, follow: true },
-    openGraph: { title, description: card.motto, url: origin + card.result, images: [image] },
-    twitter: { card: "summary_large_image", title, description: card.motto, images: [image] },
+    openGraph: { title, description, url: origin + card.result, images: [image] },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
   };
 }
 
@@ -49,7 +51,7 @@ export default async function SharedResult({ params }: Props) {
       <SiteHeader locale={locale} path={`/${quizId}/r/${card}`} />
       <main className="space-y-6 text-center">
         <h1 className="text-2xl font-extrabold text-slate-800">{name}</h1>
-        <Image src={image} width={1200} height={630} alt={`${name} — ${motto}`}
+        <Image src={image} width={1200} height={630} alt={`${name} — ${resultCardMotto(locale, motto)}`}
           unoptimized className="h-auto w-full rounded-2xl" />
         <Link href={`/${locale}/${quizId}`} className="inline-block rounded-full bg-[#FF4785] px-8 py-4 font-bold text-white">
           {locale === "ja" ? `自分の${category}タイプも診断する` : `Find my ${category.toLowerCase()} type`}

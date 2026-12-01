@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { trackShareClick } from "@/lib/analytics/events";
 import type { Locale } from "@/lib/locale";
-import { resultCardPaths } from "@/lib/share/resultCard";
+import { resultCardMotto, resultCardPaths } from "@/lib/share/resultCard";
 import { copyTextToClipboard } from "@/lib/share/useShare";
 
 const COPY = {
@@ -97,7 +97,7 @@ export function ResultCardShareButton({ locale, quizId, resultType, displayName,
             <button type="button" aria-label={labels.close} onClick={() => dialog.current?.close()}
               className="grid size-11 place-items-center rounded-full bg-slate-100 text-2xl">×</button>
           </div>
-          <Image unoptimized src={paths.image} alt={`${displayName} — ${motto}`} width={1200} height={630}
+          <Image unoptimized src={paths.image} alt={`${displayName} — ${resultCardMotto(locale, motto)}`} width={1200} height={630}
             className="mb-4 h-auto w-full rounded-xl" />
           <div className="flex flex-wrap justify-center gap-2">
             {file && <button type="button" onClick={sendImage} className="rounded-full bg-[#bf315d] px-5 py-3 font-bold text-white">{labels.send}</button>}
