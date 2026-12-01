@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getQuiz } from "@/lib/type-engine/registry";
 
-describe.each(["camp-gear", "spaghetti", "sushi", "house-cat", "dog", "car"])("%s choice assignments", (quizId) => {
+describe.each(["camp-gear", "spaghetti", "sushi", "house-cat", "dog", "car", "gem"])("%s choice assignments", (quizId) => {
   it.each(["ja", "en"] as const)("balances primary and secondary scores at each displayed position in %s", (locale) => {
     const quiz = getQuiz(quizId, locale)!;
 

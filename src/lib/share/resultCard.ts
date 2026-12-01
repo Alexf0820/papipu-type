@@ -3,6 +3,7 @@ import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
 
 export const CARD_THEMES = {
+  gem: { tint: "#E9DFF4", ink: "#634380" },
   car: { tint: "#CEE9E6", ink: "#31646A" },
   dog: { tint: "#F5E1BA", ink: "#79542E" },
   "camp-gear": { tint: "#D6E8D3", ink: "#426342" },

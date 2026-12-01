@@ -1,3 +1,7 @@
+import { GEM_QUIZ_ID } from "@/data/quizzes/gem/definition";
+import { gemQuizJa } from "@/data/quizzes/gem/ja";
+import { gemQuizEn } from "@/data/quizzes/gem/en";
+import { getGemResultContent } from "@/data/quizzes/gem/results";
 import { CAR_QUIZ_ID } from "@/data/quizzes/car/definition";
 import { carQuizJa } from "@/data/quizzes/car/ja";
 import { carQuizEn } from "@/data/quizzes/car/en";
@@ -64,6 +68,7 @@ const QUIZZES: Record<string, Partial<Record<Locale, Quiz>>> = {
   [HOUSE_CAT_QUIZ_ID]: { ja: houseCatQuizJa, en: houseCatQuizEn },
   [DOG_QUIZ_ID]: { ja: dogQuizJa, en: dogQuizEn },
   [CAR_QUIZ_ID]: { ja: carQuizJa, en: carQuizEn },
+  [GEM_QUIZ_ID]: { ja: gemQuizJa, en: gemQuizEn },
 };
 
 const RESULT_CONTENT: Record<
@@ -86,6 +91,7 @@ const RESULT_CONTENT: Record<
   [HOUSE_CAT_QUIZ_ID]: { ja: getHouseCatResultContent("ja"), en: getHouseCatResultContent("en") },
   [DOG_QUIZ_ID]: { ja: getDogResultContent("ja"), en: getDogResultContent("en") },
   [CAR_QUIZ_ID]: { ja: getCarResultContent("ja"), en: getCarResultContent("en") },
+  [GEM_QUIZ_ID]: { ja: getGemResultContent("ja"), en: getGemResultContent("en") },
 };
 
 export function getQuiz(quizId: string, locale: Locale): Quiz | undefined {

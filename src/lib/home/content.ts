@@ -200,6 +200,16 @@ export const HOME_QUIZZES: readonly HomeQuizEntry[] = [
     description: {ja: "いちばんに動くスポーツカー？ それとも、どこでもお茶を沸かすキャンピングカー？", en: "First off the line, or first to put the kettle on? Find your four-wheeled alter ego."},
     accessibleLabel: { ja: "車タイプ診断を始める", en: "Start the Car Type quiz" },
   },
+  {
+    id: "gem",
+    icon: { emoji: "💎", label: { ja: "宝石", en: "Gem" } },
+    cardTitle: { ja: { line1: "宝石", line2: "タイプ診断" }, en: { line1: "Gem", line2: "Type" } },
+    description: {
+      ja: "窓際だけは譲れないダイヤモンド？ それとも、見方を変えるのが得意なオパール？",
+      en: "A diamond with one firm rule, or an opal with a fresh angle on everything?",
+    },
+    accessibleLabel: { ja: "宝石タイプ診断を始める", en: "Start the Gem Type quiz" },
+  },
 ];
 
 /** Primary quiz linked from the hero main CTA. */
