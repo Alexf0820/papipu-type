@@ -3,6 +3,7 @@ import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
 
 export const CARD_THEMES = {
+  dog: { tint: "#F5E1BA", ink: "#79542E" },
   "camp-gear": { tint: "#D6E8D3", ink: "#426342" },
   spaghetti: { tint: "#FFE4B6", ink: "#8D582D" },
   sushi: { tint: "#FADCD4", ink: "#984E47" },
@@ -16,10 +17,13 @@ export function supportsResultCards(quizId: string) {
   return quizId === "house-cat" || Object.hasOwn(CARD_THEMES, quizId);
 }
 
+export function hasIllustratedExpression(quizId: string) {
+  return quizId === "house-cat" || quizId === "dog";
+}
+
 export function resultCardSlug(quizId: string, typeId: string, mottoIndex: number, face: FaceExpression) {
   const base = `${typeId}-${mottoIndex + 1}`;
-  // The cats have drawn faces and already-published links.
-  return quizId === "house-cat" ? base : `${base}-${face}`;
+  return hasIllustratedExpression(quizId) ? base : `${base}-${face}`;
 }
 
 export function resultCardMotto(locale: Locale, motto: string) {
