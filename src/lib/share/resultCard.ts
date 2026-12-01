@@ -1,0 +1,29 @@
+import type { FaceExpression } from "@/components/character/types";
+import type { Locale } from "@/lib/locale";
+
+export const CARD_THEMES = {
+  "camp-gear": { tint: "#D6E8D3", ink: "#426342" },
+  spaghetti: { tint: "#FFE4B6", ink: "#8D582D" },
+  sushi: { tint: "#FADCD4", ink: "#984E47" },
+  "ice-cream": { tint: "#D5ECEC", ink: "#316D78" },
+  donut: { tint: "#F5DAE5", ink: "#904569" },
+  pizza: { tint: "#FFE0C6", ink: "#915033" },
+  stationery: { tint: "#DEE4F8", ink: "#505E91" },
+};
+
+export function supportsResultCards(quizId: string) {
+  return quizId === "house-cat" || Object.hasOwn(CARD_THEMES, quizId);
+}
+
+export function resultCardSlug(quizId: string, typeId: string, mottoIndex: number, face: FaceExpression) {
+  const base = `${typeId}-${mottoIndex + 1}`;
+  // The cats have drawn faces and already-published links.
+  return quizId === "house-cat" ? base : `${base}-${face}`;
+}
+
+export function resultCardPaths(locale: Locale, quizId: string, card: string) {
+  return {
+    result: `/${locale}/${quizId}/r/${card}`,
+    image: `/share/${quizId}/${locale}/${card}.jpg`,
+  };
+}

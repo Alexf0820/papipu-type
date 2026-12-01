@@ -1,6 +1,8 @@
 "use client";
 
-import { HouseCatShareButton } from "./HouseCatShareButton";
+import { ResultCardShareButton } from "./ResultCardShareButton";
+import type { FaceExpression } from "@/components/character/types";
+import { resultCardSlug, supportsResultCards } from "@/lib/share/resultCard";
 import { trackRetryClick, trackShareClick } from "@/lib/analytics/events";
 import { UI_LABELS } from "@/lib/brand/labels";
 import type { Locale } from "@/lib/locale";
@@ -17,6 +19,8 @@ type ResultActionsProps = {
   quizId: string;
   resultType: string;
   mottoIndex: number;
+  motto: string;
+  face: FaceExpression;
   onRetry: () => void;
 };
 
@@ -32,6 +36,8 @@ export function ResultActions({
   quizId,
   resultType,
   mottoIndex,
+  motto,
+  face,
   onRetry,
 }: ResultActionsProps) {
   const labels = UI_LABELS[locale];
@@ -69,9 +75,10 @@ export function ResultActions({
 
   return (
     <section className="flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4">
-      {quizId === "house-cat" ? (
-        <HouseCatShareButton locale={locale} resultType={resultType} displayName={displayName}
-          mottoIndex={mottoIndex} className={SHARE_BUTTON_CLASS} />
+      {supportsResultCards(quizId) ? (
+        <ResultCardShareButton locale={locale} quizId={quizId} resultType={resultType}
+          displayName={displayName} motto={motto} card={resultCardSlug(quizId, resultType, mottoIndex, face)}
+          className={SHARE_BUTTON_CLASS} />
       ) : (
         <button type="button" onClick={handleShare} className={SHARE_BUTTON_CLASS}>
           {copied ? copiedLabel : labels.shareResult}

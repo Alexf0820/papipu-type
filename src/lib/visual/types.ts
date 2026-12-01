@@ -64,6 +64,7 @@ export type VisualKey =
   | "house-cat-courier";
 
 export type VisualDefinition = {
-  /** SVG body today; WebP or animated SVG can replace this later. */
+  src: string;
+  faceTransform?: string;
   Body: ComponentType<CharacterBodyProps>;
 };
