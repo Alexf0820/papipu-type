@@ -1,5 +1,6 @@
 "use client";
 
+import { SupportLink } from "@/components/SupportLink";
 import { ResultCardShareButton } from "./ResultCardShareButton";
 import type { FaceExpression } from "@/components/character/types";
 import { resultCardSlug, supportsResultCards } from "@/lib/share/resultCard";
@@ -74,7 +75,7 @@ export function ResultActions({
   }
 
   return (
-    <section className="flex flex-col gap-3 sm:flex-row sm:justify-center sm:gap-4">
+    <section className="flex flex-col gap-3 sm:grid sm:grid-cols-[repeat(2,minmax(220px,auto))] sm:justify-center sm:gap-4">
       {supportsResultCards(quizId) ? (
         <ResultCardShareButton locale={locale} quizId={quizId} resultType={resultType}
           displayName={displayName} motto={motto} card={resultCardSlug(quizId, resultType, mottoIndex, face)}
@@ -87,6 +88,12 @@ export function ResultActions({
       <button type="button" onClick={handleRetry} className={RETRY_BUTTON_CLASS}>
         {labels.tryAgain}
       </button>
+      <SupportLink
+        locale={locale}
+        className="w-full rounded-full border border-amber-200 bg-[#FFF3CD] px-6 py-3.5 text-center text-base font-semibold text-amber-950 shadow-sm transition hover:bg-amber-100 active:scale-[0.99] touch-manipulation sm:col-span-2 sm:w-auto sm:min-w-[220px] sm:justify-self-center sm:px-8"
+      >
+        {locale === "ja" ? "応援する" : "Support us"}
+      </SupportLink>
     </section>
   );
 }
