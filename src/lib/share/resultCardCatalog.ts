@@ -15,7 +15,7 @@ export function listResultCards(quizId: string, locale: Locale) {
     result.mottos.flatMap((motto, index) => faces.map((face) => {
       const card = resultCardSlug(quizId, typeId, index, face);
       return {
-        locale, quizId, card, category, face, name: result.displayName, motto,
+        locale, quizId, typeId, card, category, face, name: result.displayName, motto,
         visualKey: result.visualKey, ...resultCardPaths(locale, quizId, card),
       };
     })),
